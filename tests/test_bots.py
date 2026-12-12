@@ -1,0 +1,218 @@
+import asyncio
+import json
+import random
+import time
+import unittest
+from unittest.mock import patch
+
+from gomoku.board import Board
+from gomoku.bots import create_engine
+from gomoku.bots.alphabeta import Position
+from gomoku.bots.client import run_client
+from gomoku.bots.common import WIN_SCORE, SearchExpired, check_deadline, evaluate, ranked_moves
+from gomoku.bots.mcts import Node, immediate_threats, select_child
+
+
+ALGORITHMS = ('greedy', 'mcts', 'alphabeta', 'enhanced')
+OPENING = ((7, 7, 1), (8, 7, 2), (8, 8, 1), (6, 6, 2))
+
+
+def make_board(moves=()):
+    board = Board()
+    for x, y, color in moves:
+        board.play(x, y, color)
+    return board
+
+
+def exhaustively_search(board, color, depth, deadline):
+    if board.empty_count == 0:
+        return 0
+    if depth == 0:
+        return evaluate(board, color)
+    scores = []
+    for x, y in ranked_moves(board, color, deadline):
+        board.play(x, y, color)
+        try:
+            if board.winning_line(x, y):
+                scores.append(WIN_SCORE)
+            else:
+                scores.append(-exhaustively_search(board, 3 - color, depth - 1, deadline))
+        finally:
+            board.undo()
+    return max(scores)
+
+
+class BotTests(unittest.TestCase):
+    def test_all_bots_open_in_the_center(self):
+        for algorithm in ALGORITHMS:
+            with self.subTest(algorithm=algorithm):
+                decision = create_engine(algorithm).choose_move(Board(), 1, time.monotonic() + 2)
+                self.assertEqual((decision.x, decision.y), (7, 7))
+
+    def test_all_bots_take_an_immediate_win_before_defending(self):
+        board = make_board([(x, 4, 1) for x in range(3, 7)] + [(x, 9, 2) for x in range(7, 11)])
+        before = board.snapshot()
+        for algorithm in ALGORITHMS:
+            with self.subTest(algorithm=algorithm):
+                decision = create_engine(algorithm).choose_move(board, 1, time.monotonic() + 2)
+                self.assertIn((decision.x, decision.y), {(2, 4), (7, 4)})
+                self.assertEqual(board.snapshot(), before)
+
+    def test_all_bots_block_a_unique_opponent_win(self):
+        board = make_board([(0, 0, 1)] + [(x, 0, 2) for x in range(1, 5)])
+        for algorithm in ALGORITHMS:
+            with self.subTest(algorithm=algorithm):
+                decision = create_engine(algorithm).choose_move(board, 1, time.monotonic() + 2)
+                self.assertEqual((decision.x, decision.y), (5, 0))
+
+    def test_expired_search_returns_a_legal_fallback_and_keeps_the_board(self):
+        board = make_board(OPENING)
+        before = board.snapshot()
+        for algorithm in ALGORITHMS:
+            with self.subTest(algorithm=algorithm):
+                decision = create_engine(algorithm).choose_move(board, 1, time.monotonic() - 1)
+                self.assertTrue(board.legal(decision.x, decision.y))
+                self.assertEqual(board.snapshot(), before)
+
+    def test_mcts_can_replay_a_seed_and_simulation_count(self):
+        board = make_board(OPENING)
+        engine = create_engine('mcts', simulations=12)
+        results = []
+        for _ in range(2):
+            engine.start_game(41)
+            results.append(engine.choose_move(board, 1, time.monotonic() + 10))
+        self.assertEqual(results[0].simulations, 12)
+        self.assertEqual(results[0], results[1])
+        self.assertEqual(board.empty_count, 221)
+
+    def test_mcts_takes_forced_win_without_running_playouts(self):
+        board = make_board([(x, 4, 1) for x in range(3, 7)])
+        decision = create_engine('mcts', simulations=5).choose_move(board, 1, time.monotonic() + 2)
+        self.assertIn((decision.x, decision.y), {(2, 4), (7, 4)})
+        self.assertEqual(decision.simulations, 0)
+
+    def test_mcts_rollout_detects_broken_five_and_board_edge_threats(self):
+        board = make_board([(1, 10, 1), (2, 11, 1), (4, 13, 1), (5, 14, 1)]
+                           + [(x, 2, 2) for x in range(4)])
+        _, black, white = immediate_threats(board, time.monotonic() + 1)
+        self.assertEqual(black, {(3, 12)})
+        self.assertEqual(white, {(4, 2)})
+
+    def test_mcts_uct_prefers_the_defense_from_the_opponent_perspective(self):
+        parent = Node(move=(7, 7), color=1, visits=20)
+        defense = Node(move=(5, 0), color=2, visits=10, reward=3)
+        blunder = Node(move=(6, 0), color=2, visits=10, reward=-10)
+        parent.children.extend((defense, blunder))
+        self.assertIs(select_child(parent, random.Random(41)), defense)
+
+    def test_alpha_beta_variants_match_exhaustive_minimax(self):
+        board = make_board(OPENING)
+        deadline = time.monotonic() + 10
+        expected = exhaustively_search(board, 1, 2, deadline)
+        for algorithm in ('alphabeta', 'enhanced'):
+            with self.subTest(algorithm=algorithm):
+                decision = create_engine(algorithm, depth=2).choose_move(board, 1, deadline)
+                self.assertEqual(decision.depth, 2)
+                self.assertEqual(decision.score, expected)
+                self.assertGreater(decision.nodes, 0)
+
+    def test_incremental_evaluation_matches_full_recomputation(self):
+        board = make_board(OPENING)
+        position = Position(board)
+        opening_hash = position.key(1)
+        moves = ((9, 9, 1), (6, 7, 2), (10, 10, 1), (5, 7, 2))
+        for x, y, color in moves:
+            position.play(x, y, color)
+            for perspective in (1, 2):
+                self.assertEqual(position.evaluate(perspective), evaluate(board, perspective))
+        for x, y, color in reversed(moves):
+            position.undo(x, y, color)
+            for perspective in (1, 2):
+                self.assertEqual(position.evaluate(perspective), evaluate(board, perspective))
+        self.assertEqual(position.key(1), opening_hash)
+        self.assertNotEqual(position.key(1), position.key(2))
+
+    def test_enhanced_search_returns_a_completed_depth_when_interrupted(self):
+        board = make_board(OPENING)
+        reference = create_engine('alphabeta', depth=1).choose_move(board, 1, time.monotonic() + 5)
+        checks = 0
+
+        def search_clock(deadline):
+            nonlocal checks
+            checks += 1
+            if checks > 18:
+                raise SearchExpired
+            check_deadline(deadline)
+
+        with patch('gomoku.bots.alphabeta.check_deadline', search_clock):
+            decision = create_engine('enhanced', depth=3).choose_move(board, 1, time.monotonic() + 5)
+        self.assertEqual(decision.depth, 1)
+        self.assertEqual(decision.score, reference.score)
+        self.assertEqual((decision.x, decision.y), (reference.x, reference.y))
+        self.assertEqual(board.snapshot(), make_board(OPENING).snapshot())
+
+    def test_enhanced_search_reuses_and_resets_the_transposition_table(self):
+        board = make_board(OPENING)
+        engine = create_engine('enhanced', depth=2)
+        first = engine.choose_move(board, 1, time.monotonic() + 5)
+        second = engine.choose_move(board, 1, time.monotonic() + 5)
+        self.assertGreater(second.tt_hits, 0)
+        self.assertEqual(second.score, first.score)
+        self.assertLess(second.nodes, first.nodes)
+        engine.start_game(41)
+        new_game = engine.choose_move(board, 1, time.monotonic() + 5)
+        self.assertEqual(new_game, first)
+
+
+class ClientTests(unittest.IsolatedAsyncioTestCase):
+    async def test_real_connection_registers_and_responds_to_two_games(self):
+        observed = asyncio.get_running_loop().create_future()
+
+        async def referee(reader, writer):
+            async def receive():
+                return json.loads(await asyncio.wait_for(reader.readline(), 3))
+
+            async def send(packet):
+                writer.write((json.dumps(packet) + '\n').encode('utf-8'))
+                await writer.drain()
+
+            try:
+                registration = await receive()
+                await send({'type': 'REGISTERED', 'protocol_version': 1, 'player_id': 'c' * 32})
+                moves = []
+                for game_id, color in (('a' * 32, 1), ('b' * 32, 2)):
+                    initial = [] if color == 1 else [{'x': 7, 'y': 7}]
+                    board = Board() if color == 1 else make_board([(7, 7, 1)])
+                    await send({'type': 'GAME_START', 'game_id': game_id, 'color': color,
+                                'board_size': 15, 'rule': 'freestyle', 'timeout_ms': 2000,
+                                'opening_id': 'default', 'initial_moves': initial, 'seed': 41})
+                    ready = await receive()
+                    await send({'type': 'YOUR_TURN', 'game_id': game_id, 'turn': color,
+                                'board_state': board.snapshot(), 'remain_ms': 8})
+                    move = await receive()
+                    moves.append((ready, move, board))
+                    await send({'type': 'GAME_OVER', 'game_id': game_id, 'outcome': 'ABORTED',
+                                'winner': None, 'reason': 'TEST', 'final_board': board.snapshot(),
+                                'winning_line': []})
+                observed.set_result((registration, moves))
+            except Exception as error:
+                observed.set_exception(error)
+            finally:
+                writer.close()
+                await writer.wait_closed()
+
+        server = await asyncio.start_server(referee, '127.0.0.1', 0)
+        async with server:
+            port = server.sockets[0].getsockname()[1]
+            await asyncio.wait_for(run_client('127.0.0.1', port, '测试选手', 'greedy'), 5)
+        registration, moves = observed.result()
+        self.assertEqual(registration['type'], 'REGISTER')
+        self.assertEqual(registration['protocol_version'], 1)
+        self.assertEqual(registration['name'], '测试选手')
+        self.assertEqual(registration['algo_tag'], 'greedy')
+        for turn, (ready, move, board) in enumerate(moves, 1):
+            self.assertEqual(ready, {'type': 'READY', 'game_id': 'ab'[turn - 1] * 32})
+            self.assertEqual(move['type'], 'MOVE')
+            self.assertEqual(move['game_id'], ready['game_id'])
+            self.assertEqual(move['turn'], turn)
+            self.assertTrue(board.legal(move['x'], move['y']))

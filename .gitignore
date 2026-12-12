@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+/data/
+/docs/
+/.claude/
+/.env
+/.env.*
+.test-data-*/

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>五子棋赛事控制台</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="page shell-header">
+      <a class="brand" href="#main" aria-label="五子棋赛事控制台首页">
+        <span class="brand-mark" aria-hidden="true"></span><span>五子棋赛事</span>
+      </a>
+      <nav class="main-nav" aria-label="页面导航">
+        <a href="#arena">对局</a>
+        <a href="#schedule">赛程</a>
+        <a href="#standings">成绩</a>
+      </nav>
+      <span id="connection" class="connection" role="status" data-state="connecting">连接中</span>
+    </div>
+  </header>
+
+  <main class="page" id="main">
+    <div class="page-heading">
+      <div>
+        <h1>五子棋赛事控制台</h1>
+        <p>自由五子棋 <span aria-hidden="true">·</span> 15 × 15 <span aria-hidden="true">·</span> 双循环赛</p>
+      </div>
+      <dl class="summary">
+        <div><dt>在线选手</dt><dd id="online-count">—</dd></div>
+        <div><dt>已保存对局</dt><dd id="fixture-count">—</dd></div>
+      </dl>
+    </div>
+
+    <div class="workbench">
+      <section class="panel arena" id="arena" aria-labelledby="arena-title">
+        <div class="panel-header">
+          <div>
+            <h2 id="arena-title" tabindex="-1">对局棋盘</h2>
+            <p id="arena-subtitle">等待第一场比赛</p>
+          </div>
+          <span id="board-mode" class="mode">实况</span>
+          <button id="back-live" class="button button-secondary" type="button" hidden>返回实况</button>
+        </div>
+        <div class="arena-body">
+          <div class="versus" aria-label="当前对局选手">
+            <div class="competitor" id="black-player">
+              <span class="stone black" aria-hidden="true"></span>
+              <div><span class="side-label">黑方</span><strong id="black-name">—</strong></div>
+              <span class="turn-label" id="black-turn" hidden>执子</span>
+            </div>
+            <div class="competitor" id="white-player">
+              <span class="stone white" aria-hidden="true"></span>
+              <div><span class="side-label">白方</span><strong id="white-name">—</strong></div>
+              <span class="turn-label" id="white-turn" hidden>执子</span>
+            </div>
+          </div>
+
+          <div class="board-frame">
+            <canvas id="board" width="600" height="600" role="img" aria-label="15 × 15 空棋盘"></canvas>
+          </div>
+
+          <div class="board-caption">
+            <span id="game-status">尚无进行中的对局</span>
+            <span id="turn-clock" hidden></span>
+            <span id="last-move" class="coordinate">最近一手 —</span>
+          </div>
+          <p id="move-message" class="feedback" role="status" hidden></p>
+          <div id="replay-controls" class="replay-controls" hidden>
+            <label class="timeline" for="replay-slider">
+              <span>回放进度</span>
+              <input id="replay-slider" type="range" min="0" max="0" value="0" step="1">
+              <output id="replay-progress" for="replay-slider">0 / 0</output>
+            </label>
+            <div class="replay-buttons" role="group" aria-label="回放导航">
+              <button id="replay-play" class="button button-secondary" type="button">播放</button>
+              <label>速度
+                <select id="replay-speed" class="history-select">
+                  <option value="0.5">0.5×</option>
+                  <option value="1" selected>1×</option>
+                  <option value="2">2×</option>
+                  <option value="4">4×</option>
+                </select>
+              </label>
+              <button id="replay-first" class="button button-secondary" type="button">开局</button>
+              <button id="replay-prev" class="button button-secondary" type="button">上一步</button>
+              <button id="replay-next" class="button button-secondary" type="button">下一步</button>
+              <button id="replay-last" class="button button-secondary" type="button">终局</button>
+            </div>
+          </div>
+          <div class="save-notice" id="save-notice" hidden>
+            <p id="save-error" class="feedback" role="status"></p>
+            <button id="retry-save" class="button button-secondary" type="button">重试保存</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel settings" aria-labelledby="settings-title">
+        <div class="panel-header">
+          <div><h2 id="settings-title">赛事设置</h2><p id="tournament-status">尚未发起赛事</p></div>
+        </div>
+        <form id="tournament-form" class="settings-body">
+          <fieldset id="player-fieldset">
+            <legend>参赛选手</legend>
+            <p class="hint">至少选择两位在线选手。</p>
+            <div id="player-options" class="player-options"><p class="empty-note">正在加载选手…</p></div>
+          </fieldset>
+          <fieldset id="opening-fieldset">
+            <legend>开局方案</legend>
+            <div id="opening-options" class="opening-options"><p class="empty-note">正在加载开局…</p></div>
+          </fieldset>
+          <div class="numeric-fields">
+            <label for="timeout">单步时限（毫秒）
+              <input id="timeout" name="timeout_ms" type="number" inputmode="numeric" required min="1" step="1" value="2000">
+            </label>
+            <label for="seed">基础随机种子
+              <input id="seed" name="base_seed" type="number" inputmode="numeric" min="0" max="4294967295" step="1" value="1">
+            </label>
+          </div>
+          <div class="settings-submit">
+            <p id="fixture-estimate" class="hint">选择选手与开局后显示场次数。</p>
+            <p id="form-message" class="feedback" role="status" hidden></p>
+            <button class="button button-primary" type="submit" id="start-tournament" disabled>开始赛事 <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+        <div class="settings-body match-actions">
+          <button id="stop-tournament" class="button button-secondary" type="button" hidden>本局结束后停止</button>
+          <p id="stop-message" class="feedback" role="status" hidden></p>
+        </div>
+        <form id="human-form" class="settings-body match-actions">
+          <h3>人机对战</h3>
+          <label>算法对手 <select id="opponent" class="history-select" required></select></label>
+          <label>执子
+            <select id="human-color" class="history-select">
+              <option value="black">执黑</option>
+              <option value="white">执白</option>
+            </select>
+          </label>
+          <p class="hint">玩家不限时，AI 每步限时 2 秒。</p>
+          <button id="start-human" class="button button-primary" type="submit" disabled>开始人机对战</button>
+          <button id="resign-human" class="button button-secondary" type="button" hidden>认输</button>
+          <p id="human-message" class="feedback" role="status" hidden></p>
+        </form>
+      </section>
+
+      <section class="panel schedule" id="schedule" aria-labelledby="schedule-title">
+        <div class="panel-header">
+          <div><h2 id="schedule-title">赛程</h2><p id="schedule-summary">等待赛事</p></div>
+          <div>
+            <label class="sr-only" for="tournament-history">赛事历史</label>
+            <select id="tournament-history" class="history-select" aria-label="赛事历史">
+              <option value="">当前赛事</option>
+            </select>
+          </div>
+        </div>
+        <p id="history-message" class="feedback history-feedback" role="status" hidden></p>
+        <div class="table-wrapper" id="fixture-table" hidden>
+          <table>
+            <caption class="sr-only">赛事场次和棋谱</caption>
+            <thead><tr><th scope="col">场次</th><th scope="col">对阵</th><th scope="col">开局</th><th scope="col">结果</th><th scope="col">棋谱</th></tr></thead>
+            <tbody id="fixture-rows"></tbody>
+          </table>
+        </div>
+        <p id="schedule-empty" class="empty-note panel-empty">发起赛事后显示场次与棋谱。</p>
+      </section>
+
+      <section class="panel standings" id="standings" aria-labelledby="standings-title">
+        <div class="panel-header">
+          <div><h2 id="standings-title">成绩</h2><p>按已保存棋谱统计</p></div>
+        </div>
+        <div class="table-wrapper" id="standings-table" hidden>
+          <table>
+            <caption class="sr-only">选手成绩</caption>
+            <thead><tr><th scope="col">选手</th><th scope="col">胜</th><th scope="col">和</th><th scope="col">负</th><th scope="col">未开赛</th></tr></thead>
+            <tbody id="standing-rows"></tbody>
+          </table>
+        </div>
+        <p id="standings-empty" class="empty-note panel-empty">保存首局棋谱后更新成绩。</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
