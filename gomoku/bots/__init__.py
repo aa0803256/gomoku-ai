@@ -8,7 +8,9 @@ from .mcts import MCTS
 ALGORITHMS = ('greedy', 'mcts', 'alphabeta', 'enhanced')
 
 
-def create_engine(algorithm, *, depth=None, simulations=None):
+def create_engine(algorithm, *, depth=None, simulations=None, vcf=False):
+    if vcf and algorithm != 'enhanced':
+        raise ValueError("--vcf 只适用于 enhanced 选手")
     if depth is not None and (algorithm not in ('alphabeta', 'enhanced') or depth < 1):
         raise ValueError("搜索深度只适用于 α–β 选手，且至少为 1")
     if simulations is not None and (algorithm != 'mcts' or simulations < 1):
@@ -20,5 +22,5 @@ def create_engine(algorithm, *, depth=None, simulations=None):
     if algorithm == 'alphabeta':
         return AlphaBeta(3 if depth is None else depth)
     if algorithm == 'enhanced':
-        return EnhancedAlphaBeta(8 if depth is None else depth)
+        return EnhancedAlphaBeta(8 if depth is None else depth, vcf=vcf)
     raise ValueError(f"未知算法：{algorithm}")

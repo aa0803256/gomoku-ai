@@ -1,6 +1,7 @@
 """Fixed-depth Negamax and its iterative, transposition-aware variant."""
 
 import random
+import time
 from collections import OrderedDict
 from dataclasses import dataclass
 
@@ -8,6 +9,7 @@ from ..board import Board
 from .common import (LINES, LINES_AT, POINTS, WIN_SCORE, MoveDecision, SearchExpired,
                      check_deadline, evaluate, fallback_move, line_score, ranked_moves,
                      signed_score)
+from .vcf import find_vcf
 
 
 TABLE_CAPACITY = 65_536
@@ -187,9 +189,20 @@ class AlphaBeta:
 class EnhancedAlphaBeta(AlphaBeta):
     position_type = Position
 
-    def __init__(self, depth=8):
+    def __init__(self, depth=8, *, vcf=False):
         super().__init__(depth)
         self.table = OrderedDict()
+        self.vcf = vcf
+
+    def choose_move(self, board, color, deadline):
+        if self.vcf:
+            now = time.monotonic()
+            remaining = deadline - now
+            if remaining > 0:
+                move = find_vcf(board, color, now + min(0.100, remaining * 0.10))
+                if move is not None:
+                    return MoveDecision(*move, score=WIN_SCORE)
+        return super().choose_move(board, color, deadline)
 
     def start_game(self, seed):
         self.table.clear()

@@ -39,6 +39,8 @@ python -m gomoku.bots --algo alphabeta --depth 3
 python -m gomoku.bots --algo enhanced
 ```
 
+增强版可用 `python -m gomoku.bots --algo enhanced --vcf` 开启 VCF，默认关闭。VCF 从短胜序开始验证，最多搜索 5 个攻击着（含成五），最多使用 100 ms 且不超过引擎剩余时间的 10%。仅在证明连续冲四必胜时采用该落点，否则继续原 α–β 搜索，不延长单步时限。需要同时接入两个增强版选手时，用 `--name` 区分。
+
 默认选手 TCP 端口为 8765，Web 端口为 8080。主控可用 `--tcp-host`、`--tcp-port`、`--web-host` 和 `--web-port` 改监听地址。选手以 `--host` 和 `--port` 连接。`--data` 指定记录目录，默认保存到本项目的 `data/`。查看全部选项可运行 `python -m gomoku --help` 与 `python -m gomoku.bots --help`。
 
 ## 调试与验收
