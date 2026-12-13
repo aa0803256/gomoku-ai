@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "game_id": "42e64098a2c74f4bb947b04444a881e0",
+  "tournament_id": "6cb30bce672d428294720216a1fe6651",
+  "sequence": 4,
+  "black": {
+    "player_id": "6d0074809eb64409bd4f6f708902b333",
+    "name": "mcts-64",
+    "algo_tag": "mcts",
+    "version": "1.0"
+  },
+  "white": {
+    "player_id": "ffcab5bf8de140d0bf54d8d312235bd5",
+    "name": "mcts-2s",
+    "algo_tag": "mcts",
+    "version": "1.0"
+  },
+  "opening_id": "balanced",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [
+    {
+      "x": 7,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 8
+    },
+    {
+      "x": 6,
+      "y": 6
+    }
+  ],
+  "seeds": {
+    "ffcab5bf8de140d0bf54d8d312235bd5": 43,
+    "6d0074809eb64409bd4f6f708902b333": 44
+  },
+  "moves": [
+    {
+      "turn": 5,
+      "x": 5,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 235,
+      "telemetry": {
+        "elapsed_ms": 235,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 6,
+      "x": 5,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "simulations": 472
+      }
+    },
+    {
+      "turn": 7,
+      "x": 9,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 235,
+      "telemetry": {
+        "elapsed_ms": 235,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 8,
+      "x": 4,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "simulations": 480
+      }
+    },
+    {
+      "turn": 9,
+      "x": 3,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 188,
+      "telemetry": {
+        "elapsed_ms": 188,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 10,
+      "x": 7,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "simulations": 438
+      }
+    },
+    {
+      "turn": 11,
+      "x": 8,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "simulations": 0
+      }
+    },
+    {
+      "turn": 12,
+      "x": 6,
+      "y": 5,
+      "color": 2,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "simulations": 422
+      }
+    },
+    {
+      "turn": 13,
+      "x": 9,
+      "y": 5,
+      "color": 1,
+      "elapsed_ms": 311,
+      "telemetry": {
+        "elapsed_ms": 311,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 14,
+      "x": 5,
+      "y": 4,
+      "color": 2,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "simulations": 84466
+      }
+    },
+    {
+      "turn": 15,
+      "x": 4,
+      "y": 3,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 16,
+      "x": 9,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "simulations": 0
+      }
+    }
+  ],
+  "result": {
+    "outcome": "WHITE_WIN",
+    "winner": "ffcab5bf8de140d0bf54d8d312235bd5",
+    "reason": "FIVE",
+    "winning_line": [
+      {
+        "x": 5,
+        "y": 4
+      },
+      {
+        "x": 6,
+        "y": 5
+      },
+      {
+        "x": 7,
+        "y": 6
+      },
+      {
+        "x": 8,
+        "y": 7
+      },
+      {
+        "x": 9,
+        "y": 8
+      }
+    ],
+    "finished_at": "2026-12-13T03:41:34.214391+00:00"
+  }
+}

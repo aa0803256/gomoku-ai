@@ -1,0 +1,1673 @@
+{
+  "measured_at": "2026-12-13T11:40:22.963457+08:00",
+  "commit": "892a47b799ddf1785b376243955eed3a2df4610d",
+  "dirty": false,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD"
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/bots/common.py": "6199d3202955e38edd92a0e4897f137e4b263659676f1b9ce7115ba01e1f6d48",
+    "gomoku/bots/alphabeta.py": "a44c98045a5c1d8aa7c34dcdfd7464189c68011d552163e67b4a1712ac07f3c4"
+  },
+  "settings": {
+    "baseline_file": "E:\\Doubao_space\\AI_course\\projects\\gomoku-ai-git\\docs\\experiments\\2026-12-12-search-baseline.json",
+    "repetitions": 3,
+    "budget_ms": 2000,
+    "fixed_depths": [
+      3,
+      4
+    ],
+    "id_max_depth": 8
+  },
+  "results": {
+    "incremental_vs_full": {
+      "depth_3": {
+        "win_now": {
+          "full": {
+            "move": [
+              7,
+              4
+            ],
+            "score": 1000000,
+            "depth": 3,
+            "nodes": 3,
+            "tt_hits": 0,
+            "median_elapsed_ms": 0.559,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.559,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.535,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.645,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              7,
+              4
+            ],
+            "score": 1000000,
+            "depth": 3,
+            "nodes": 3,
+            "tt_hits": 0,
+            "median_elapsed_ms": 0.781,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.781,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 1.32,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 3,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.61,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 0.72
+        },
+        "must_block": {
+          "full": {
+            "move": [
+              5,
+              0
+            ],
+            "score": 80,
+            "depth": 3,
+            "nodes": 54,
+            "tt_hits": 0,
+            "median_elapsed_ms": 10.753,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 10.753,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 10.275,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 12.929,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              5,
+              0
+            ],
+            "score": 80,
+            "depth": 3,
+            "nodes": 54,
+            "tt_hits": 0,
+            "median_elapsed_ms": 6.749,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 6.442,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 6.749,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 80,
+                "depth": 3,
+                "nodes": 54,
+                "tt_hits": 0,
+                "elapsed_ms": 10.224,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.59
+        },
+        "balanced": {
+          "full": {
+            "move": [
+              7,
+              8
+            ],
+            "score": 980,
+            "depth": 3,
+            "nodes": 220,
+            "tt_hits": 0,
+            "median_elapsed_ms": 33.981,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 41.213,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 33.981,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 32.758,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              7,
+              8
+            ],
+            "score": 980,
+            "depth": 3,
+            "nodes": 220,
+            "tt_hits": 0,
+            "median_elapsed_ms": 19.385,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 18.516,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 20.571,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 980,
+                "depth": 3,
+                "nodes": 220,
+                "tt_hits": 0,
+                "elapsed_ms": 19.385,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.75
+        },
+        "forcing_four": {
+          "full": {
+            "move": [
+              5,
+              7
+            ],
+            "score": 100080,
+            "depth": 3,
+            "nodes": 169,
+            "tt_hits": 0,
+            "median_elapsed_ms": 39.931,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 34.534,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 39.931,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 44.364,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              5,
+              7
+            ],
+            "score": 100080,
+            "depth": 3,
+            "nodes": 169,
+            "tt_hits": 0,
+            "median_elapsed_ms": 25.97,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 25.97,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 21.067,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 100080,
+                "depth": 3,
+                "nodes": 169,
+                "tt_hits": 0,
+                "elapsed_ms": 26.16,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.54
+        }
+      },
+      "depth_4": {
+        "win_now": {
+          "full": {
+            "move": [
+              7,
+              4
+            ],
+            "score": 1000000,
+            "depth": 4,
+            "nodes": 3,
+            "tt_hits": 0,
+            "median_elapsed_ms": 0.434,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.609,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.434,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.43,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              7,
+              4
+            ],
+            "score": 1000000,
+            "depth": 4,
+            "nodes": 3,
+            "tt_hits": 0,
+            "median_elapsed_ms": 0.611,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.739,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.611,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  4
+                ],
+                "score": 1000000,
+                "depth": 4,
+                "nodes": 3,
+                "tt_hits": 0,
+                "elapsed_ms": 0.6,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 0.71
+        },
+        "must_block": {
+          "full": {
+            "move": [
+              5,
+              0
+            ],
+            "score": 10,
+            "depth": 4,
+            "nodes": 289,
+            "tt_hits": 0,
+            "median_elapsed_ms": 57.522,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 52.082,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 57.522,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 67.164,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              5,
+              0
+            ],
+            "score": 10,
+            "depth": 4,
+            "nodes": 289,
+            "tt_hits": 0,
+            "median_elapsed_ms": 29.387,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 29.387,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 29.862,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "score": 10,
+                "depth": 4,
+                "nodes": 289,
+                "tt_hits": 0,
+                "elapsed_ms": 26.927,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.96
+        },
+        "balanced": {
+          "full": {
+            "move": [
+              7,
+              8
+            ],
+            "score": 0,
+            "depth": 4,
+            "nodes": 908,
+            "tt_hits": 0,
+            "median_elapsed_ms": 166.753,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 166.753,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 160.397,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 177.431,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              7,
+              8
+            ],
+            "score": 0,
+            "depth": 4,
+            "nodes": 908,
+            "tt_hits": 0,
+            "median_elapsed_ms": 102.073,
+            "runs": [
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 102.073,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 109.525,
+                "expired": false
+              },
+              {
+                "move": [
+                  7,
+                  8
+                ],
+                "score": 0,
+                "depth": 4,
+                "nodes": 908,
+                "tt_hits": 0,
+                "elapsed_ms": 95.45,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.63
+        },
+        "forcing_four": {
+          "full": {
+            "move": [
+              5,
+              7
+            ],
+            "score": 10080,
+            "depth": 4,
+            "nodes": 314,
+            "tt_hits": 0,
+            "median_elapsed_ms": 133.327,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 135.043,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 133.327,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 124.851,
+                "expired": false
+              }
+            ]
+          },
+          "incremental": {
+            "move": [
+              5,
+              7
+            ],
+            "score": 10080,
+            "depth": 4,
+            "nodes": 314,
+            "tt_hits": 0,
+            "median_elapsed_ms": 125.977,
+            "runs": [
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 125.977,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 123.924,
+                "expired": false
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "score": 10080,
+                "depth": 4,
+                "nodes": 314,
+                "tt_hits": 0,
+                "elapsed_ms": 128.818,
+                "expired": false
+              }
+            ]
+          },
+          "exact_match": true,
+          "speedup": 1.06
+        }
+      }
+    },
+    "tt_fixed_depth": {
+      "win_now": {
+        "depth": 4,
+        "tt_off": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "depth": 4,
+          "nodes": 3,
+          "tt_hits": 0,
+          "median_elapsed_ms": 0.62,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.824,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.62,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.614,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "depth": 4,
+          "nodes": 3,
+          "tt_hits": 0,
+          "median_elapsed_ms": 0.636,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.636,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.623,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 4,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.698,
+              "expired": false
+            }
+          ]
+        },
+        "score_match": true,
+        "node_reduction_ratio": 0.0
+      },
+      "must_block": {
+        "depth": 4,
+        "tt_off": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10,
+          "depth": 4,
+          "nodes": 289,
+          "tt_hits": 0,
+          "median_elapsed_ms": 34.491,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 32.006,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 37.179,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 34.491,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10,
+          "depth": 4,
+          "nodes": 289,
+          "tt_hits": 0,
+          "median_elapsed_ms": 30.605,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 30.605,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 27.541,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 289,
+              "tt_hits": 0,
+              "elapsed_ms": 31.081,
+              "expired": false
+            }
+          ]
+        },
+        "score_match": true,
+        "node_reduction_ratio": 0.0
+      },
+      "balanced": {
+        "depth": 4,
+        "tt_off": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 0,
+          "depth": 4,
+          "nodes": 908,
+          "tt_hits": 0,
+          "median_elapsed_ms": 104.106,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 908,
+              "tt_hits": 0,
+              "elapsed_ms": 103.178,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 908,
+              "tt_hits": 0,
+              "elapsed_ms": 116.591,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 908,
+              "tt_hits": 0,
+              "elapsed_ms": 104.106,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 0,
+          "depth": 4,
+          "nodes": 853,
+          "tt_hits": 19,
+          "median_elapsed_ms": 97.609,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 853,
+              "tt_hits": 19,
+              "elapsed_ms": 99.802,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 853,
+              "tt_hits": 19,
+              "elapsed_ms": 97.609,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 853,
+              "tt_hits": 19,
+              "elapsed_ms": 97.526,
+              "expired": false
+            }
+          ]
+        },
+        "score_match": true,
+        "node_reduction_ratio": 0.0606
+      },
+      "forcing_four": {
+        "depth": 4,
+        "tt_off": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 10080,
+          "depth": 4,
+          "nodes": 314,
+          "tt_hits": 0,
+          "median_elapsed_ms": 132.927,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 314,
+              "tt_hits": 0,
+              "elapsed_ms": 132.927,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 314,
+              "tt_hits": 0,
+              "elapsed_ms": 131.36,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 314,
+              "tt_hits": 0,
+              "elapsed_ms": 139.361,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 10080,
+          "depth": 4,
+          "nodes": 299,
+          "tt_hits": 15,
+          "median_elapsed_ms": 126.846,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 299,
+              "tt_hits": 15,
+              "elapsed_ms": 124.322,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 299,
+              "tt_hits": 15,
+              "elapsed_ms": 126.846,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 299,
+              "tt_hits": 15,
+              "elapsed_ms": 127.382,
+              "expired": false
+            }
+          ]
+        },
+        "score_match": true,
+        "node_reduction_ratio": 0.0478
+      }
+    },
+    "tt_iterative_deepening": {
+      "win_now": {
+        "budget_ms": 2000,
+        "max_depth": 8,
+        "tt_off": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "depth": 1,
+          "nodes": 3,
+          "tt_hits": 0,
+          "median_elapsed_ms": 0.803,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.075,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.803,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.789,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "depth": 1,
+          "nodes": 3,
+          "tt_hits": 0,
+          "median_elapsed_ms": 0.807,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.807,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.785,
+              "expired": false
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.913,
+              "expired": false
+            }
+          ]
+        }
+      },
+      "must_block": {
+        "budget_ms": 2000,
+        "max_depth": 8,
+        "tt_off": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 30,
+          "depth": 6,
+          "nodes": 16947,
+          "tt_hits": 0,
+          "median_elapsed_ms": 1999.476,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 14127,
+              "tt_hits": 0,
+              "elapsed_ms": 1996.554,
+              "expired": true
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 18149,
+              "tt_hits": 0,
+              "elapsed_ms": 1999.74,
+              "expired": true
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 16947,
+              "tt_hits": 0,
+              "elapsed_ms": 1999.476,
+              "expired": true
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 30,
+          "depth": 6,
+          "nodes": 17459,
+          "tt_hits": 714,
+          "median_elapsed_ms": 1999.722,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 17459,
+              "tt_hits": 714,
+              "elapsed_ms": 1999.722,
+              "expired": true
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 9970,
+              "depth": 7,
+              "nodes": 18718,
+              "tt_hits": 758,
+              "elapsed_ms": 1999.44,
+              "expired": true
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 14118,
+              "tt_hits": 481,
+              "elapsed_ms": 2000.568,
+              "expired": true
+            }
+          ]
+        }
+      },
+      "balanced": {
+        "budget_ms": 2000,
+        "max_depth": 8,
+        "tt_off": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 9970,
+          "depth": 5,
+          "nodes": 13708,
+          "tt_hits": 0,
+          "median_elapsed_ms": 1999.411,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 9970,
+              "depth": 5,
+              "nodes": 13281,
+              "tt_hits": 0,
+              "elapsed_ms": 1998.525,
+              "expired": true
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 9970,
+              "depth": 5,
+              "nodes": 15968,
+              "tt_hits": 0,
+              "elapsed_ms": 1999.411,
+              "expired": true
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 9970,
+              "depth": 5,
+              "nodes": 13708,
+              "tt_hits": 0,
+              "elapsed_ms": 2000.028,
+              "expired": true
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            7,
+            8
+          ],
+          "score": -30,
+          "depth": 6,
+          "nodes": 12794,
+          "tt_hits": 410,
+          "median_elapsed_ms": 1999.735,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 12794,
+              "tt_hits": 410,
+              "elapsed_ms": 2000.412,
+              "expired": true
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 14441,
+              "tt_hits": 461,
+              "elapsed_ms": 1998.974,
+              "expired": true
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 12542,
+              "tt_hits": 406,
+              "elapsed_ms": 1999.735,
+              "expired": true
+            }
+          ]
+        }
+      },
+      "forcing_four": {
+        "budget_ms": 2000,
+        "max_depth": 8,
+        "tt_off": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 1000000,
+          "depth": 5,
+          "nodes": 2542,
+          "tt_hits": 0,
+          "median_elapsed_ms": 432.887,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2542,
+              "tt_hits": 0,
+              "elapsed_ms": 432.887,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2542,
+              "tt_hits": 0,
+              "elapsed_ms": 408.209,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2542,
+              "tt_hits": 0,
+              "elapsed_ms": 456.145,
+              "expired": false
+            }
+          ]
+        },
+        "tt_on": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 1000000,
+          "depth": 5,
+          "nodes": 2092,
+          "tt_hits": 50,
+          "median_elapsed_ms": 378.899,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 378.899,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 368.102,
+              "expired": false
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 395.988,
+              "expired": false
+            }
+          ]
+        }
+      }
+    }
+  }
+}
