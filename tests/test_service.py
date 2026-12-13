@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from aiohttp.test_utils import TestClient, TestServer
 
+from gomoku.board import Board
 from gomoku.service import TournamentService
 from gomoku.web import create_app
 
@@ -114,6 +115,18 @@ class TournamentEndpoints(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(response.status, 400)
                 self.assertGreaterEqual((await response.json()).keys(), {"code", "message"})
         self.assertEqual((await self.create()).status, 201)
+
+    async def test_preset_openings_cover_eight_valid_openings_in_order(self):
+        response = await self.client.get("/api/openings")
+        self.assertEqual(response.status, 200)
+        openings = await response.json()
+        self.assertEqual([item["opening_id"] for item in openings], [
+            "empty", "balanced", "diagonal", "orthogonal", "knight", "huayue", "puyue", "shuxing",
+        ])
+        for item in openings:
+            board = Board.from_opening(item["initial_moves"])
+            self.assertEqual(item["move_count"], len(item["initial_moves"]))
+            self.assertGreater(board.empty_count, 0)
 
     async def test_published_games_drive_standings_and_history_after_restart(self):
         response = await self.create(openings=("diagonal",))
