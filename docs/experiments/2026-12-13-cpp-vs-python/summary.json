@@ -1,0 +1,360 @@
+{
+  "started_at": "2026-12-13T15:31:34.390795+08:00",
+  "finished_at": "2026-12-13T15:38:16.902059+08:00",
+  "duration_s": 402.511,
+  "tournament_ids": [
+    "91370e2f19064c979693cbac8b782ad3"
+  ],
+  "settings": {
+    "commit": "1bf0839dad4b6f3e3cf08df3e255b3809c82686b",
+    "dirty": false,
+    "mode": "round-robin",
+    "target": null,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "time_limit_ms": 2000,
+    "base_seed": 41,
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal",
+      "orthogonal",
+      "knight",
+      "huayue"
+    ],
+    "pairings": [
+      [
+        "py-enhanced",
+        "cpp-enhanced"
+      ]
+    ],
+    "bots": {
+      "py-enhanced": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "enhanced",
+        "--name",
+        "py-enhanced",
+        "--depth",
+        "8",
+        "--ordering",
+        "contiguous"
+      ],
+      "cpp-enhanced": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "cpp_enhanced",
+        "--name",
+        "cpp-enhanced",
+        "--depth",
+        "14",
+        "--ordering",
+        "contiguous",
+        "--pvs"
+      ]
+    }
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "7b0573d6970a2781e69aa998aebc86173fc3acb8909b58d0b3457cd2c2a5fcbd",
+    "gomoku/service.py": "52e77613a1b9902885e14573dc605115862f513c5d0d41a43306b8a853260f14",
+    "gomoku/protocol.py": "1af67ead57bb07d213e7f207985cf9ae0e4090b5b152d5e45fd427063dec015f",
+    "gomoku/bots/__init__.py": "5d7ef3f5325b454b554ecd93d5efdd541821b9ed92b70180dfb4615016161a08",
+    "gomoku/bots/client.py": "315ad143cbe41e7684734b13645c16f89225ac8b42e4f803a50179ca20ca39e1",
+    "gomoku/bots/common.py": "d8d50d9cd4bf4da3021c203c7c96c55153edf7c4a193379c40cf35d48c1349ae",
+    "gomoku/bots/greedy.py": "5dde941097c25e5034b1db17132efef6138c5656bfa3fd6cde3aa8b7e64c3005",
+    "gomoku/bots/mcts.py": "3f107babd0ef4b71c1988512036e580728f89c3541a6415b663a37d4a2dfe0bc",
+    "gomoku/bots/alphabeta.py": "8097a05b618c9c2e5d682ae0d06bbe68af214eb875675bd2f01ed60fca2f536b",
+    "gomoku/bots/cpp_engine.py": "97835271f4ed878763027f52e5a5e39108417ee8a9a3e1afd1765ccf433e5211",
+    "gomoku/bots/vcf.py": "b732a504c239048a7fd592b9b15ab3b29d3a1121d9dbc743354f3aafeea07c98",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+  },
+  "total_games": 12,
+  "total_formal_moves": 351,
+  "all_records_replayed": true,
+  "all_clients_online_after_games": true,
+  "standings": {
+    "py-enhanced": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 11,
+      "no_contests": 0
+    },
+    "cpp-enhanced": {
+      "wins": 11,
+      "draws": 0,
+      "losses": 1,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "py-enhanced": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6,
+        "no_contests": 0
+      }
+    },
+    "cpp-enhanced": {
+      "black": {
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    }
+  },
+  "head_to_head": {
+    "py-enhanced": {
+      "cpp-enhanced": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 11,
+        "no_contests": 0
+      }
+    },
+    "cpp-enhanced": {
+      "py-enhanced": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    }
+  },
+  "reasons": {
+    "FIVE": 12
+  },
+  "telemetry": {
+    "py-enhanced": {
+      "moves": 173,
+      "median_elapsed_ms": 1811,
+      "max_elapsed_ms": 1813,
+      "depth_distribution": {
+        "1": 36,
+        "5": 7,
+        "6": 58,
+        "7": 47,
+        "8": 25
+      },
+      "simulations": null
+    },
+    "cpp-enhanced": {
+      "moves": 178,
+      "median_elapsed_ms": 1796.0,
+      "max_elapsed_ms": 1813,
+      "depth_distribution": {
+        "1": 39,
+        "2": 10,
+        "3": 1,
+        "4": 7,
+        "5": 2,
+        "6": 3,
+        "9": 3,
+        "10": 10,
+        "11": 41,
+        "12": 32,
+        "13": 21,
+        "14": 9
+      },
+      "simulations": null
+    }
+  },
+  "elo": {
+    "ratings": {
+      "py-enhanced": {
+        "elo": 1303.2,
+        "games": 12,
+        "points": 1.0,
+        "win_rate": 0.0833,
+        "extremal": false
+      },
+      "cpp-enhanced": {
+        "elo": 1696.8,
+        "games": 12,
+        "points": 11.0,
+        "win_rate": 0.9167,
+        "extremal": false
+      }
+    },
+    "extremal": [],
+    "prior_draws": 0.5,
+    "note": "Bradley-Terry MLE centered at 1500 (scale=400, prior_draws=0.5 against virtual anchor)."
+  },
+  "games": [
+    {
+      "game_id": "fd5f42d3335d47179bec0fb5b6572cda",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "py-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 29,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "04ed29a9f72c4bfca4aae6ad17a3d10b",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "43b4cab29b39404ca12b3112f08d7cbf",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 24,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "ed7af21fb180419890df6e031888cc64",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 27,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "3d08c7d1e83d4aa181c312f74402a830",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 64,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "018d1ff1c86f4e1b9853ea1da3f70ce8",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "875dd1b25fea4a1885c4e1ea5c9b118e",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 7,
+      "opening_id": "orthogonal",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 28,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "d3c53a031adc4aae9f5099dcae91dae5",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 8,
+      "opening_id": "orthogonal",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "3fb06f333906406590b2088e29d84528",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 9,
+      "opening_id": "knight",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 44,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "10ee6a4ff54145eea46b53eea129a427",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 10,
+      "opening_id": "knight",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 15,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "8fb4df90b9b941d7a40714af044d72ca",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 11,
+      "opening_id": "huayue",
+      "black": "py-enhanced",
+      "white": "cpp-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 46,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "7e0decf14b924c978399a83e676a0026",
+      "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+      "sequence": 12,
+      "opening_id": "huayue",
+      "black": "cpp-enhanced",
+      "white": "py-enhanced",
+      "winner": "cpp-enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 21,
+      "initial_moves": 4
+    }
+  ]
+}

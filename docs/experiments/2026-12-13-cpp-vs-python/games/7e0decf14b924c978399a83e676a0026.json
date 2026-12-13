@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "game_id": "7e0decf14b924c978399a83e676a0026",
+  "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+  "sequence": 12,
+  "black": {
+    "player_id": "5ec0258cfd094560a429511355cc75eb",
+    "name": "cpp-enhanced",
+    "algo_tag": "cpp_enhanced",
+    "version": "1.0"
+  },
+  "white": {
+    "player_id": "5790c12a7ec04355b4bea5a4dda38d67",
+    "name": "py-enhanced",
+    "algo_tag": "enhanced",
+    "version": "1.0"
+  },
+  "opening_id": "huayue",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [
+    {
+      "x": 7,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 8
+    },
+    {
+      "x": 8,
+      "y": 7
+    },
+    {
+      "x": 6,
+      "y": 8
+    }
+  ],
+  "seeds": {
+    "5790c12a7ec04355b4bea5a4dda38d67": 51,
+    "5ec0258cfd094560a429511355cc75eb": 52
+  },
+  "moves": [
+    {
+      "turn": 5,
+      "x": 9,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 1085778,
+        "depth": 11,
+        "tt_hits": 49766
+      }
+    },
+    {
+      "turn": 6,
+      "x": 6,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 13168,
+        "depth": 6,
+        "tt_hits": 482
+      }
+    },
+    {
+      "turn": 7,
+      "x": 7,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 935089,
+        "depth": 12,
+        "tt_hits": 50251
+      }
+    },
+    {
+      "turn": 8,
+      "x": 6,
+      "y": 5,
+      "color": 2,
+      "elapsed_ms": 1390,
+      "telemetry": {
+        "elapsed_ms": 1390,
+        "nodes": 7906,
+        "depth": 8,
+        "tt_hits": 146
+      }
+    },
+    {
+      "turn": 9,
+      "x": 6,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 1110043,
+        "depth": 12,
+        "tt_hits": 50928
+      }
+    },
+    {
+      "turn": 10,
+      "x": 7,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 10485,
+        "depth": 7,
+        "tt_hits": 306
+      }
+    },
+    {
+      "turn": 11,
+      "x": 8,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 1797,
+      "telemetry": {
+        "elapsed_ms": 1797,
+        "nodes": 1059595,
+        "depth": 11,
+        "tt_hits": 67481
+      }
+    },
+    {
+      "turn": 12,
+      "x": 5,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 10107,
+        "depth": 6,
+        "tt_hits": 425
+      }
+    },
+    {
+      "turn": 13,
+      "x": 9,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 954565,
+        "depth": 12,
+        "tt_hits": 69572
+      }
+    },
+    {
+      "turn": 14,
+      "x": 10,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 9422,
+        "depth": 6,
+        "tt_hits": 288
+      }
+    },
+    {
+      "turn": 15,
+      "x": 9,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 264,
+      "telemetry": {
+        "elapsed_ms": 264,
+        "nodes": 173849,
+        "depth": 11,
+        "tt_hits": 18252
+      }
+    },
+    {
+      "turn": 16,
+      "x": 5,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 281,
+      "telemetry": {
+        "elapsed_ms": 281,
+        "nodes": 975,
+        "depth": 8,
+        "tt_hits": 8
+      }
+    },
+    {
+      "turn": 17,
+      "x": 4,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 18,
+      "x": 4,
+      "y": 5,
+      "color": 2,
+      "elapsed_ms": 358,
+      "telemetry": {
+        "elapsed_ms": 358,
+        "nodes": 1953,
+        "depth": 8,
+        "tt_hits": 72
+      }
+    },
+    {
+      "turn": 19,
+      "x": 3,
+      "y": 4,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 20,
+      "x": 9,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 21,
+      "x": 10,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 22,
+      "x": 11,
+      "y": 10,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 23,
+      "x": 11,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 24,
+      "x": 7,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 25,
+      "x": 12,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    }
+  ],
+  "result": {
+    "outcome": "BLACK_WIN",
+    "winner": "5ec0258cfd094560a429511355cc75eb",
+    "reason": "FIVE",
+    "winning_line": [
+      {
+        "x": 8,
+        "y": 9
+      },
+      {
+        "x": 9,
+        "y": 9
+      },
+      {
+        "x": 10,
+        "y": 9
+      },
+      {
+        "x": 11,
+        "y": 9
+      },
+      {
+        "x": 12,
+        "y": 9
+      }
+    ],
+    "finished_at": "2026-12-13T07:38:16.874678+00:00"
+  }
+}

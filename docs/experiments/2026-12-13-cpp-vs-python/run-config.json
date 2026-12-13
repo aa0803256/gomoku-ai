@@ -1,0 +1,54 @@
+{
+  "commit": "1bf0839dad4b6f3e3cf08df3e255b3809c82686b",
+  "dirty": false,
+  "mode": "round-robin",
+  "target": null,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "time_limit_ms": 2000,
+  "base_seed": 41,
+  "openings": [
+    "empty",
+    "balanced",
+    "diagonal",
+    "orthogonal",
+    "knight",
+    "huayue"
+  ],
+  "pairings": [
+    [
+      "py-enhanced",
+      "cpp-enhanced"
+    ]
+  ],
+  "bots": {
+    "py-enhanced": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "enhanced",
+      "--name",
+      "py-enhanced",
+      "--depth",
+      "8",
+      "--ordering",
+      "contiguous"
+    ],
+    "cpp-enhanced": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "cpp_enhanced",
+      "--name",
+      "cpp-enhanced",
+      "--depth",
+      "14",
+      "--ordering",
+      "contiguous",
+      "--pvs"
+    ]
+  }
+}

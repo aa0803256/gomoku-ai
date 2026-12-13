@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "game_id": "8fb4df90b9b941d7a40714af044d72ca",
+  "tournament_id": "91370e2f19064c979693cbac8b782ad3",
+  "sequence": 11,
+  "black": {
+    "player_id": "5790c12a7ec04355b4bea5a4dda38d67",
+    "name": "py-enhanced",
+    "algo_tag": "enhanced",
+    "version": "1.0"
+  },
+  "white": {
+    "player_id": "5ec0258cfd094560a429511355cc75eb",
+    "name": "cpp-enhanced",
+    "algo_tag": "cpp_enhanced",
+    "version": "1.0"
+  },
+  "opening_id": "huayue",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [
+    {
+      "x": 7,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 8
+    },
+    {
+      "x": 8,
+      "y": 7
+    },
+    {
+      "x": 6,
+      "y": 8
+    }
+  ],
+  "seeds": {
+    "5790c12a7ec04355b4bea5a4dda38d67": 51,
+    "5ec0258cfd094560a429511355cc75eb": 52
+  },
+  "moves": [
+    {
+      "turn": 5,
+      "x": 7,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 9140,
+        "depth": 6,
+        "tt_hits": 302
+      }
+    },
+    {
+      "turn": 6,
+      "x": 7,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 611751,
+        "depth": 13,
+        "tt_hits": 28798
+      }
+    },
+    {
+      "turn": 7,
+      "x": 9,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 8804,
+        "depth": 6,
+        "tt_hits": 383
+      }
+    },
+    {
+      "turn": 8,
+      "x": 6,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 674055,
+        "depth": 12,
+        "tt_hits": 39909
+      }
+    },
+    {
+      "turn": 9,
+      "x": 6,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 8482,
+        "depth": 6,
+        "tt_hits": 543
+      }
+    },
+    {
+      "turn": 10,
+      "x": 9,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 796300,
+        "depth": 11,
+        "tt_hits": 36340
+      }
+    },
+    {
+      "turn": 11,
+      "x": 7,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 11300,
+        "depth": 6,
+        "tt_hits": 391
+      }
+    },
+    {
+      "turn": 12,
+      "x": 8,
+      "y": 10,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 930022,
+        "depth": 11,
+        "tt_hits": 59428
+      }
+    },
+    {
+      "turn": 13,
+      "x": 5,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 10027,
+        "depth": 6,
+        "tt_hits": 363
+      }
+    },
+    {
+      "turn": 14,
+      "x": 7,
+      "y": 5,
+      "color": 2,
+      "elapsed_ms": 1797,
+      "telemetry": {
+        "elapsed_ms": 1797,
+        "nodes": 926464,
+        "depth": 11,
+        "tt_hits": 82771
+      }
+    },
+    {
+      "turn": 15,
+      "x": 6,
+      "y": 5,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 10667,
+        "depth": 6,
+        "tt_hits": 592
+      }
+    },
+    {
+      "turn": 16,
+      "x": 9,
+      "y": 11,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 813754,
+        "depth": 13,
+        "tt_hits": 72377
+      }
+    },
+    {
+      "turn": 17,
+      "x": 10,
+      "y": 12,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 8850,
+        "depth": 7,
+        "tt_hits": 462
+      }
+    },
+    {
+      "turn": 18,
+      "x": 9,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 913315,
+        "depth": 12,
+        "tt_hits": 73916
+      }
+    },
+    {
+      "turn": 19,
+      "x": 5,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 14128,
+        "depth": 6,
+        "tt_hits": 594
+      }
+    },
+    {
+      "turn": 20,
+      "x": 5,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 859692,
+        "depth": 12,
+        "tt_hits": 80247
+      }
+    },
+    {
+      "turn": 21,
+      "x": 4,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 9172,
+        "depth": 6,
+        "tt_hits": 393
+      }
+    },
+    {
+      "turn": 22,
+      "x": 3,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 798557,
+        "depth": 12,
+        "tt_hits": 78640
+      }
+    },
+    {
+      "turn": 23,
+      "x": 3,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 8084,
+        "depth": 6,
+        "tt_hits": 357
+      }
+    },
+    {
+      "turn": 24,
+      "x": 8,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 1343,
+      "telemetry": {
+        "elapsed_ms": 1343,
+        "nodes": 573687,
+        "depth": 14,
+        "tt_hits": 41435
+      }
+    },
+    {
+      "turn": 25,
+      "x": 5,
+      "y": 10,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 7966,
+        "depth": 7,
+        "tt_hits": 476
+      }
+    },
+    {
+      "turn": 26,
+      "x": 4,
+      "y": 11,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 778129,
+        "depth": 13,
+        "tt_hits": 59023
+      }
+    },
+    {
+      "turn": 27,
+      "x": 10,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 7311,
+        "depth": 7,
+        "tt_hits": 392
+      }
+    },
+    {
+      "turn": 28,
+      "x": 11,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 671694,
+        "depth": 13,
+        "tt_hits": 39185
+      }
+    },
+    {
+      "turn": 29,
+      "x": 2,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 9330,
+        "depth": 7,
+        "tt_hits": 556
+      }
+    },
+    {
+      "turn": 30,
+      "x": 1,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 730913,
+        "depth": 13,
+        "tt_hits": 38932
+      }
+    },
+    {
+      "turn": 31,
+      "x": 8,
+      "y": 11,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 6707,
+        "depth": 7,
+        "tt_hits": 360
+      }
+    },
+    {
+      "turn": 32,
+      "x": 7,
+      "y": 10,
+      "color": 2,
+      "elapsed_ms": 1796,
+      "telemetry": {
+        "elapsed_ms": 1796,
+        "nodes": 730474,
+        "depth": 13,
+        "tt_hits": 28024
+      }
+    },
+    {
+      "turn": 33,
+      "x": 6,
+      "y": 11,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 5581,
+        "depth": 7,
+        "tt_hits": 139
+      }
+    },
+    {
+      "turn": 34,
+      "x": 9,
+      "y": 10,
+      "color": 2,
+      "elapsed_ms": 828,
+      "telemetry": {
+        "elapsed_ms": 828,
+        "nodes": 248724,
+        "depth": 14,
+        "tt_hits": 16325
+      }
+    },
+    {
+      "turn": 35,
+      "x": 4,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 703,
+      "telemetry": {
+        "elapsed_ms": 703,
+        "nodes": 1852,
+        "depth": 8,
+        "tt_hits": 35
+      }
+    },
+    {
+      "turn": 36,
+      "x": 3,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 3124,
+        "depth": 14,
+        "tt_hits": 79
+      }
+    },
+    {
+      "turn": 37,
+      "x": 7,
+      "y": 12,
+      "color": 1,
+      "elapsed_ms": 468,
+      "telemetry": {
+        "elapsed_ms": 468,
+        "nodes": 1114,
+        "depth": 8,
+        "tt_hits": 20
+      }
+    },
+    {
+      "turn": 38,
+      "x": 8,
+      "y": 13,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1472,
+        "depth": 13,
+        "tt_hits": 142
+      }
+    },
+    {
+      "turn": 39,
+      "x": 5,
+      "y": 4,
+      "color": 1,
+      "elapsed_ms": 311,
+      "telemetry": {
+        "elapsed_ms": 311,
+        "nodes": 764,
+        "depth": 8,
+        "tt_hits": 10
+      }
+    },
+    {
+      "turn": 40,
+      "x": 4,
+      "y": 3,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 114,
+        "depth": 6,
+        "tt_hits": 67
+      }
+    },
+    {
+      "turn": 41,
+      "x": 5,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 234,
+      "telemetry": {
+        "elapsed_ms": 234,
+        "nodes": 548,
+        "depth": 8,
+        "tt_hits": 6
+      }
+    },
+    {
+      "turn": 42,
+      "x": 5,
+      "y": 11,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 46,
+        "depth": 4,
+        "tt_hits": 23
+      }
+    },
+    {
+      "turn": 43,
+      "x": 3,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 375,
+      "telemetry": {
+        "elapsed_ms": 375,
+        "nodes": 1326,
+        "depth": 8,
+        "tt_hits": 27
+      }
+    },
+    {
+      "turn": 44,
+      "x": 2,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 4,
+        "depth": 2,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 45,
+      "x": 6,
+      "y": 10,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 46,
+      "x": 9,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 47,
+      "x": 9,
+      "y": 12,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 48,
+      "x": 10,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 49,
+      "x": 7,
+      "y": 11,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 50,
+      "x": 12,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    }
+  ],
+  "result": {
+    "outcome": "WHITE_WIN",
+    "winner": "5ec0258cfd094560a429511355cc75eb",
+    "reason": "FIVE",
+    "winning_line": [
+      {
+        "x": 8,
+        "y": 10
+      },
+      {
+        "x": 9,
+        "y": 9
+      },
+      {
+        "x": 10,
+        "y": 8
+      },
+      {
+        "x": 11,
+        "y": 7
+      },
+      {
+        "x": 12,
+        "y": 6
+      }
+    ],
+    "finished_at": "2026-12-13T07:37:58.312707+00:00"
+  }
+}
