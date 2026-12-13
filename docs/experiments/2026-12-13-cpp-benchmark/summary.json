@@ -1,0 +1,1189 @@
+{
+  "measured_at": "2026-12-13T15:31:11.985437+08:00",
+  "commit": "a122c5776b159e67894e9a27dd8477e0ed43ade6",
+  "dirty": false,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD"
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/bots/common.py": "d8d50d9cd4bf4da3021c203c7c96c55153edf7c4a193379c40cf35d48c1349ae",
+    "gomoku/bots/alphabeta.py": "8097a05b618c9c2e5d682ae0d06bbe68af214eb875675bd2f01ed60fca2f536b",
+    "gomoku/bots/cpp_engine.py": "97835271f4ed878763027f52e5a5e39108417ee8a9a3e1afd1765ccf433e5211",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+  },
+  "settings": {
+    "baseline_file": "E:\\Doubao_space\\AI_course\\projects\\gomoku-ai-git\\docs\\experiments\\2026-12-12-search-baseline.json",
+    "fixed_depth": 4,
+    "budget_ms": 2000,
+    "repetitions": 3
+  },
+  "results": {
+    "fixed_depth": {
+      "win_now": {
+        "depth": 4,
+        "score_match": true,
+        "cpp_speedup_vs_py": 5.4,
+        "pvs_node_reduction": 0.0,
+        "py_enhanced": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 1.313,
+          "nodes_per_sec": 2284.8,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.313
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.537
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.161
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.243,
+          "nodes_per_sec": 12345.7,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.243
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.256
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.191
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.221,
+          "nodes_per_sec": 13574.7,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.212
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.221
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.311
+            }
+          ]
+        }
+      },
+      "must_block": {
+        "depth": 4,
+        "score_match": true,
+        "cpp_speedup_vs_py": 78.4,
+        "pvs_node_reduction": 0.0,
+        "py_enhanced": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10,
+          "median_depth": 4,
+          "median_nodes": 262,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 44.844,
+          "nodes_per_sec": 5842.5,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 44.844
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 50.291
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 40.835
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10,
+          "median_depth": 4,
+          "median_nodes": 262,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.572,
+          "nodes_per_sec": 458042.0,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.572
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.519
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.677
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10,
+          "median_depth": 4,
+          "median_nodes": 262,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.775,
+          "nodes_per_sec": 338064.5,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.775
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.829
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10,
+              "depth": 4,
+              "nodes": 262,
+              "tt_hits": 0,
+              "elapsed_ms": 0.522
+            }
+          ]
+        }
+      },
+      "balanced": {
+        "depth": 4,
+        "score_match": true,
+        "cpp_speedup_vs_py": 80.06,
+        "pvs_node_reduction": -0.019,
+        "py_enhanced": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 0,
+          "median_depth": 4,
+          "median_nodes": 843,
+          "median_tt_hits": 18,
+          "median_elapsed_ms": 154.353,
+          "nodes_per_sec": 5461.5,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 142.022
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 154.353
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 159.382
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 0,
+          "median_depth": 4,
+          "median_nodes": 843,
+          "median_tt_hits": 18,
+          "median_elapsed_ms": 1.928,
+          "nodes_per_sec": 437240.7,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 1.669
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 1.928
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 843,
+              "tt_hits": 18,
+              "elapsed_ms": 1.94
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            7,
+            8
+          ],
+          "score": 0,
+          "median_depth": 4,
+          "median_nodes": 859,
+          "median_tt_hits": 28,
+          "median_elapsed_ms": 1.988,
+          "nodes_per_sec": 432092.6,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 859,
+              "tt_hits": 28,
+              "elapsed_ms": 2.238
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 859,
+              "tt_hits": 28,
+              "elapsed_ms": 1.885
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": 0,
+              "depth": 4,
+              "nodes": 859,
+              "tt_hits": 28,
+              "elapsed_ms": 1.988
+            }
+          ]
+        }
+      },
+      "forcing_four": {
+        "depth": 4,
+        "score_match": true,
+        "cpp_speedup_vs_py": 107.51,
+        "pvs_node_reduction": 0.0,
+        "py_enhanced": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 10080,
+          "median_depth": 4,
+          "median_nodes": 506,
+          "median_tt_hits": 15,
+          "median_elapsed_ms": 237.708,
+          "nodes_per_sec": 2128.7,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 244.696
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 237.708
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 231.264
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 10080,
+          "median_depth": 4,
+          "median_nodes": 506,
+          "median_tt_hits": 15,
+          "median_elapsed_ms": 2.211,
+          "nodes_per_sec": 228855.7,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 2.319
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 1.734
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 2.211
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 10080,
+          "median_depth": 4,
+          "median_nodes": 506,
+          "median_tt_hits": 15,
+          "median_elapsed_ms": 2.2,
+          "nodes_per_sec": 230000.0,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 2.085
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 2.2
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 10080,
+              "depth": 4,
+              "nodes": 506,
+              "tt_hits": 15,
+              "elapsed_ms": 2.32
+            }
+          ]
+        }
+      }
+    },
+    "timed_2000ms": {
+      "win_now": {
+        "py_enhanced": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 1.201,
+          "nodes_per_sec": 2497.9,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.676
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.129
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 1.201
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.207,
+          "nodes_per_sec": 14492.8,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.207
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.2
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.229
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            7,
+            4
+          ],
+          "score": 1000000,
+          "median_depth": 1,
+          "median_nodes": 3,
+          "median_tt_hits": 0,
+          "median_elapsed_ms": 0.187,
+          "nodes_per_sec": 16042.8,
+          "runs": [
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.201
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.142
+            },
+            {
+              "move": [
+                7,
+                4
+              ],
+              "score": 1000000,
+              "depth": 1,
+              "nodes": 3,
+              "tt_hits": 0,
+              "elapsed_ms": 0.187
+            }
+          ]
+        }
+      },
+      "must_block": {
+        "py_enhanced": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 30,
+          "median_depth": 6,
+          "median_nodes": 14166,
+          "median_tt_hits": 481,
+          "median_elapsed_ms": 1991.203,
+          "nodes_per_sec": 7114.3,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 9565,
+              "tt_hits": 231,
+              "elapsed_ms": 1986.261
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 14795,
+              "tt_hits": 541,
+              "elapsed_ms": 1991.203
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 30,
+              "depth": 6,
+              "nodes": 14166,
+              "tt_hits": 481,
+              "elapsed_ms": 1999.382
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10040,
+          "median_depth": 11,
+          "median_nodes": 1035158,
+          "median_tt_hits": 43864,
+          "median_elapsed_ms": 2000.343,
+          "nodes_per_sec": 517490.3,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 811993,
+              "tt_hits": 33437,
+              "elapsed_ms": 2000.441
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 1035158,
+              "tt_hits": 43864,
+              "elapsed_ms": 2000.343
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 1065978,
+              "tt_hits": 45411,
+              "elapsed_ms": 2000.313
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            5,
+            0
+          ],
+          "score": 10040,
+          "median_depth": 11,
+          "median_nodes": 1014794,
+          "median_tt_hits": 45417,
+          "median_elapsed_ms": 2000.389,
+          "nodes_per_sec": 507298.3,
+          "runs": [
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 1014794,
+              "tt_hits": 45417,
+              "elapsed_ms": 2000.389
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 982398,
+              "tt_hits": 43406,
+              "elapsed_ms": 2000.403
+            },
+            {
+              "move": [
+                5,
+                0
+              ],
+              "score": 10040,
+              "depth": 11,
+              "nodes": 1022826,
+              "tt_hits": 45756,
+              "elapsed_ms": 2000.377
+            }
+          ]
+        }
+      },
+      "balanced": {
+        "py_enhanced": {
+          "move": [
+            7,
+            8
+          ],
+          "score": -30,
+          "median_depth": 6,
+          "median_nodes": 16855,
+          "median_tt_hits": 487,
+          "median_elapsed_ms": 1996.276,
+          "nodes_per_sec": 8443.2,
+          "runs": [
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 16898,
+              "tt_hits": 489,
+              "elapsed_ms": 1996.276
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 16253,
+              "tt_hits": 474,
+              "elapsed_ms": 1989.191
+            },
+            {
+              "move": [
+                7,
+                8
+              ],
+              "score": -30,
+              "depth": 6,
+              "nodes": 16855,
+              "tt_hits": 487,
+              "elapsed_ms": 1999.454
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            8,
+            6
+          ],
+          "score": -180,
+          "median_depth": 10,
+          "median_nodes": 1310974,
+          "median_tt_hits": 52834,
+          "median_elapsed_ms": 2000.47,
+          "nodes_per_sec": 655333.0,
+          "runs": [
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1289074,
+              "tt_hits": 52127,
+              "elapsed_ms": 2000.47
+            },
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1310974,
+              "tt_hits": 52834,
+              "elapsed_ms": 2000.35
+            },
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1312634,
+              "tt_hits": 52883,
+              "elapsed_ms": 2000.47
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            8,
+            6
+          ],
+          "score": -180,
+          "median_depth": 10,
+          "median_nodes": 1378173,
+          "median_tt_hits": 52153,
+          "median_elapsed_ms": 2000.387,
+          "nodes_per_sec": 688953.2,
+          "runs": [
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1361254,
+              "tt_hits": 51778,
+              "elapsed_ms": 2000.315
+            },
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1378173,
+              "tt_hits": 52153,
+              "elapsed_ms": 2000.387
+            },
+            {
+              "move": [
+                8,
+                6
+              ],
+              "score": -180,
+              "depth": 10,
+              "nodes": 1388624,
+              "tt_hits": 52446,
+              "elapsed_ms": 2000.397
+            }
+          ]
+        }
+      },
+      "forcing_four": {
+        "py_enhanced": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 1000000,
+          "median_depth": 5,
+          "median_nodes": 2092,
+          "median_tt_hits": 50,
+          "median_elapsed_ms": 350.758,
+          "nodes_per_sec": 5964.2,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 350.758
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 365.224
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 342.922
+            }
+          ]
+        },
+        "cpp_pvs_off": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 1000000,
+          "median_depth": 5,
+          "median_nodes": 2092,
+          "median_tt_hits": 50,
+          "median_elapsed_ms": 3.881,
+          "nodes_per_sec": 539036.3,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.881
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.756
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.952
+            }
+          ]
+        },
+        "cpp_pvs_on": {
+          "move": [
+            5,
+            7
+          ],
+          "score": 1000000,
+          "median_depth": 5,
+          "median_nodes": 2092,
+          "median_tt_hits": 50,
+          "median_elapsed_ms": 3.853,
+          "nodes_per_sec": 542953.5,
+          "runs": [
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.944
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.846
+            },
+            {
+              "move": [
+                5,
+                7
+              ],
+              "score": 1000000,
+              "depth": 5,
+              "nodes": 2092,
+              "tt_hits": 50,
+              "elapsed_ms": 3.853
+            }
+          ]
+        }
+      }
+    }
+  }
+}
