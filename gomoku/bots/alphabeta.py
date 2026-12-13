@@ -208,7 +208,7 @@ class EnhancedAlphaBeta(AlphaBeta):
             if remaining > 0:
                 move = find_vcf(board, color, now + min(0.100, remaining * 0.10))
                 if move is not None:
-                    return MoveDecision(*move, score=WIN_SCORE)
+                    return MoveDecision(*move, score=WIN_SCORE, vcf=1)
         return super().choose_move(board, color, deadline)
 
     def start_game(self, seed):

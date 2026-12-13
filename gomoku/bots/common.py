@@ -41,6 +41,7 @@ class MoveDecision:
     simulations: int | None = None
     score: int | None = None
     tt_hits: int | None = None
+    vcf: int | None = None
 
     def telemetry(self):
         metrics = {
@@ -48,6 +49,7 @@ class MoveDecision:
             "depth": self.depth,
             "simulations": self.simulations,
             "tt_hits": self.tt_hits,
+            "vcf": self.vcf,
         }
         return {name: value for name, value in metrics.items() if value is not None}
 

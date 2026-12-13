@@ -160,7 +160,8 @@ class CppEnhancedAlphaBeta:
             if not board.legal(x, y):
                 raise ValueError(f"C++ 引擎返回非法坐标：({x}, {y})")
             if vcf_hit:
-                return MoveDecision(x, y, nodes=nodes, depth=None, score=score, tt_hits=None)
+                return MoveDecision(x, y, nodes=nodes, depth=None, score=score,
+                                    tt_hits=None, vcf=1)
             return MoveDecision(x, y, nodes=nodes, depth=depth, score=score, tt_hits=tt_hits)
         except Exception:
             LOGGER.exception("C++ 引擎搜索失败或超时，已回收子进程并回退备用落点")

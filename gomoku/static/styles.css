@@ -154,9 +154,10 @@ h2 { font-size: 1.12rem; letter-spacing: .025em; }
 .panel { min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 .panel-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px 12px;
   min-height: 75px;
   padding: 15px clamp(14px, 2vw, 24px);
   border-bottom: 1px solid var(--border);
@@ -175,7 +176,7 @@ h2 { font-size: 1.12rem; letter-spacing: .025em; }
 .mode[data-mode="replay"] { background: var(--warning-bg); color: var(--warning); border-color: #684f37; }
 .arena .panel-header > div:first-child { margin-right: auto; }
 .arena-body { padding: clamp(12px, 2vw, 20px); }
-.versus, .board-frame, .board-caption, .replay-controls, .save-notice {
+.versus, .board-frame, .board-caption, .telemetry-strip, .replay-controls, .save-notice {
   width: min(100%, 532px);
   margin-inline: auto;
 }
@@ -233,6 +234,37 @@ h2 { font-size: 1.12rem; letter-spacing: .025em; }
 }
 #game-status[data-result="true"] { color: var(--accent-strong); }
 .coordinate { font-variant-numeric: tabular-nums; }
+.telemetry-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+.telemetry-strip[hidden] { display: none; }
+.telemetry-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface-raised);
+  color: var(--muted);
+  font-size: .75rem;
+  font-variant-numeric: tabular-nums;
+}
+.telemetry-chip[data-highlight="true"] {
+  border-color: #7c603e;
+  background: var(--warning-bg);
+  color: var(--warning);
+  font-weight: 600;
+}
+.button-compact { min-height: 34px; padding: 4px 10px; font-size: .78rem; }
+#toggle-numbers[aria-pressed="true"] {
+  border-color: #719787;
+  background: var(--accent-bg);
+  color: var(--accent-strong);
+}
 .replay-controls, .save-notice { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
 .timeline { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; color: var(--muted); font-size: .84rem; }
 .timeline input { width: 100%; min-height: 44px; margin: 0; padding: 0; accent-color: var(--accent); }

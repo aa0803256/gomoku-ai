@@ -7,7 +7,7 @@ import re
 FRAME_LIMIT = 8192
 VERSION = 1
 ID_PATTERN = re.compile(r"[a-f0-9]{32}")
-METRICS = ("elapsed_ms", "nodes", "depth", "simulations", "tt_hits")
+METRICS = ("elapsed_ms", "nodes", "depth", "simulations", "tt_hits", "vcf")
 
 
 class ProtocolError(ValueError):

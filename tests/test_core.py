@@ -60,6 +60,10 @@ class ProtocolTests(unittest.IsolatedAsyncioTestCase):
             validate_client(packet)
         packet.update(x=7, telemetry={"elapsed_ms": False})
         self.assertNotIn("telemetry", validate_client(packet))
+        packet.update(telemetry={"vcf": 1})
+        self.assertEqual(validate_client(packet)["telemetry"], {"vcf": 1})
+        packet.update(telemetry={"vcf": True})
+        self.assertNotIn("telemetry", validate_client(packet))
 
     def test_ready_keeps_only_fields_that_can_be_sent_back(self):
         game_id = "a" * 32

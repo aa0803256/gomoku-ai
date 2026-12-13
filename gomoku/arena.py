@@ -82,6 +82,10 @@ class Arena:
                 if packet.get("type") != "REGISTER":
                     writer.write(encode_frame({"type": "ERROR", "code": "NOT_REGISTERED",
                                                "message": "请先注册选手"}))
+                    try:
+                        await writer.drain()
+                    except (OSError, ConnectionError):
+                        pass
                     return None
                 packet = validate_client(packet)
             except FrameTooLong:
@@ -95,6 +99,10 @@ class Arena:
         if packet["protocol_version"] != VERSION:
             writer.write(encode_frame({"type": "ERROR", "code": "UNSUPPORTED_VERSION",
                                        "message": "支持的协议版本为 1"}))
+            try:
+                await writer.drain()
+            except (OSError, ConnectionError):
+                pass
             return None
         metadata = {key: packet[key].strip() for key in ("name", "algo_tag", "version")}
         metadata["player_id"] = uuid4().hex
@@ -385,6 +393,7 @@ class _Match:
             "white_id": self.sides[1], "turn": None if self.result else self.board.turn,
             "current_player_id": None if self.result else self.current,
             "board_state": self.board.snapshot(),
+            "move_history": [dict(move) for move in self.board.move_stack],
             "last_move": ((self.moves or self.board.move_stack)[-1]
                           if self.board.move_stack else None),
             "result": self.result,

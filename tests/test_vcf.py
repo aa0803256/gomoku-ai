@@ -97,6 +97,7 @@ class VcfEngineTests(unittest.TestCase):
         self.assertNotEqual(ordinary.score, WIN_SCORE)
         self.assertEqual((tactical.x, tactical.y, tactical.score), (7, 7, WIN_SCORE))
         self.assertIsNone(tactical.depth)
+        self.assertEqual(tactical.vcf, 1)
 
     def test_falls_back_to_alpha_beta_when_defender_can_counter(self):
         board = position(white=FORK, black=COUNTER)
@@ -170,6 +171,7 @@ class VcfCliTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual((move['type'], move['turn'], move['x'], move['y']),
                                  ('MOVE', board.turn, 7, 7))
                 self.assertNotIn('depth', move['telemetry'])
+                self.assertEqual(move['telemetry'].get('vcf'), 1)
                 writer.close()
                 await writer.wait_closed()
                 self.assertEqual(await asyncio.wait_for(process.wait(), 3), 0)

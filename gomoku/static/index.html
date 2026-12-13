@@ -44,6 +44,7 @@
             <p id="arena-subtitle">等待第一场比赛</p>
           </div>
           <span id="board-mode" class="mode">实况</span>
+          <button id="toggle-numbers" class="button button-secondary button-compact" type="button" aria-pressed="false">显示手数</button>
           <button id="back-live" class="button button-secondary" type="button" hidden>返回实况</button>
         </div>
         <div class="arena-body">
@@ -69,6 +70,7 @@
             <span id="turn-clock" hidden></span>
             <span id="last-move" class="coordinate">最近一手 —</span>
           </div>
+          <div id="move-telemetry" class="telemetry-strip" aria-label="本手搜索遥测" hidden></div>
           <p id="move-message" class="feedback" role="status" hidden></p>
           <div id="replay-controls" class="replay-controls" hidden>
             <label class="timeline" for="replay-slider">

@@ -1,4 +1,4 @@
-import { BOARD_SIZE, emptyBoard, replayPosition } from "./replay.mjs";
+import { BOARD_SIZE, emptyBoard, formatTelemetry, replayPosition } from "./replay.mjs";
 
 const $ = (id) => document.getElementById(id);
 const form = $("tournament-form");
@@ -41,6 +41,8 @@ let replay = null;
 let replayStep = 0;
 let playback = null;
 let turnEnds = null;
+let showMoveNumbers = false;
+let hoverMove = null;
 let moving = false;
 let stopping = false;
 let connected = false;
@@ -211,7 +213,19 @@ function boardCoordinates(move) {
   return `${columns[move.x]}${move.y + 1}`;
 }
 
-function drawBoard(board, lastMove, winningLine) {
+function buildMoveNumbers(moveHistory) {
+  if (!Array.isArray(moveHistory) || !moveHistory.length) return null;
+  const numbers = emptyBoard();
+  moveHistory.forEach((move, index) => {
+    if (Number.isInteger(move?.x) && Number.isInteger(move?.y) &&
+        move.x >= 0 && move.x < BOARD_SIZE && move.y >= 0 && move.y < BOARD_SIZE) {
+      numbers[move.y][move.x] = move.turn ?? index + 1;
+    }
+  });
+  return numbers;
+}
+
+function drawBoard(board, lastMove, winningLine, moveNumbers) {
   if (!context || !canvas.clientWidth) return;
   const dpr = Math.min(window.devicePixelRatio || 1, 3);
   const size = Math.round(canvas.clientWidth * dpr);
@@ -272,7 +286,31 @@ function drawBoard(board, lastMove, winningLine) {
       context.fillStyle = tint;
       context.fill();
       context.restore();
+      const num = showMoveNumbers ? moveNumbers?.[y]?.[x] : 0;
+      if (num > 0) {
+        context.fillStyle = color === 1 ? "#f3efe4" : "#231a12";
+        context.font = `700 ${num >= 100 ? "10.5px" : "12px"} system-ui, sans-serif`;
+        context.textAlign = "center";
+        context.textBaseline = "middle";
+        context.fillText(String(num), cx, cy + 0.5);
+      }
     }
+  }
+
+  if (canMove() && hoverMove && board[hoverMove.y]?.[hoverMove.x] === 0) {
+    const humanColor = live.game.human_id === live.game.black_id ? 1 : 2;
+    const cx = point(hoverMove.x);
+    const cy = point(hoverMove.y);
+    context.save();
+    context.globalAlpha = 0.42;
+    context.beginPath();
+    context.arc(cx, cy, radius, 0, Math.PI * 2);
+    context.fillStyle = humanColor === 1 ? "#1c1b20" : "#f7f3e8";
+    context.fill();
+    context.lineWidth = 1.5;
+    context.strokeStyle = humanColor === 1 ? "#d4d0c5" : "#4a331d";
+    context.stroke();
+    context.restore();
   }
 
   if (winningLine?.length > 1) {
@@ -289,12 +327,13 @@ function drawBoard(board, lastMove, winningLine) {
     context.stroke();
   }
   if (lastMove) {
+    const markerRadius = showMoveNumbers && moveNumbers?.[lastMove.y]?.[lastMove.x] ? radius * 0.86 : 6;
     context.beginPath();
-    context.arc(point(lastMove.x), point(lastMove.y), 6, 0, Math.PI * 2);
-    context.lineWidth = 4;
+    context.arc(point(lastMove.x), point(lastMove.y), markerRadius, 0, Math.PI * 2);
+    context.lineWidth = markerRadius > 7 ? 3.2 : 4;
     context.strokeStyle = "#4b1f16";
     context.stroke();
-    context.lineWidth = 2;
+    context.lineWidth = markerRadius > 7 ? 1.6 : 2;
     context.strokeStyle = "#ffc5a7";
     context.stroke();
   }
@@ -318,6 +357,7 @@ function renderBoard() {
   let blackName = playerName(game?.black_id, live.tournament);
   let whiteName = playerName(game?.white_id, live.tournament);
   let board = game?.board_state ?? blank;
+  let moveNumbers = buildMoveNumbers(game?.move_history);
   let lastMove = game?.last_move;
   let result = game?.result;
   let subtitle = fixture ? `第 ${fixture.sequence} 场 · ${openingName(fixture.opening_id)}` : "等待对局快照";
@@ -325,7 +365,7 @@ function renderBoard() {
 
   if (replay) {
     const position = replayPosition(replay, replayStep);
-    ({ board, lastMove, result } = position);
+    ({ board, moveNumbers, lastMove, result } = position);
     blackName = replay.black.name || replay.black.player_id;
     whiteName = replay.white.name || replay.white.player_id;
     subtitle = `第 ${replay.sequence} 场 · ${openingName(replay.opening_id)}`;
@@ -364,10 +404,20 @@ function renderBoard() {
   const latest = lastMove ? `${lastMove.color === 1 ? "黑" : "白"} ${boardCoordinates(lastMove)}` : "—";
   const elapsed = Number.isFinite(lastMove?.elapsed_ms) ? ` · ${lastMove.elapsed_ms} 毫秒` : "";
   $("last-move").textContent = `最近一手 ${latest}${elapsed}`;
+  const telemetryItems = formatTelemetry(lastMove?.telemetry);
+  const telemetryStrip = $("move-telemetry");
+  telemetryStrip.replaceChildren(...telemetryItems.map((item) => {
+    const chip = element("span", "telemetry-chip", item.label);
+    if (item.highlight) chip.dataset.highlight = "true";
+    return chip;
+  }));
+  telemetryStrip.hidden = telemetryItems.length === 0;
   canvas.setAttribute("aria-label", `15 × 15 棋盘，${status}，最近一手 ${latest}`);
-  canvas.dataset.playable = canMove();
+  const playable = canMove();
+  if (!playable) hoverMove = null;
+  canvas.dataset.playable = playable;
   updateClock();
-  drawBoard(board, lastMove, result?.winning_line);
+  drawBoard(board, lastMove, result?.winning_line, moveNumbers);
 }
 
 function matchSide(side, name) {
@@ -809,17 +859,52 @@ async function humanAction(payload) {
   }
 }
 
-canvas.addEventListener("click", (event) => {
-  if (!canMove()) return;
+function boardIntersectionAt(clientX, clientY) {
   const rect = canvas.getBoundingClientRect();
+  if (!rect.width || !rect.height) return null;
   const grid = (offset, size) => (offset * 600 / size - boardInset) / boardStep;
-  const column = grid(event.clientX - rect.left, rect.width);
-  const row = grid(event.clientY - rect.top, rect.height);
+  const column = grid(clientX - rect.left, rect.width);
+  const row = grid(clientY - rect.top, rect.height);
   const x = Math.round(column);
   const y = Math.round(row);
   if (Math.abs(column - x) > 0.45 || Math.abs(row - y) > 0.45 ||
-      live.game.board_state[y]?.[x] !== 0) return;
-  humanAction({ x, y, turn: live.game.turn });
+      live.game?.board_state?.[y]?.[x] !== 0) return null;
+  return { x, y };
+}
+
+canvas.addEventListener("mousemove", (event) => {
+  if (!canMove()) {
+    if (hoverMove) {
+      hoverMove = null;
+      renderBoard();
+    }
+    return;
+  }
+  const next = boardIntersectionAt(event.clientX, event.clientY);
+  if (next?.x !== hoverMove?.x || next?.y !== hoverMove?.y) {
+    hoverMove = next;
+    renderBoard();
+  }
+});
+canvas.addEventListener("mouseleave", () => {
+  if (hoverMove) {
+    hoverMove = null;
+    renderBoard();
+  }
+});
+canvas.addEventListener("click", (event) => {
+  if (!canMove()) return;
+  const point = boardIntersectionAt(event.clientX, event.clientY);
+  if (!point) return;
+  hoverMove = null;
+  humanAction({ ...point, turn: live.game.turn });
+});
+$("toggle-numbers").addEventListener("click", () => {
+  showMoveNumbers = !showMoveNumbers;
+  const button = $("toggle-numbers");
+  button.setAttribute("aria-pressed", String(showMoveNumbers));
+  button.textContent = showMoveNumbers ? "隐藏手数" : "显示手数";
+  renderBoard();
 });
 $("resign-human").addEventListener("click", () => humanAction({ resign: true }));
 
