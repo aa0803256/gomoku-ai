@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "game_id": "0408032aa8ce4aca98ef4aab3364f809",
+  "tournament_id": "e2e5265df2b44455bd913920392de777",
+  "sequence": 12,
+  "black": {
+    "player_id": "34411a6639f141b6a4e5069c44ad79be",
+    "name": "enhanced",
+    "algo_tag": "enhanced",
+    "version": "1.0"
+  },
+  "white": {
+    "player_id": "45ded9cb176447c18efe080bfdcd2fa9",
+    "name": "alphabeta",
+    "algo_tag": "alphabeta",
+    "version": "1.0"
+  },
+  "opening_id": "empty",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [],
+  "seeds": {
+    "45ded9cb176447c18efe080bfdcd2fa9": 43,
+    "34411a6639f141b6a4e5069c44ad79be": 44
+  },
+  "moves": [
+    {
+      "turn": 1,
+      "x": 7,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 18876,
+        "depth": 7,
+        "tt_hits": 654
+      }
+    },
+    {
+      "turn": 2,
+      "x": 7,
+      "y": 6,
+      "color": 2,
+      "elapsed_ms": 31,
+      "telemetry": {
+        "elapsed_ms": 31,
+        "nodes": 357,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 3,
+      "x": 6,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 15314,
+        "depth": 6,
+        "tt_hits": 660
+      }
+    },
+    {
+      "turn": 4,
+      "x": 8,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 30,
+      "telemetry": {
+        "elapsed_ms": 30,
+        "nodes": 281,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 5,
+      "x": 6,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 14666,
+        "depth": 6,
+        "tt_hits": 577
+      }
+    },
+    {
+      "turn": 6,
+      "x": 8,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 15,
+      "telemetry": {
+        "elapsed_ms": 15,
+        "nodes": 228,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 7,
+      "x": 6,
+      "y": 5,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 11676,
+        "depth": 7,
+        "tt_hits": 341
+      }
+    },
+    {
+      "turn": 8,
+      "x": 6,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 122,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 9,
+      "x": 5,
+      "y": 7,
+      "color": 1,
+      "elapsed_ms": 1811,
+      "telemetry": {
+        "elapsed_ms": 1811,
+        "nodes": 12486,
+        "depth": 7,
+        "tt_hits": 576
+      }
+    },
+    {
+      "turn": 10,
+      "x": 7,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 31,
+      "telemetry": {
+        "elapsed_ms": 31,
+        "nodes": 218,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 11,
+      "x": 5,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 10594,
+        "depth": 7,
+        "tt_hits": 333
+      }
+    },
+    {
+      "turn": 12,
+      "x": 9,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 14,
+      "telemetry": {
+        "elapsed_ms": 14,
+        "nodes": 245,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 13,
+      "x": 10,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 9722,
+        "depth": 7,
+        "tt_hits": 293
+      }
+    },
+    {
+      "turn": 14,
+      "x": 8,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 31,
+      "telemetry": {
+        "elapsed_ms": 31,
+        "nodes": 291,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 15,
+      "x": 8,
+      "y": 6,
+      "color": 1,
+      "elapsed_ms": 1813,
+      "telemetry": {
+        "elapsed_ms": 1813,
+        "nodes": 8565,
+        "depth": 7,
+        "tt_hits": 340
+      }
+    },
+    {
+      "turn": 16,
+      "x": 10,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 30,
+      "telemetry": {
+        "elapsed_ms": 30,
+        "nodes": 254,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 17,
+      "x": 11,
+      "y": 10,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "nodes": 8028,
+        "depth": 7,
+        "tt_hits": 171
+      }
+    },
+    {
+      "turn": 18,
+      "x": 9,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 46,
+      "telemetry": {
+        "elapsed_ms": 46,
+        "nodes": 285,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 19,
+      "x": 6,
+      "y": 4,
+      "color": 1,
+      "elapsed_ms": 265,
+      "telemetry": {
+        "elapsed_ms": 265,
+        "nodes": 1140,
+        "depth": 7,
+        "tt_hits": 15
+      }
+    },
+    {
+      "turn": 20,
+      "x": 6,
+      "y": 3,
+      "color": 2,
+      "elapsed_ms": 16,
+      "telemetry": {
+        "elapsed_ms": 16,
+        "nodes": 50,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 21,
+      "x": 7,
+      "y": 5,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 22,
+      "x": 9,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 14,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 53,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 23,
+      "x": 4,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    },
+    {
+      "turn": 24,
+      "x": 8,
+      "y": 4,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 5,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 25,
+      "x": 3,
+      "y": 9,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 1,
+        "depth": 1,
+        "tt_hits": 1
+      }
+    }
+  ],
+  "result": {
+    "outcome": "BLACK_WIN",
+    "winner": "34411a6639f141b6a4e5069c44ad79be",
+    "reason": "FIVE",
+    "winning_line": [
+      {
+        "x": 3,
+        "y": 9
+      },
+      {
+        "x": 4,
+        "y": 8
+      },
+      {
+        "x": 5,
+        "y": 7
+      },
+      {
+        "x": 6,
+        "y": 6
+      },
+      {
+        "x": 7,
+        "y": 5
+      }
+    ],
+    "finished_at": "2026-12-12T12:09:41.919670+00:00"
+  }
+}

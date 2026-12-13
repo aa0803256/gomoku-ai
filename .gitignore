@@ -1,7 +1,7 @@
 __pycache__/
 .venv/
 /data/
-/docs/
+/docs/superpowers/
 /.claude/
 /.env
 /.env.*

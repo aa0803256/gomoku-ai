@@ -1,0 +1,14 @@
+INFO 观战与赛事管理 http://127.0.0.1:50546
+INFO 选手 TCP 127.0.0.1:50545
+mcts 已注册到 127.0.0.1:50545，算法 mcts
+alphabeta 已注册到 127.0.0.1:50545，算法 alphabeta
+greedy 已注册到 127.0.0.1:50545，算法 greedy
+INFO 首页和三个选手已就绪 http://127.0.0.1:50546/
+对局 3dcb8b50694b49d6b60d2b2a2ea0d686 开始，执黑
+对局 3dcb8b50694b49d6b60d2b2a2ea0d686 开始，执白
+对局 3dcb8b50694b49d6b60d2b2a2ea0d686 结束，FIVE
+对局 3dcb8b50694b49d6b60d2b2a2ea0d686 结束，FIVE
+对局 e28a92d8d2ef494b9830a5105e0d9d52 开始，执白
+对局 e28a92d8d2ef494b9830a5105e0d9d52 结束，RESIGN
+对局 f71e6cf6df7444c59f261e93148e8320 开始，执白
+对局 f71e6cf6df7444c59f261e93148e8320 结束，RESIGN

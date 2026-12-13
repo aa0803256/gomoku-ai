@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+  "created_at": "2026-12-12T11:56:19.753581+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 41,
+  "players": [
+    {
+      "player_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "name": "alphabeta",
+      "algo_tag": "alphabeta",
+      "version": "1.0"
+    },
+    {
+      "player_id": "92ca0697f080478b8313482b0f48a40d",
+      "name": "enhanced",
+      "algo_tag": "enhanced",
+      "version": "1.0"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "empty",
+      "name": "空盘",
+      "move_count": 0,
+      "initial_moves": []
+    },
+    {
+      "opening_id": "balanced",
+      "name": "中心对峙",
+      "move_count": 4,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "opening_id": "diagonal",
+      "name": "对角开局",
+      "move_count": 2,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "a2437c88f3894a61aa7d444718e95e45",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "white_id": "92ca0697f080478b8313482b0f48a40d",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 41,
+        "92ca0697f080478b8313482b0f48a40d": 42
+      }
+    },
+    {
+      "game_id": "739ad2e5105e4a328e8725e2bb84e455",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black_id": "92ca0697f080478b8313482b0f48a40d",
+      "white_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 41,
+        "92ca0697f080478b8313482b0f48a40d": 42
+      }
+    },
+    {
+      "game_id": "fcd86b6c939d46b4a87f66a87c5848c5",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "white_id": "92ca0697f080478b8313482b0f48a40d",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 43,
+        "92ca0697f080478b8313482b0f48a40d": 44
+      }
+    },
+    {
+      "game_id": "43b8f88ea9b247a3bbfd366adca3cbf8",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black_id": "92ca0697f080478b8313482b0f48a40d",
+      "white_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 43,
+        "92ca0697f080478b8313482b0f48a40d": 44
+      }
+    },
+    {
+      "game_id": "9c7f0df16e1f4edd9970fe46b04d2a9f",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "white_id": "92ca0697f080478b8313482b0f48a40d",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 45,
+        "92ca0697f080478b8313482b0f48a40d": 46
+      }
+    },
+    {
+      "game_id": "a488f4878d84440fbbfd4f05460e47e5",
+      "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black_id": "92ca0697f080478b8313482b0f48a40d",
+      "white_id": "814e2d8d97ce4e75bcb224913e6c92cb",
+      "seeds": {
+        "814e2d8d97ce4e75bcb224913e6c92cb": 45,
+        "92ca0697f080478b8313482b0f48a40d": 46
+      }
+    }
+  ]
+}

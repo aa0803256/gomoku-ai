@@ -1,0 +1,38 @@
+{
+  "commit": "0951daea00d6b66596f5f7ed3fecaf802fdedd30",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "time_limit_ms": 2000,
+  "max_depth": 8,
+  "base_seed": 41,
+  "openings": [
+    "empty",
+    "balanced",
+    "diagonal"
+  ],
+  "commands": {
+    "vcf-off": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "enhanced",
+      "--depth",
+      "8",
+      "--name",
+      "vcf-off"
+    ],
+    "vcf-on": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "enhanced",
+      "--depth",
+      "8",
+      "--name",
+      "vcf-on",
+      "--vcf"
+    ]
+  }
+}

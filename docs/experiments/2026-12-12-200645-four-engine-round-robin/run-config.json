@@ -1,0 +1,50 @@
+{
+  "started_at": "2026-12-12T20:06:45.869469+08:00",
+  "settings": {
+    "rule": "freestyle",
+    "board_size": 15,
+    "time_limit_ms": 2000,
+    "base_seed": 41,
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal"
+    ],
+    "engine_cli_flags": {
+      "greedy": [],
+      "mcts": [
+        "--simulations",
+        "64"
+      ],
+      "alphabeta": [
+        "--depth",
+        "3"
+      ],
+      "enhanced": [
+        "--depth",
+        "8"
+      ]
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD"
+  },
+  "source_sha256": {
+    "gomoku/__init__.py": "698f9f910c38a02d7b150139d61cfe6a6234ef081d2f07de3428bbd58ff225d4",
+    "gomoku/__main__.py": "5e20e30250934b01f42c447ad4e5c50eacfca4123b65ce7b94f28e9091e52603",
+    "gomoku/arena.py": "7b0573d6970a2781e69aa998aebc86173fc3acb8909b58d0b3457cd2c2a5fcbd",
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/bots/__init__.py": "305174e1cc46001df6c02ee6446937f49ff76498d2135558f0576f18b8cd8851",
+    "gomoku/bots/__main__.py": "c850acf0cf827f459e48dc5ae578ec3e8767a5f38540937b297e5e68d6557310",
+    "gomoku/bots/alphabeta.py": "fc101564c9124896f222739bbc51b68a3f7be022c14d25d73b9237c4c19dce13",
+    "gomoku/bots/client.py": "7a0bd2e55008102b4a6b09d9a54359500ac429d8a616ba217fd976e153cb7c90",
+    "gomoku/bots/common.py": "6199d3202955e38edd92a0e4897f137e4b263659676f1b9ce7115ba01e1f6d48",
+    "gomoku/bots/greedy.py": "b4f1af982acc21dd3076fbef1a93384363c2caf9fca7262799126d6e4b94dba8",
+    "gomoku/bots/mcts.py": "8470ca256f3ceff5b06dd5646c11d4381953949191cd2b0eb0a49fc5d90d0f4e",
+    "gomoku/protocol.py": "1af67ead57bb07d213e7f207985cf9ae0e4090b5b152d5e45fd427063dec015f",
+    "gomoku/service.py": "562e9f37d11a73c03a1d4debf663b6ee52a7d7eef6239fd9d0f98d92448960de",
+    "gomoku/web.py": "64bf23feb28a38ff0df406aee873ab4c6d9e6fad142ab3aa5e5b49a57c2943e4"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "game_id": "933d8d0a5dd8478d95b2dbc3766a3339",
+  "tournament_id": "e2e5265df2b44455bd913920392de777",
+  "sequence": 20,
+  "black": {
+    "player_id": "45ded9cb176447c18efe080bfdcd2fa9",
+    "name": "alphabeta",
+    "algo_tag": "alphabeta",
+    "version": "1.0"
+  },
+  "white": {
+    "player_id": "76bb6433418c47829e1bad669a01e0d8",
+    "name": "mcts",
+    "algo_tag": "mcts",
+    "version": "1.0"
+  },
+  "opening_id": "balanced",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [
+    {
+      "x": 7,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 7
+    },
+    {
+      "x": 8,
+      "y": 8
+    },
+    {
+      "x": 6,
+      "y": 6
+    }
+  ],
+  "seeds": {
+    "76bb6433418c47829e1bad669a01e0d8": 46,
+    "45ded9cb176447c18efe080bfdcd2fa9": 47
+  },
+  "moves": [
+    {
+      "turn": 5,
+      "x": 7,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 30,
+      "telemetry": {
+        "elapsed_ms": 30,
+        "nodes": 220,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 6,
+      "x": 8,
+      "y": 9,
+      "color": 2,
+      "elapsed_ms": 313,
+      "telemetry": {
+        "elapsed_ms": 313,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 7,
+      "x": 9,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 31,
+      "telemetry": {
+        "elapsed_ms": 31,
+        "nodes": 213,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 8,
+      "x": 6,
+      "y": 7,
+      "color": 2,
+      "elapsed_ms": 250,
+      "telemetry": {
+        "elapsed_ms": 250,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 9,
+      "x": 6,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 14,
+      "telemetry": {
+        "elapsed_ms": 14,
+        "nodes": 149,
+        "depth": 3
+      }
+    },
+    {
+      "turn": 10,
+      "x": 5,
+      "y": 8,
+      "color": 2,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "simulations": 64
+      }
+    },
+    {
+      "turn": 11,
+      "x": 10,
+      "y": 8,
+      "color": 1,
+      "elapsed_ms": 0,
+      "telemetry": {
+        "elapsed_ms": 0,
+        "nodes": 2,
+        "depth": 3
+      }
+    }
+  ],
+  "result": {
+    "outcome": "BLACK_WIN",
+    "winner": "45ded9cb176447c18efe080bfdcd2fa9",
+    "reason": "FIVE",
+    "winning_line": [
+      {
+        "x": 6,
+        "y": 8
+      },
+      {
+        "x": 7,
+        "y": 8
+      },
+      {
+        "x": 8,
+        "y": 8
+      },
+      {
+        "x": 9,
+        "y": 8
+      },
+      {
+        "x": 10,
+        "y": 8
+      }
+    ],
+    "finished_at": "2026-12-12T12:10:31.954684+00:00"
+  }
+}

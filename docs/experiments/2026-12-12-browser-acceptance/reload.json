@@ -1,0 +1,19 @@
+{
+  "reload": {
+    "before": {
+      "opening": "第 1 场 · 空盘",
+      "turn": 2,
+      "black": "mcts",
+      "white": "alphabeta",
+      "last": "最近一手 黑 H8 · 0 毫秒"
+    },
+    "after": {
+      "opening": "第 1 场 · 空盘",
+      "turn": 3,
+      "black": "mcts",
+      "white": "alphabeta",
+      "last": "最近一手 白 H7 · 31 毫秒"
+    }
+  },
+  "stopRequested": true
+}

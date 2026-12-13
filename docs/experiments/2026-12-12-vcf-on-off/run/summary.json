@@ -1,0 +1,277 @@
+{
+  "config": {
+    "commit": "0951daea00d6b66596f5f7ed3fecaf802fdedd30",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "time_limit_ms": 2000,
+    "max_depth": 8,
+    "base_seed": 41,
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal"
+    ],
+    "commands": {
+      "vcf-off": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "enhanced",
+        "--depth",
+        "8",
+        "--name",
+        "vcf-off"
+      ],
+      "vcf-on": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "enhanced",
+        "--depth",
+        "8",
+        "--name",
+        "vcf-on",
+        "--vcf"
+      ]
+    }
+  },
+  "started_at": "2026-12-12T21:10:00.164074+08:00",
+  "finished_at": "2026-12-12T21:21:56.634200+08:00",
+  "duration_s": 716.468,
+  "tournament_id": "d1d5204736d449c88d9cfd46ca632cca",
+  "games": [
+    {
+      "sequence": 1,
+      "game_id": "e7fff606c9ba46d594b5124c5cdebd7c",
+      "opening": "empty",
+      "black": "vcf-off",
+      "white": "vcf-on",
+      "winner": "vcf-on",
+      "reason": "FIVE",
+      "moves": 108,
+      "reconfirmed_vcf_moves": [
+        {
+          "turn": 106,
+          "move": [
+            12,
+            5
+          ]
+        },
+        {
+          "turn": 108,
+          "move": [
+            12,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "game_id": "8c6821cc0fb146d9a1a449563b0f83ab",
+      "opening": "empty",
+      "black": "vcf-on",
+      "white": "vcf-off",
+      "winner": "vcf-on",
+      "reason": "FIVE",
+      "moves": 37,
+      "reconfirmed_vcf_moves": [
+        {
+          "turn": 33,
+          "move": [
+            8,
+            9
+          ]
+        },
+        {
+          "turn": 35,
+          "move": [
+            6,
+            9
+          ]
+        },
+        {
+          "turn": 37,
+          "move": [
+            4,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "game_id": "7564ab1c35e4438781f116d137304e04",
+      "opening": "balanced",
+      "black": "vcf-off",
+      "white": "vcf-on",
+      "winner": "vcf-on",
+      "reason": "FIVE",
+      "moves": 24,
+      "reconfirmed_vcf_moves": [
+        {
+          "turn": 20,
+          "move": [
+            5,
+            8
+          ]
+        },
+        {
+          "turn": 22,
+          "move": [
+            4,
+            8
+          ]
+        },
+        {
+          "turn": 24,
+          "move": [
+            2,
+            8
+          ]
+        },
+        {
+          "turn": 26,
+          "move": [
+            3,
+            7
+          ]
+        },
+        {
+          "turn": 28,
+          "move": [
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "game_id": "42a19e5716d848fcb821da0485b29f56",
+      "opening": "balanced",
+      "black": "vcf-on",
+      "white": "vcf-off",
+      "winner": "vcf-off",
+      "reason": "FIVE",
+      "moves": 26,
+      "reconfirmed_vcf_moves": []
+    },
+    {
+      "sequence": 5,
+      "game_id": "b4249d1c4d384731ad316187f5c2a6e9",
+      "opening": "diagonal",
+      "black": "vcf-off",
+      "white": "vcf-on",
+      "winner": "vcf-on",
+      "reason": "FIVE",
+      "moves": 96,
+      "reconfirmed_vcf_moves": [
+        {
+          "turn": 96,
+          "move": [
+            1,
+            2
+          ]
+        },
+        {
+          "turn": 98,
+          "move": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "game_id": "4ae62814dce440bda4c0daae378a652c",
+      "opening": "diagonal",
+      "black": "vcf-on",
+      "white": "vcf-off",
+      "winner": "vcf-on",
+      "reason": "FIVE",
+      "moves": 169,
+      "reconfirmed_vcf_moves": [
+        {
+          "turn": 169,
+          "move": [
+            14,
+            0
+          ]
+        },
+        {
+          "turn": 171,
+          "move": [
+            14,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "reasons": {
+    "FIVE": 6
+  },
+  "total_moves": 460,
+  "standings": {
+    "vcf-off": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 5,
+      "no_contests": 0
+    },
+    "vcf-on": {
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "vcf-off": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      }
+    },
+    "vcf-on": {
+      "black": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "referee_move_ms": {
+    "vcf-off": {
+      "count": 229,
+      "median": 1811,
+      "max": 1828
+    },
+    "vcf-on": {
+      "count": 231,
+      "median": 1812,
+      "max": 1813
+    }
+  },
+  "all_six_records_replayed": true,
+  "all_clients_online_after_games": true
+}

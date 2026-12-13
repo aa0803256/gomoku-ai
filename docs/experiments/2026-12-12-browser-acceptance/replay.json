@@ -1,0 +1,15 @@
+{
+  "gameId": "3dcb8b50694b49d6b60d2b2a2ea0d686",
+  "moves": 34,
+  "outcome": "WHITE_WIN",
+  "reason": "FIVE",
+  "displayed": {
+    "outcome": "白方胜 · 五连",
+    "last": "最近一手 白 D9 · 0 毫秒"
+  },
+  "testedSteps": [
+    0,
+    1,
+    34
+  ]
+}

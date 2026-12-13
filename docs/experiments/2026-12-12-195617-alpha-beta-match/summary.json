@@ -1,0 +1,142 @@
+{
+  "started_at": "2026-12-12T19:56:17.908961+08:00",
+  "finished_at": "2026-12-12T19:58:11.789376+08:00",
+  "duration_s": 112.062,
+  "tournament_id": "b0ec281c999342a2b2a549c26900e8b0",
+  "settings": {
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal"
+    ],
+    "time_limit_ms": 2000,
+    "base_seed": 41,
+    "alphabeta_fixed_depth": 3,
+    "enhanced_max_depth": 8
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "7b0573d6970a2781e69aa998aebc86173fc3acb8909b58d0b3457cd2c2a5fcbd",
+    "gomoku/service.py": "562e9f37d11a73c03a1d4debf663b6ee52a7d7eef6239fd9d0f98d92448960de",
+    "gomoku/protocol.py": "1af67ead57bb07d213e7f207985cf9ae0e4090b5b152d5e45fd427063dec015f",
+    "gomoku/bots/__init__.py": "305174e1cc46001df6c02ee6446937f49ff76498d2135558f0576f18b8cd8851",
+    "gomoku/bots/client.py": "7a0bd2e55008102b4a6b09d9a54359500ac429d8a616ba217fd976e153cb7c90",
+    "gomoku/bots/common.py": "6199d3202955e38edd92a0e4897f137e4b263659676f1b9ce7115ba01e1f6d48",
+    "gomoku/bots/alphabeta.py": "fc101564c9124896f222739bbc51b68a3f7be022c14d25d73b9237c4c19dce13"
+  },
+  "games": [
+    {
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "moves": 22,
+      "game_id": "a2437c88f3894a61aa7d444718e95e45",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE"
+    },
+    {
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "moves": 25,
+      "game_id": "739ad2e5105e4a328e8725e2bb84e455",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE"
+    },
+    {
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "moves": 48,
+      "game_id": "fcd86b6c939d46b4a87f66a87c5848c5",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE"
+    },
+    {
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "moves": 21,
+      "game_id": "43b8f88ea9b247a3bbfd366adca3cbf8",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE"
+    },
+    {
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "moves": 26,
+      "game_id": "9c7f0df16e1f4edd9970fe46b04d2a9f",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE"
+    },
+    {
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "moves": 19,
+      "game_id": "a488f4878d84440fbbfd4f05460e47e5",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE"
+    }
+  ],
+  "total_moves": 161,
+  "reasons": {
+    "FIVE": 6
+  },
+  "standings": {
+    "alphabeta": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 6,
+      "no_contests": 0
+    },
+    "enhanced": {
+      "wins": 6,
+      "draws": 0,
+      "losses": 0,
+      "no_contests": 0
+    }
+  },
+  "move_measurements": {
+    "alphabeta": {
+      "median_referee_move_ms": 16,
+      "max_referee_move_ms": 78,
+      "recorded_moves": 79,
+      "completed_depth_distribution": {
+        "3": 79
+      }
+    },
+    "enhanced": {
+      "median_referee_move_ms": 1811.0,
+      "max_referee_move_ms": 1828,
+      "recorded_moves": 82,
+      "completed_depth_distribution": {
+        "1": 17,
+        "5": 1,
+        "6": 25,
+        "7": 32,
+        "8": 7
+      }
+    }
+  },
+  "client_errors": {
+    "alphabeta": [],
+    "enhanced": []
+  },
+  "all_six_records_replayed": true,
+  "all_games_finished_normally": true,
+  "processes_connected_at_finish": true
+}

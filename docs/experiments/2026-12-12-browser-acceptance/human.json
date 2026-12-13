@@ -1,0 +1,19 @@
+{
+  "gameId": "e28a92d8d2ef494b9830a5105e0d9d52",
+  "tournamentId": "45d7b6dc3c284a2e97126cfa37d612bf",
+  "savedMoves": [
+    {
+      "x": 7,
+      "y": 7,
+      "color": 1
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "color": 2
+    }
+  ],
+  "outcome": "WHITE_WIN",
+  "reason": "RESIGN",
+  "foundInHistoryAfterAnotherGameStarted": true
+}

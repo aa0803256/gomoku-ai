@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "human",
+  "tournament_id": "ec01af717b494e8496cbbf4bb8af27ac",
+  "created_at": "2026-12-12T12:19:55.620276+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 1,
+  "players": [
+    {
+      "player_id": "1b1d313a34c44029abcd95f1e599a5c3",
+      "name": "本地玩家",
+      "algo_tag": "human",
+      "version": "1"
+    },
+    {
+      "player_id": "5d71e70705f14dce80ef64dc7505516b",
+      "name": "greedy",
+      "algo_tag": "greedy",
+      "version": "1.0"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "empty",
+      "name": "空盘",
+      "move_count": 0,
+      "initial_moves": []
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "f71e6cf6df7444c59f261e93148e8320",
+      "tournament_id": "ec01af717b494e8496cbbf4bb8af27ac",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black_id": "1b1d313a34c44029abcd95f1e599a5c3",
+      "white_id": "5d71e70705f14dce80ef64dc7505516b",
+      "human_id": "1b1d313a34c44029abcd95f1e599a5c3",
+      "seeds": {
+        "5d71e70705f14dce80ef64dc7505516b": 1
+      }
+    }
+  ]
+}

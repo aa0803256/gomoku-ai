@@ -1,0 +1,28 @@
+{
+  "experimental_commit": "0951daea00d6b66596f5f7ed3fecaf802fdedd30",
+  "source_game": "../2026-12-12-200645-four-engine-round-robin/games/f1a4620f44b94a8dba58e42302847a6c.json",
+  "referee_limit_ms": 2000,
+  "client_search_budget_ms": 1800,
+  "measurement": "offline call to the TCP client's move selection, cold table, three runs per setting; transport excluded",
+  "vcf_proof": {
+    "attacker": "white",
+    "sequence_with_unique_replies": [[4, 6], [5, 6], [5, 7], [7, 9], [7, 5]],
+    "remaining_wins_after_last_attack": [[4, 8], [9, 3]],
+    "defender_has_immediate_counterwin": false,
+    "verified_with": "Board.play, Board.undo, and Board.winning_line over legal points"
+  },
+  "positions": [
+    {
+      "turn": 28,
+      "ordinary_root_candidates_include_proof_start": false,
+      "vcf_off": {"move": [10, 7], "elapsed_ms": [1807.859, 1804.863, 1818.168], "depth": 6, "score": -8950},
+      "vcf_on": {"move": [4, 6], "elapsed_ms": [3.140, 2.917, 2.611], "depth": null, "score": 1000000}
+    },
+    {
+      "turn": 36,
+      "ordinary_root_candidates_include_proof_start": false,
+      "vcf_off": {"move": [5, 6], "elapsed_ms": [565.006, 568.306, 586.235], "depth": 8, "score": -1000000},
+      "vcf_on": {"move": [4, 6], "elapsed_ms": [3.105, 2.607, 3.191], "depth": null, "score": 1000000}
+    }
+  ]
+}

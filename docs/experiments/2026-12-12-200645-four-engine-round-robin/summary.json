@@ -1,0 +1,705 @@
+{
+  "started_at": "2026-12-12T20:06:45.869469+08:00",
+  "settings": {
+    "rule": "freestyle",
+    "board_size": 15,
+    "time_limit_ms": 2000,
+    "base_seed": 41,
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal"
+    ],
+    "engine_cli_flags": {
+      "greedy": [],
+      "mcts": [
+        "--simulations",
+        "64"
+      ],
+      "alphabeta": [
+        "--depth",
+        "3"
+      ],
+      "enhanced": [
+        "--depth",
+        "8"
+      ]
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD"
+  },
+  "source_sha256": {
+    "gomoku/__init__.py": "698f9f910c38a02d7b150139d61cfe6a6234ef081d2f07de3428bbd58ff225d4",
+    "gomoku/__main__.py": "5e20e30250934b01f42c447ad4e5c50eacfca4123b65ce7b94f28e9091e52603",
+    "gomoku/arena.py": "7b0573d6970a2781e69aa998aebc86173fc3acb8909b58d0b3457cd2c2a5fcbd",
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/bots/__init__.py": "305174e1cc46001df6c02ee6446937f49ff76498d2135558f0576f18b8cd8851",
+    "gomoku/bots/__main__.py": "c850acf0cf827f459e48dc5ae578ec3e8767a5f38540937b297e5e68d6557310",
+    "gomoku/bots/alphabeta.py": "fc101564c9124896f222739bbc51b68a3f7be022c14d25d73b9237c4c19dce13",
+    "gomoku/bots/client.py": "7a0bd2e55008102b4a6b09d9a54359500ac429d8a616ba217fd976e153cb7c90",
+    "gomoku/bots/common.py": "6199d3202955e38edd92a0e4897f137e4b263659676f1b9ce7115ba01e1f6d48",
+    "gomoku/bots/greedy.py": "b4f1af982acc21dd3076fbef1a93384363c2caf9fca7262799126d6e4b94dba8",
+    "gomoku/bots/mcts.py": "8470ca256f3ceff5b06dd5646c11d4381953949191cd2b0eb0a49fc5d90d0f4e",
+    "gomoku/protocol.py": "1af67ead57bb07d213e7f207985cf9ae0e4090b5b152d5e45fd427063dec015f",
+    "gomoku/service.py": "562e9f37d11a73c03a1d4debf663b6ee52a7d7eef6239fd9d0f98d92448960de",
+    "gomoku/web.py": "64bf23feb28a38ff0df406aee873ab4c6d9e6fad142ab3aa5e5b49a57c2943e4"
+  },
+  "finished_at": "2026-12-12T20:15:52.871614+08:00",
+  "duration_s": 545.14,
+  "tournament_id": "e2e5265df2b44455bd913920392de777",
+  "games": [
+    {
+      "sequence": 1,
+      "game_id": "156e72e0a1aa41a09b8ab18d9f863bce",
+      "opening_id": "empty",
+      "black": "greedy",
+      "white": "mcts",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 11,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 2,
+      "game_id": "8458c2889729455f919e73359c601dd6",
+      "opening_id": "empty",
+      "black": "mcts",
+      "white": "greedy",
+      "winner": "greedy",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 16,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 3,
+      "game_id": "219dc229b68747c8a92d814070ca2782",
+      "opening_id": "empty",
+      "black": "greedy",
+      "white": "alphabeta",
+      "winner": "alphabeta",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 26,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 4,
+      "game_id": "7472c65088d649d29518c7bd976993c9",
+      "opening_id": "empty",
+      "black": "alphabeta",
+      "white": "greedy",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 29,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 5,
+      "game_id": "e5ab68a8301d441fb3d7a9775bd8201c",
+      "opening_id": "empty",
+      "black": "greedy",
+      "white": "enhanced",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 97,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 6,
+      "game_id": "1e863add6c1f485a9f8dbc71ec1487be",
+      "opening_id": "empty",
+      "black": "enhanced",
+      "white": "greedy",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 27,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 7,
+      "game_id": "a779604829ba469ebfe0771976247d61",
+      "opening_id": "empty",
+      "black": "mcts",
+      "white": "alphabeta",
+      "winner": "alphabeta",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 10,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 8,
+      "game_id": "430ae33159644c3e95798e8e85718910",
+      "opening_id": "empty",
+      "black": "alphabeta",
+      "white": "mcts",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 9,
+      "game_id": "649f709af32540d6a098668dfd1855a0",
+      "opening_id": "empty",
+      "black": "mcts",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 18,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 10,
+      "game_id": "e6ee06387948432288350963b9ada765",
+      "opening_id": "empty",
+      "black": "enhanced",
+      "white": "mcts",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 11,
+      "game_id": "8f1ce59d1ba14f079021fe11c8e2bb0e",
+      "opening_id": "empty",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 26,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 12,
+      "game_id": "0408032aa8ce4aca98ef4aab3364f809",
+      "opening_id": "empty",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 25,
+      "initial_moves": 0
+    },
+    {
+      "sequence": 13,
+      "game_id": "093a571b7c6a49fab61f1e86ae949293",
+      "opening_id": "balanced",
+      "black": "greedy",
+      "white": "mcts",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 15,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 14,
+      "game_id": "635128c7606440b4ac9c43a58f4743af",
+      "opening_id": "balanced",
+      "black": "mcts",
+      "white": "greedy",
+      "winner": "greedy",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 16,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 15,
+      "game_id": "b8f1f92e05814e8da3b53012da82dd53",
+      "opening_id": "balanced",
+      "black": "greedy",
+      "white": "alphabeta",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 59,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 16,
+      "game_id": "def8b68951cf4c69b9c74548bf7ba447",
+      "opening_id": "balanced",
+      "black": "alphabeta",
+      "white": "greedy",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 25,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 17,
+      "game_id": "f35cce7e0c1842c2b4e81d688faa91b4",
+      "opening_id": "balanced",
+      "black": "greedy",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 36,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 18,
+      "game_id": "2cb4afef3648499688185e6a5bd361ad",
+      "opening_id": "balanced",
+      "black": "enhanced",
+      "white": "greedy",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 23,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 19,
+      "game_id": "5f9c05f2394747eda654ab8c15839949",
+      "opening_id": "balanced",
+      "black": "mcts",
+      "white": "alphabeta",
+      "winner": "alphabeta",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 8,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 20,
+      "game_id": "933d8d0a5dd8478d95b2dbc3766a3339",
+      "opening_id": "balanced",
+      "black": "alphabeta",
+      "white": "mcts",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 7,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 21,
+      "game_id": "915460400f7b42b8aa6fe6546f3210b7",
+      "opening_id": "balanced",
+      "black": "mcts",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 8,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 22,
+      "game_id": "907c4a6ce6aa41be9516e459c7ac319f",
+      "opening_id": "balanced",
+      "black": "enhanced",
+      "white": "mcts",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 7,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 23,
+      "game_id": "f1a4620f44b94a8dba58e42302847a6c",
+      "opening_id": "balanced",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 39,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 24,
+      "game_id": "9a567bee4106438ba84b66b357d6e6e9",
+      "opening_id": "balanced",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 21,
+      "initial_moves": 4
+    },
+    {
+      "sequence": 25,
+      "game_id": "d472591777134effabd5d3243de22f8b",
+      "opening_id": "diagonal",
+      "black": "greedy",
+      "white": "mcts",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 49,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 26,
+      "game_id": "42fd81bb0bd7462f99b45c69577bc66f",
+      "opening_id": "diagonal",
+      "black": "mcts",
+      "white": "greedy",
+      "winner": "greedy",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 60,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 27,
+      "game_id": "f97f48a5454e4d8582302fd0e5f0bf62",
+      "opening_id": "diagonal",
+      "black": "greedy",
+      "white": "alphabeta",
+      "winner": "greedy",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 37,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 28,
+      "game_id": "4528fe6e3168423b88e1e8980928fca1",
+      "opening_id": "diagonal",
+      "black": "alphabeta",
+      "white": "greedy",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 29,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 29,
+      "game_id": "332e2fa949c44633aefdccc841e691ae",
+      "opening_id": "diagonal",
+      "black": "greedy",
+      "white": "enhanced",
+      "winner": null,
+      "outcome": "DRAW",
+      "reason": "BOARD_FULL",
+      "formal_moves": 223,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 30,
+      "game_id": "0eaa565e25f74a5cb6c2b31149384f75",
+      "opening_id": "diagonal",
+      "black": "enhanced",
+      "white": "greedy",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 15,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 31,
+      "game_id": "465687105bbb4849a1d7bc98a250aff7",
+      "opening_id": "diagonal",
+      "black": "mcts",
+      "white": "alphabeta",
+      "winner": "alphabeta",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 16,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 32,
+      "game_id": "d8136f0f3d364a18a850ac2df234d01e",
+      "opening_id": "diagonal",
+      "black": "alphabeta",
+      "white": "mcts",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 33,
+      "game_id": "f703c5d1f1fe4d71ba35874bb59c8739",
+      "opening_id": "diagonal",
+      "black": "mcts",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 12,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 34,
+      "game_id": "8fead4eaaee542e7aa2f11f9726ca1d2",
+      "opening_id": "diagonal",
+      "black": "enhanced",
+      "white": "mcts",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 15,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 35,
+      "game_id": "b981a038273e45cd969ea3c968e3a619",
+      "opening_id": "diagonal",
+      "black": "alphabeta",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 26,
+      "initial_moves": 2
+    },
+    {
+      "sequence": 36,
+      "game_id": "69b8e944efc2437d9f76df43270fdc3a",
+      "opening_id": "diagonal",
+      "black": "enhanced",
+      "white": "alphabeta",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 2
+    }
+  ],
+  "total_formal_moves": 1105,
+  "reasons": {
+    "FIVE": 35,
+    "BOARD_FULL": 1
+  },
+  "standings": {
+    "greedy": {
+      "wins": 9,
+      "draws": 1,
+      "losses": 8,
+      "no_contests": 0
+    },
+    "mcts": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 18,
+      "no_contests": 0
+    },
+    "alphabeta": {
+      "wins": 11,
+      "draws": 0,
+      "losses": 7,
+      "no_contests": 0
+    },
+    "enhanced": {
+      "wins": 15,
+      "draws": 1,
+      "losses": 2,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "greedy": {
+      "black": {
+        "wins": 6,
+        "draws": 1,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 6,
+        "no_contests": 0
+      }
+    },
+    "mcts": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 9,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 9,
+        "no_contests": 0
+      }
+    },
+    "alphabeta": {
+      "black": {
+        "wins": 7,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 4,
+        "draws": 0,
+        "losses": 5,
+        "no_contests": 0
+      }
+    },
+    "enhanced": {
+      "black": {
+        "wins": 9,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 6,
+        "draws": 1,
+        "losses": 2,
+        "no_contests": 0
+      }
+    }
+  },
+  "by_opponent": {
+    "greedy": {
+      "mcts": {
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 4,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 4,
+        "no_contests": 0
+      }
+    },
+    "mcts": {
+      "greedy": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 6,
+        "no_contests": 0
+      }
+    },
+    "alphabeta": {
+      "greedy": {
+        "wins": 4,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "mcts": {
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "no_contests": 0
+      }
+    },
+    "enhanced": {
+      "greedy": {
+        "wins": 4,
+        "draws": 1,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "mcts": {
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    }
+  },
+  "move_measurements": {
+    "greedy": {
+      "count": 397,
+      "median_referee_ms": 0,
+      "max_referee_ms": 16,
+      "telemetry_counts": {}
+    },
+    "mcts": {
+      "count": 157,
+      "median_referee_ms": 296,
+      "max_referee_ms": 500,
+      "telemetry_counts": {
+        "simulations:64": 134,
+        "simulations:0": 23
+      }
+    },
+    "alphabeta": {
+      "count": 220,
+      "median_referee_ms": 31.0,
+      "max_referee_ms": 140,
+      "telemetry_counts": {
+        "depth:3": 220
+      }
+    },
+    "enhanced": {
+      "count": 331,
+      "median_referee_ms": 1812,
+      "max_referee_ms": 1828,
+      "telemetry_counts": {
+        "depth:6": 165,
+        "depth:7": 55,
+        "depth:5": 56,
+        "depth:1": 34,
+        "depth:2": 1,
+        "depth:8": 14,
+        "depth:3": 6
+      }
+    }
+  },
+  "client_diagnostics": {
+    "greedy": [],
+    "mcts": [],
+    "alphabeta": [],
+    "enhanced": []
+  },
+  "replayed_records": 36,
+  "processes_running_at_finish": true
+}
