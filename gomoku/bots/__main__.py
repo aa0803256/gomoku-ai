@@ -22,6 +22,8 @@ def main(argv=None):
                         help="候选点排序模式（默认 contiguous，可选 jump 识别跳棋型）")
     parser.add_argument('--rollout', choices=('random', 'heuristic'), default='random',
                         help="MCTS 模拟策略（默认 random，可选 heuristic 增量威胁与估值截断）")
+    parser.add_argument('--pvs', action='store_true',
+                        help="在 cpp_enhanced 中启用主变搜索（PVS），默认关闭")
     args = parser.parse_args(argv)
     if not 1 <= args.port <= 65_535:
         parser.error("TCP 端口应为 1～65,535")
@@ -29,7 +31,7 @@ def main(argv=None):
     try:
         asyncio.run(run_client(args.host, args.port, args.name or args.algo, args.algo,
                                depth=args.depth, simulations=args.simulations, vcf=args.vcf,
-                               ordering=args.ordering, rollout=args.rollout))
+                               ordering=args.ordering, rollout=args.rollout, pvs=args.pvs))
     except (OSError, ProtocolError, asyncio.IncompleteReadError) as error:
         logging.error("选手连接结束：%s", error)
         return 1

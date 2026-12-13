@@ -59,9 +59,9 @@ async def _send(writer, packet):
 
 
 async def run_client(host, port, name, algorithm, *, depth=None, simulations=None, vcf=False,
-                     ordering='contiguous', rollout='random'):
+                     ordering='contiguous', rollout='random', pvs=False):
     engine = create_engine(algorithm, depth=depth, simulations=simulations, vcf=vcf,
-                           ordering=ordering, rollout=rollout)
+                           ordering=ordering, rollout=rollout, pvs=pvs)
     reader, writer = await asyncio.open_connection(host, port, limit=FRAME_LIMIT + 1)
     game = None
     try:
@@ -112,5 +112,8 @@ async def run_client(host, port, name, algorithm, *, depth=None, simulations=Non
             elif kind == 'ERROR':
                 LOGGER.warning("主控拒绝消息：%s %s", message.get('code'), message.get('message'))
     finally:
+        close = getattr(engine, 'close', None)
+        if close is not None:
+            close()
         writer.close()
         await writer.wait_closed()

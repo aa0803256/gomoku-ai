@@ -33,7 +33,9 @@ TRACKED_FILES = (
     "gomoku/bots/greedy.py",
     "gomoku/bots/mcts.py",
     "gomoku/bots/alphabeta.py",
+    "gomoku/bots/cpp_engine.py",
     "gomoku/bots/vcf.py",
+    "cpp/gomoku_engine.cpp",
 )
 
 
@@ -72,7 +74,13 @@ def parse_bot_spec(spec):
         if rollout not in ("random", "heuristic"):
             raise ValueError(f"无效的 rollout：{rollout}")
         cli_args.extend(["--rollout", rollout])
-    unknown = set(options) - {"depth", "simulations", "vcf", "ordering", "rollout"}
+    if "pvs" in options:
+        flag = options["pvs"].lower()
+        if flag in ("1", "true", "yes", "on"):
+            cli_args.append("--pvs")
+        elif flag not in ("0", "false", "no", "off"):
+            raise ValueError(f"无效的 pvs 开关：{options['pvs']}")
+    unknown = set(options) - {"depth", "simulations", "vcf", "ordering", "rollout", "pvs"}
     if unknown:
         raise ValueError(f"不支持的选手参数：{', '.join(sorted(unknown))}")
     return {"name": name, "algo": algo, "options": options, "cli_args": cli_args}
