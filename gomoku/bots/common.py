@@ -77,37 +77,72 @@ def nearby_moves(board, deadline):
     return points
 
 
-def patterns_at(cells, x, y, color):
+def _jump_extension(cells, x, y, dx, dy, color):
+    nx, ny = x + dx, y + dy
+    length = 0
+    while 0 <= nx < SIZE and 0 <= ny < SIZE and cells[ny][nx] == color:
+        length += 1
+        nx += dx
+        ny += dy
+    end_open = 0 <= nx < SIZE and 0 <= ny < SIZE and cells[ny][nx] == 0
+    return length, end_open
+
+
+def patterns_at(cells, x, y, color, *, jump=False):
     score = 0
     for dx, dy in DIRECTIONS:
-        length = 1
-        ends = 0
-        for direction in (-1, 1):
-            step_x, step_y = dx * direction, dy * direction
-            nx, ny = x + step_x, y + step_y
-            while 0 <= nx < SIZE and 0 <= ny < SIZE and cells[ny][nx] == color:
-                length += 1
-                nx += step_x
-                ny += step_y
-            if 0 <= nx < SIZE and 0 <= ny < SIZE and cells[ny][nx] == 0:
-                ends += 1
+        neg_len, neg_open = _jump_extension(cells, x, y, -dx, -dy, color)
+        pos_len, pos_open = _jump_extension(cells, x, y, dx, dy, color)
+        length = 1 + neg_len + pos_len
+        ends = int(neg_open) + int(pos_open)
         if length >= 5:
             return WIN_SCORE
-        score += PATTERNS[length][ends]
+        line_best = PATTERNS[length][ends]
+        if jump:
+            jump_fours = 0
+            for direction, side_len, side_open, other_open in (
+                (-1, neg_len, neg_open, pos_open),
+                (1, pos_len, pos_open, neg_open),
+            ):
+                if not side_open:
+                    continue
+                step_x, step_y = dx * direction, dy * direction
+                jx = x + step_x * (side_len + 2)
+                jy = y + step_y * (side_len + 2)
+                if not (0 <= jx < SIZE and 0 <= jy < SIZE and cells[jy][jx] == color):
+                    continue
+                extra_tail, tail_open = _jump_extension(cells, jx, jy, step_x, step_y, color)
+                side_jump = 1 + extra_tail
+                total = length + side_jump
+                if length < 4 and total >= 4:
+                    jump_fours += 1
+                elif length < 3 and total == 3:
+                    outer = int(other_open) + int(tail_open)
+                    if outer == 2:
+                        line_best = max(line_best, 800)
+                    elif outer == 1:
+                        line_best = max(line_best, 80)
+                elif length == 1 and side_jump == 1 and other_open and tail_open:
+                    line_best = max(line_best, 20)
+            if jump_fours >= 2:
+                line_best = max(line_best, 100_000)
+            elif jump_fours == 1:
+                line_best = max(line_best, 10_000)
+        score += line_best
     return score
 
 
-def ranked_moves(board, color, deadline, limit=CANDIDATE_LIMIT):
+def ranked_moves(board, color, deadline, limit=CANDIDATE_LIMIT, *, jump=False):
     wins, blocks, ordinary = [], [], []
     opponent = 3 - color
     for x, y in nearby_moves(board, deadline):
         check_deadline(deadline)
         move = x, y
-        attack = patterns_at(board.cells, x, y, color)
+        attack = patterns_at(board.cells, x, y, color, jump=jump)
         if attack == WIN_SCORE:
             wins.append(move)
             continue
-        defense = patterns_at(board.cells, x, y, opponent)
+        defense = patterns_at(board.cells, x, y, opponent, jump=jump)
         if defense == WIN_SCORE:
             blocks.append(move)
         else:

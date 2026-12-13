@@ -59,8 +59,9 @@ def immediate_threats(board, deadline):
 
 
 class MCTS:
-    def __init__(self, simulations=None):
+    def __init__(self, simulations=None, *, jump_ordering=False):
         self.simulations = simulations
+        self.jump_ordering = jump_ordering
         self.random = random.Random(0)
 
     def start_game(self, seed):
@@ -73,7 +74,7 @@ class MCTS:
             check_deadline(deadline)
             color = 3 - node.color
             if node.options is None:
-                node.options = ranked_moves(board, color, deadline)
+                node.options = ranked_moves(board, color, deadline, jump=self.jump_ordering)
             if node.options:
                 move = node.options.pop(self.random.randrange(len(node.options)))
                 board.play(*move, color)
@@ -105,7 +106,7 @@ class MCTS:
         if backup is None:
             return None
         try:
-            moves = ranked_moves(board, color, deadline)
+            moves = ranked_moves(board, color, deadline, jump=self.jump_ordering)
         except SearchExpired:
             return MoveDecision(*backup, simulations=0)
         if len(moves) == 1 or patterns_at(board.cells, *moves[0], color) == WIN_SCORE:

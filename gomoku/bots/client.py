@@ -58,8 +58,10 @@ async def _send(writer, packet):
     await writer.drain()
 
 
-async def run_client(host, port, name, algorithm, *, depth=None, simulations=None, vcf=False):
-    engine = create_engine(algorithm, depth=depth, simulations=simulations, vcf=vcf)
+async def run_client(host, port, name, algorithm, *, depth=None, simulations=None, vcf=False,
+                     ordering='contiguous'):
+    engine = create_engine(algorithm, depth=depth, simulations=simulations, vcf=vcf,
+                           ordering=ordering)
     reader, writer = await asyncio.open_connection(host, port, limit=FRAME_LIMIT + 1)
     game = None
     try:

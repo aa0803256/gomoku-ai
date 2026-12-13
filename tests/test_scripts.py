@@ -77,11 +77,11 @@ class AblationTests(unittest.TestCase):
 
 class MatchRunnerSpecTests(unittest.TestCase):
     def test_parse_bot_spec_and_pairings(self):
-        spec = parse_bot_spec("e_vcf:enhanced:depth=8,vcf=1")
+        spec = parse_bot_spec("e_vcf:enhanced:depth=8,vcf=1,ordering=jump")
         self.assertEqual(spec["name"], "e_vcf")
         self.assertEqual(spec["cli_args"], [
             "-B", "-m", "gomoku.bots", "--algo", "enhanced", "--name", "e_vcf",
-            "--depth", "8", "--vcf",
+            "--depth", "8", "--vcf", "--ordering", "jump",
         ])
         mcts_spec = parse_bot_spec("m64:mcts:simulations=64")
         self.assertIn("--simulations", mcts_spec["cli_args"])

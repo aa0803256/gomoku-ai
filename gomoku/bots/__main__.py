@@ -18,13 +18,16 @@ def main(argv=None):
     parser.add_argument('--depth', type=int, help="α–β 固定深度或增强版最大深度")
     parser.add_argument('--simulations', type=int, help="MCTS 单步最多完成的模拟次数")
     parser.add_argument('--vcf', action='store_true', help="启用增强版的限时 VCF 搜索")
+    parser.add_argument('--ordering', choices=('contiguous', 'jump'), default='contiguous',
+                        help="候选点排序模式（默认 contiguous，可选 jump 识别跳棋型）")
     args = parser.parse_args(argv)
     if not 1 <= args.port <= 65_535:
         parser.error("TCP 端口应为 1～65,535")
     logging.basicConfig(level=logging.INFO, format='%(message)s')
     try:
         asyncio.run(run_client(args.host, args.port, args.name or args.algo, args.algo,
-                               depth=args.depth, simulations=args.simulations, vcf=args.vcf))
+                               depth=args.depth, simulations=args.simulations, vcf=args.vcf,
+                               ordering=args.ordering))
     except (OSError, ProtocolError, asyncio.IncompleteReadError) as error:
         logging.error("选手连接结束：%s", error)
         return 1

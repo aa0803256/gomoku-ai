@@ -1,5 +1,7 @@
 import asyncio
 import json
+import json
+from pathlib import Path
 import random
 import time
 import unittest
@@ -9,7 +11,7 @@ from gomoku.board import Board
 from gomoku.bots import create_engine
 from gomoku.bots.alphabeta import Position
 from gomoku.bots.client import run_client
-from gomoku.bots.common import WIN_SCORE, SearchExpired, check_deadline, evaluate, ranked_moves
+from gomoku.bots.common import WIN_SCORE, SearchExpired, check_deadline, evaluate, patterns_at, ranked_moves
 from gomoku.bots.mcts import Node, immediate_threats, select_child
 
 
@@ -162,6 +164,55 @@ class BotTests(unittest.TestCase):
         engine.start_game(41)
         new_game = engine.choose_move(board, 1, time.monotonic() + 5)
         self.assertEqual(new_game, first)
+
+    def test_jump_patterns_score_jump_fours_threes_twos_without_double_counting(self):
+        # O_OOO, OO_OO, OOO_O => >= 10_000
+        for stones, empty_pt in (
+            (((4, 7), (6, 7), (7, 7), (8, 7)), (5, 7)),
+            (((4, 7), (5, 7), (7, 7), (8, 7)), (6, 7)),
+            (((4, 7), (5, 7), (6, 7), (8, 7)), (7, 7)),
+        ):
+            board = make_board([(x, y, 1) for x, y in stones])
+            self.assertGreaterEqual(patterns_at(board.cells, *empty_pt, 1, jump=True), 10_000)
+
+        # OOO_._OOO => two separate jump fours on the same line -> 100_000
+        double_jump = make_board([(x, 7, 1) for x in (3, 4, 5, 9, 10, 11)])
+        self.assertEqual(patterns_at(double_jump.cells, 7, 7, 1, jump=True), 100_000)
+
+        # XOOOO_O: playing at (8,7) extends left contiguous 3 to 4 (length==4), must NOT double count
+        blocked_four = make_board([(4, 7, 2)] + [(x, 7, 1) for x in (5, 6, 7, 10)])
+        self.assertEqual(patterns_at(blocked_four.cells, 8, 7, 1, jump=True), 10_000)
+
+        # _O_OO_, XO_OO_, XO_OOX when playing at (5, 7)
+        jump_open3 = make_board([(7, 7, 1), (8, 7, 1)])
+        self.assertEqual(patterns_at(jump_open3.cells, 5, 7, 1, jump=True), 800)
+        jump_sleep3 = make_board([(4, 7, 2), (7, 7, 1), (8, 7, 1)])
+        self.assertEqual(patterns_at(jump_sleep3.cells, 5, 7, 1, jump=True), 80)
+        jump_dead3 = make_board([(4, 7, 2), (7, 7, 1), (8, 7, 1), (9, 7, 2)])
+        self.assertEqual(patterns_at(jump_dead3.cells, 5, 7, 1, jump=True), 0)
+
+        # _O_O_ when playing at (5, 7) => jump two = 20
+        jump_open2 = make_board([(7, 7, 1)])
+        self.assertEqual(patterns_at(jump_open2.cells, 5, 7, 1, jump=True), 20)
+
+    def test_jump_ordering_recovers_game23_vcf_start_into_top_12(self):
+        game_path = (
+            Path(__file__).resolve().parent.parent
+            / "docs" / "experiments" / "2026-12-12-200645-four-engine-round-robin"
+            / "games" / "f1a4620f44b94a8dba58e42302847a6c.json"
+        )
+        record = json.loads(game_path.read_text(encoding="utf-8"))
+        for target_turn in (28, 36):
+            board = Board.from_opening(record["initial_moves"])
+            for move in record["moves"]:
+                if move["turn"] == target_turn:
+                    break
+                board.play(move["x"], move["y"], move["color"])
+            deadline = time.monotonic() + 5
+            base = ranked_moves(board, board.color, deadline, jump=False)
+            jumped = ranked_moves(board, board.color, deadline, jump=True)
+            self.assertNotIn((4, 6), base)
+            self.assertIn((4, 6), jumped)
 
 
 class ClientTests(unittest.IsolatedAsyncioTestCase):

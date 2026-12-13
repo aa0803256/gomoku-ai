@@ -104,7 +104,8 @@ class Search:
         self.table[key] = entry
 
 
-def negamax(position, color, depth, alpha, beta, search, last_move=None, root_moves=None):
+def negamax(position, color, depth, alpha, beta, search, last_move=None, root_moves=None,
+            *, jump_ordering=False):
     check_deadline(search.deadline)
     search.nodes += 1
     board = position.board
@@ -123,7 +124,10 @@ def negamax(position, color, depth, alpha, beta, search, last_move=None, root_mo
             search.hits += 1
             return entry.score, entry.move
 
-    moves = root_moves if root_moves is not None else ranked_moves(board, color, search.deadline)
+    moves = (
+        root_moves if root_moves is not None
+        else ranked_moves(board, color, search.deadline, jump=jump_ordering)
+    )
     if entry is not None and entry.move in moves and entry.move != moves[0]:
         moves = [entry.move, *(move for move in moves if move != entry.move)]
     original_alpha = alpha
@@ -131,7 +135,8 @@ def negamax(position, color, depth, alpha, beta, search, last_move=None, root_mo
     for move in moves:
         position.play(*move, color)
         try:
-            score, _ = negamax(position, 3 - color, depth - 1, -beta, -alpha, search, move)
+            score, _ = negamax(position, 3 - color, depth - 1, -beta, -alpha, search, move,
+                               jump_ordering=jump_ordering)
             score = -score
         finally:
             position.undo(*move, color)
@@ -154,9 +159,10 @@ def negamax(position, color, depth, alpha, beta, search, last_move=None, root_mo
 class AlphaBeta:
     position_type = FullPosition
 
-    def __init__(self, depth=3):
+    def __init__(self, depth=3, *, jump_ordering=False):
         self.depth = depth
         self.table = None
+        self.jump_ordering = jump_ordering
 
     def start_game(self, seed):
         pass
@@ -171,12 +177,13 @@ class AlphaBeta:
         search = Search(deadline, self.table)
         move, score, completed = backup, None, 0
         try:
-            root_moves = ranked_moves(board, color, deadline)
+            root_moves = ranked_moves(board, color, deadline, jump=self.jump_ordering)
             move = root_moves[0]
             position = self.position_type(Board(board.cells))
             for depth in self._depths():
                 score, move = negamax(position, color, depth, -INFINITY, INFINITY,
-                                      search, root_moves=root_moves)
+                                      search, root_moves=root_moves,
+                                      jump_ordering=self.jump_ordering)
                 completed = depth
                 if abs(score) == WIN_SCORE:
                     break
@@ -189,8 +196,8 @@ class AlphaBeta:
 class EnhancedAlphaBeta(AlphaBeta):
     position_type = Position
 
-    def __init__(self, depth=8, *, vcf=False):
-        super().__init__(depth)
+    def __init__(self, depth=8, *, vcf=False, jump_ordering=False):
+        super().__init__(depth, jump_ordering=jump_ordering)
         self.table = OrderedDict()
         self.vcf = vcf
 

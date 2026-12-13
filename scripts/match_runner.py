@@ -62,7 +62,12 @@ def parse_bot_spec(spec):
             cli_args.append("--vcf")
         elif flag not in ("0", "false", "no", "off"):
             raise ValueError(f"无效的 vcf 开关：{options['vcf']}")
-    unknown = set(options) - {"depth", "simulations", "vcf"}
+    if "ordering" in options:
+        ordering = options["ordering"]
+        if ordering not in ("contiguous", "jump"):
+            raise ValueError(f"无效的 ordering：{ordering}")
+        cli_args.extend(["--ordering", ordering])
+    unknown = set(options) - {"depth", "simulations", "vcf", "ordering"}
     if unknown:
         raise ValueError(f"不支持的选手参数：{', '.join(sorted(unknown))}")
     return {"name": name, "algo": algo, "options": options, "cli_args": cli_args}
