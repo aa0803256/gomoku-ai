@@ -1,0 +1,770 @@
+{
+  "started_at": "2026-12-13T12:24:17.504185+08:00",
+  "finished_at": "2026-12-13T12:42:36.340642+08:00",
+  "duration_s": 1098.836,
+  "tournament_ids": [
+    "1bf50718e67f45b8aba163f1425106e3",
+    "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+    "11ae0fa70ada4774a46b3d76d0637b9d",
+    "af57b36786674202ad8b318f4e128b22"
+  ],
+  "settings": {
+    "commit": "b9231377330b7086ad9b0529e3381d414b5a74e9",
+    "dirty": false,
+    "mode": "gauntlet",
+    "target": "mcts-heur",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "time_limit_ms": 2000,
+    "base_seed": 41,
+    "openings": [
+      "empty",
+      "balanced",
+      "diagonal"
+    ],
+    "pairings": [
+      [
+        "mcts-heur",
+        "mcts-base"
+      ],
+      [
+        "mcts-heur",
+        "greedy"
+      ],
+      [
+        "mcts-heur",
+        "alphabeta"
+      ],
+      [
+        "mcts-heur",
+        "enhanced"
+      ]
+    ],
+    "bots": {
+      "mcts-heur": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "mcts-heur",
+        "--rollout",
+        "heuristic"
+      ],
+      "mcts-base": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "mcts-base",
+        "--rollout",
+        "random"
+      ],
+      "greedy": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "greedy",
+        "--name",
+        "greedy"
+      ],
+      "alphabeta": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "alphabeta",
+        "--name",
+        "alphabeta",
+        "--depth",
+        "3"
+      ],
+      "enhanced": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "enhanced",
+        "--name",
+        "enhanced",
+        "--depth",
+        "8"
+      ]
+    }
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "7b0573d6970a2781e69aa998aebc86173fc3acb8909b58d0b3457cd2c2a5fcbd",
+    "gomoku/service.py": "52e77613a1b9902885e14573dc605115862f513c5d0d41a43306b8a853260f14",
+    "gomoku/protocol.py": "1af67ead57bb07d213e7f207985cf9ae0e4090b5b152d5e45fd427063dec015f",
+    "gomoku/bots/__init__.py": "72abb6eb174a736a97e8e0cad28d8260b7e0bd83ead778bf2237f0c6757f4bd8",
+    "gomoku/bots/client.py": "84f2645e6a2ea7e3333cf00898d31870bcda9e484cd2f1243ba41c60103152f2",
+    "gomoku/bots/common.py": "d8d50d9cd4bf4da3021c203c7c96c55153edf7c4a193379c40cf35d48c1349ae",
+    "gomoku/bots/greedy.py": "5dde941097c25e5034b1db17132efef6138c5656bfa3fd6cde3aa8b7e64c3005",
+    "gomoku/bots/mcts.py": "3f107babd0ef4b71c1988512036e580728f89c3541a6415b663a37d4a2dfe0bc",
+    "gomoku/bots/alphabeta.py": "8097a05b618c9c2e5d682ae0d06bbe68af214eb875675bd2f01ed60fca2f536b",
+    "gomoku/bots/vcf.py": "b732a504c239048a7fd592b9b15ab3b29d3a1121d9dbc743354f3aafeea07c98"
+  },
+  "total_games": 24,
+  "total_formal_moves": 1146,
+  "all_records_replayed": true,
+  "all_clients_online_after_games": true,
+  "standings": {
+    "mcts-heur": {
+      "wins": 14,
+      "draws": 2,
+      "losses": 8,
+      "no_contests": 0
+    },
+    "mcts-base": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 5,
+      "no_contests": 0
+    },
+    "greedy": {
+      "wins": 0,
+      "draws": 2,
+      "losses": 4,
+      "no_contests": 0
+    },
+    "alphabeta": {
+      "wins": 3,
+      "draws": 0,
+      "losses": 3,
+      "no_contests": 0
+    },
+    "enhanced": {
+      "wins": 4,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "mcts-heur": {
+      "black": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 4,
+        "draws": 2,
+        "losses": 6,
+        "no_contests": 0
+      }
+    },
+    "mcts-base": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      }
+    },
+    "greedy": {
+      "black": {
+        "wins": 0,
+        "draws": 2,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      }
+    },
+    "alphabeta": {
+      "black": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      }
+    },
+    "enhanced": {
+      "black": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      }
+    }
+  },
+  "head_to_head": {
+    "mcts-heur": {
+      "mcts-base": {
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "greedy": {
+        "wins": 4,
+        "draws": 2,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 4,
+        "no_contests": 0
+      }
+    },
+    "mcts-base": {
+      "mcts-heur": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "no_contests": 0
+      },
+      "greedy": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "greedy": {
+      "mcts-heur": {
+        "wins": 0,
+        "draws": 2,
+        "losses": 4,
+        "no_contests": 0
+      },
+      "mcts-base": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "alphabeta": {
+      "mcts-heur": {
+        "wins": 3,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      },
+      "mcts-base": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "greedy": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "enhanced": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "enhanced": {
+      "mcts-heur": {
+        "wins": 4,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "mcts-base": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "greedy": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "alphabeta": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "reasons": {
+    "FIVE": 22,
+    "BOARD_FULL": 2
+  },
+  "telemetry": {
+    "mcts-heur": {
+      "moves": 574,
+      "median_elapsed_ms": 1811.0,
+      "max_elapsed_ms": 1828,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 574,
+        "min": 0,
+        "median": 1244.0,
+        "max": 320805
+      }
+    },
+    "mcts-base": {
+      "moves": 60,
+      "median_elapsed_ms": 1812.0,
+      "max_elapsed_ms": 1813,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 60,
+        "min": 0,
+        "median": 337.5,
+        "max": 323317
+      }
+    },
+    "greedy": {
+      "moves": 291,
+      "median_elapsed_ms": 0,
+      "max_elapsed_ms": 16,
+      "depth_distribution": null,
+      "simulations": null
+    },
+    "alphabeta": {
+      "moves": 103,
+      "median_elapsed_ms": 31,
+      "max_elapsed_ms": 78,
+      "depth_distribution": {
+        "3": 103
+      },
+      "simulations": null
+    },
+    "enhanced": {
+      "moves": 118,
+      "median_elapsed_ms": 1811.0,
+      "max_elapsed_ms": 1813,
+      "depth_distribution": {
+        "1": 14,
+        "2": 1,
+        "3": 1,
+        "5": 5,
+        "6": 46,
+        "7": 34,
+        "8": 17
+      },
+      "simulations": null
+    }
+  },
+  "elo": {
+    "ratings": {
+      "mcts-heur": {
+        "elo": 1582.9,
+        "games": 24,
+        "points": 15.0,
+        "win_rate": 0.625,
+        "extremal": false
+      },
+      "mcts-base": {
+        "elo": 1326.4,
+        "games": 6,
+        "points": 1.0,
+        "win_rate": 0.1667,
+        "extremal": false
+      },
+      "greedy": {
+        "elo": 1326.4,
+        "games": 6,
+        "points": 1.0,
+        "win_rate": 0.1667,
+        "extremal": false
+      },
+      "alphabeta": {
+        "elo": 1576.7,
+        "games": 6,
+        "points": 3.0,
+        "win_rate": 0.5,
+        "extremal": false
+      },
+      "enhanced": {
+        "elo": 1687.6,
+        "games": 6,
+        "points": 4.0,
+        "win_rate": 0.6667,
+        "extremal": false
+      }
+    },
+    "extremal": [],
+    "prior_draws": 0.5,
+    "note": "Bradley-Terry MLE centered at 1500 (scale=400, prior_draws=0.5 against virtual anchor)."
+  },
+  "games": [
+    {
+      "game_id": "e4c418ab0c064efebe2f29bea02cbc68",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "mcts-heur",
+      "white": "mcts-base",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 15,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "0abe421c2c1c4c0e8b78eebd7162717e",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "mcts-base",
+      "white": "mcts-heur",
+      "winner": "mcts-base",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 41,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "3785e825734743fba510b53ca26055e7",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "mcts-heur",
+      "white": "mcts-base",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 11,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "91487e2f027048f08c7a01917b79848c",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "mcts-base",
+      "white": "mcts-heur",
+      "winner": "mcts-heur",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 20,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "55a67e0e5ed143b98fa1363901a5260a",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "mcts-heur",
+      "white": "mcts-base",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "2a501d1732cf4ea886d45b962b845ad4",
+      "tournament_id": "1bf50718e67f45b8aba163f1425106e3",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "mcts-base",
+      "white": "mcts-heur",
+      "winner": "mcts-heur",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 18,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "e045bc04436147c1a415eb094467d568",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "mcts-heur",
+      "white": "greedy",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 23,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "7adf07bd9e114ac58c91f2af615bb984",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "greedy",
+      "white": "mcts-heur",
+      "winner": null,
+      "outcome": "DRAW",
+      "reason": "BOARD_FULL",
+      "formal_moves": 225,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "2b7fa5fbcf814ceea87baf8246fe5a08",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "mcts-heur",
+      "white": "greedy",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 23,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "bde99d69b1ac4e9981a6ffe6f340fe3a",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "greedy",
+      "white": "mcts-heur",
+      "winner": null,
+      "outcome": "DRAW",
+      "reason": "BOARD_FULL",
+      "formal_moves": 221,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "f6aa400021c54723b26d759a0dccbd5e",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "mcts-heur",
+      "white": "greedy",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 21,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "3923c40d2e874415a592dfe7568d95ab",
+      "tournament_id": "a8687f1cdfbc4ba0b9bda26a8d8414fe",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "greedy",
+      "white": "mcts-heur",
+      "winner": "mcts-heur",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 70,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "da2ef5e3d1f940c68be6dbaacf741267",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "mcts-heur",
+      "white": "alphabeta",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 23,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "fb15320a83804a49993993cde43f9739",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "alphabeta",
+      "white": "mcts-heur",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 25,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "773eac7ac615445fa1f416d4236ade87",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "mcts-heur",
+      "white": "alphabeta",
+      "winner": "alphabeta",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 34,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "5b1309533e764e33b7370dcfc4e58a4a",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "alphabeta",
+      "white": "mcts-heur",
+      "winner": "alphabeta",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 37,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "41f274ecf935425ebe35a5728b2242fb",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "mcts-heur",
+      "white": "alphabeta",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 47,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "d81c1f1f461d4383921fddd894d6aa75",
+      "tournament_id": "11ae0fa70ada4774a46b3d76d0637b9d",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "alphabeta",
+      "white": "mcts-heur",
+      "winner": "mcts-heur",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 40,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "09c8dee6ca7c4b4881880236cd596b2c",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 1,
+      "opening_id": "empty",
+      "black": "mcts-heur",
+      "white": "enhanced",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 39,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "c118e6984aab40138d4581e35463da96",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 2,
+      "opening_id": "empty",
+      "black": "enhanced",
+      "white": "mcts-heur",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 27,
+      "initial_moves": 0
+    },
+    {
+      "game_id": "68ccf91b628d481ca68f6771d932475d",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 3,
+      "opening_id": "balanced",
+      "black": "mcts-heur",
+      "white": "enhanced",
+      "winner": "enhanced",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 24,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "62917134aa084d39a8fb9118c0ff1b1d",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 4,
+      "opening_id": "balanced",
+      "black": "enhanced",
+      "white": "mcts-heur",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 21,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "28397413a32f47299a83012d68eb6be6",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 5,
+      "opening_id": "diagonal",
+      "black": "mcts-heur",
+      "white": "enhanced",
+      "winner": "mcts-heur",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 101,
+      "initial_moves": 2
+    },
+    {
+      "game_id": "2dfdd774da254167bc9807419aa7e80a",
+      "tournament_id": "af57b36786674202ad8b318f4e128b22",
+      "sequence": 6,
+      "opening_id": "diagonal",
+      "black": "enhanced",
+      "white": "mcts-heur",
+      "winner": "enhanced",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 23,
+      "initial_moves": 2
+    }
+  ]
+}

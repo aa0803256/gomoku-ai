@@ -1,0 +1,89 @@
+{
+  "commit": "b9231377330b7086ad9b0529e3381d414b5a74e9",
+  "dirty": false,
+  "mode": "gauntlet",
+  "target": "mcts-heur",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "time_limit_ms": 2000,
+  "base_seed": 41,
+  "openings": [
+    "empty",
+    "balanced",
+    "diagonal"
+  ],
+  "pairings": [
+    [
+      "mcts-heur",
+      "mcts-base"
+    ],
+    [
+      "mcts-heur",
+      "greedy"
+    ],
+    [
+      "mcts-heur",
+      "alphabeta"
+    ],
+    [
+      "mcts-heur",
+      "enhanced"
+    ]
+  ],
+  "bots": {
+    "mcts-heur": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "mcts-heur",
+      "--rollout",
+      "heuristic"
+    ],
+    "mcts-base": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "mcts-base",
+      "--rollout",
+      "random"
+    ],
+    "greedy": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "greedy",
+      "--name",
+      "greedy"
+    ],
+    "alphabeta": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "alphabeta",
+      "--name",
+      "alphabeta",
+      "--depth",
+      "3"
+    ],
+    "enhanced": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "enhanced",
+      "--name",
+      "enhanced",
+      "--depth",
+      "8"
+    ]
+  }
+}
