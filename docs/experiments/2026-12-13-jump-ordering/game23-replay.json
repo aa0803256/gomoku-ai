@@ -1,0 +1,417 @@
+{
+  "commit": "4526f1014582ddd36cf7478e9e69e5cae2f65b6c",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "budget_ms": 1800,
+  "repetitions": 3,
+  "target_move": [
+    4,
+    6
+  ],
+  "positions": [
+    {
+      "turn": 28,
+      "color": 2,
+      "contiguous": {
+        "candidate_info": {
+          "rank_1_based": 47,
+          "in_top_12": false,
+          "top12": [
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              11,
+              9
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "move": [
+          10,
+          7
+        ],
+        "score": -8950,
+        "median_depth": 6,
+        "median_nodes": 7129,
+        "median_elapsed_ms": 1811.649,
+        "runs": [
+          {
+            "move": [
+              10,
+              7
+            ],
+            "depth": 6,
+            "nodes": 7094,
+            "tt_hits": 96,
+            "score": -8950,
+            "elapsed_ms": 1811.876
+          },
+          {
+            "move": [
+              10,
+              7
+            ],
+            "depth": 6,
+            "nodes": 7135,
+            "tt_hits": 98,
+            "score": -8950,
+            "elapsed_ms": 1799.21
+          },
+          {
+            "move": [
+              10,
+              7
+            ],
+            "depth": 6,
+            "nodes": 7129,
+            "tt_hits": 98,
+            "score": -8950,
+            "elapsed_ms": 1811.649
+          }
+        ]
+      },
+      "jump": {
+        "candidate_info": {
+          "rank_1_based": 9,
+          "in_top_12": true,
+          "top12": [
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              3
+            ]
+          ]
+        },
+        "move": [
+          4,
+          6
+        ],
+        "score": 1000000,
+        "median_depth": 7,
+        "median_nodes": 2288,
+        "median_elapsed_ms": 959.345,
+        "runs": [
+          {
+            "move": [
+              4,
+              6
+            ],
+            "depth": 7,
+            "nodes": 2288,
+            "tt_hits": 13,
+            "score": 1000000,
+            "elapsed_ms": 963.179
+          },
+          {
+            "move": [
+              4,
+              6
+            ],
+            "depth": 7,
+            "nodes": 2288,
+            "tt_hits": 13,
+            "score": 1000000,
+            "elapsed_ms": 954.894
+          },
+          {
+            "move": [
+              4,
+              6
+            ],
+            "depth": 7,
+            "nodes": 2288,
+            "tt_hits": 13,
+            "score": 1000000,
+            "elapsed_ms": 959.345
+          }
+        ]
+      }
+    },
+    {
+      "turn": 36,
+      "color": 2,
+      "contiguous": {
+        "candidate_info": {
+          "rank_1_based": 52,
+          "in_top_12": false,
+          "top12": [
+            [
+              13,
+              7
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              10,
+              4
+            ]
+          ]
+        },
+        "move": [
+          5,
+          6
+        ],
+        "score": -1000000,
+        "median_depth": 8,
+        "median_nodes": 1611,
+        "median_elapsed_ms": 518.444,
+        "runs": [
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1611,
+            "tt_hits": 6,
+            "score": -1000000,
+            "elapsed_ms": 518.444
+          },
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1611,
+            "tt_hits": 6,
+            "score": -1000000,
+            "elapsed_ms": 532.463
+          },
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1611,
+            "tt_hits": 6,
+            "score": -1000000,
+            "elapsed_ms": 513.518
+          }
+        ]
+      },
+      "jump": {
+        "candidate_info": {
+          "rank_1_based": 12,
+          "in_top_12": true,
+          "top12": [
+            [
+              9,
+              11
+            ],
+            [
+              13,
+              7
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              14,
+              6
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              4,
+              6
+            ]
+          ]
+        },
+        "move": [
+          5,
+          6
+        ],
+        "score": -1000000,
+        "median_depth": 8,
+        "median_nodes": 1892,
+        "median_elapsed_ms": 1053.771,
+        "runs": [
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1892,
+            "tt_hits": 4,
+            "score": -1000000,
+            "elapsed_ms": 1055.356
+          },
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1892,
+            "tt_hits": 4,
+            "score": -1000000,
+            "elapsed_ms": 1053.771
+          },
+          {
+            "move": [
+              5,
+              6
+            ],
+            "depth": 8,
+            "nodes": 1892,
+            "tt_hits": 4,
+            "score": -1000000,
+            "elapsed_ms": 1037.215
+          }
+        ]
+      }
+    }
+  ]
+}
