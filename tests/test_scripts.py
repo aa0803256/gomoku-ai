@@ -83,8 +83,9 @@ class MatchRunnerSpecTests(unittest.TestCase):
             "-B", "-m", "gomoku.bots", "--algo", "enhanced", "--name", "e_vcf",
             "--depth", "8", "--vcf", "--ordering", "jump",
         ])
-        mcts_spec = parse_bot_spec("m64:mcts:simulations=64")
+        mcts_spec = parse_bot_spec("m64:mcts:simulations=64,rollout=heuristic")
         self.assertIn("--simulations", mcts_spec["cli_args"])
+        self.assertIn("--rollout", mcts_spec["cli_args"])
         with self.assertRaises(ValueError):
             parse_bot_spec("bad:unknown_algo")
         with self.assertRaises(ValueError):

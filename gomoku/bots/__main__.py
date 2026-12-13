@@ -20,6 +20,8 @@ def main(argv=None):
     parser.add_argument('--vcf', action='store_true', help="启用增强版的限时 VCF 搜索")
     parser.add_argument('--ordering', choices=('contiguous', 'jump'), default='contiguous',
                         help="候选点排序模式（默认 contiguous，可选 jump 识别跳棋型）")
+    parser.add_argument('--rollout', choices=('random', 'heuristic'), default='random',
+                        help="MCTS 模拟策略（默认 random，可选 heuristic 增量威胁与估值截断）")
     args = parser.parse_args(argv)
     if not 1 <= args.port <= 65_535:
         parser.error("TCP 端口应为 1～65,535")
@@ -27,7 +29,7 @@ def main(argv=None):
     try:
         asyncio.run(run_client(args.host, args.port, args.name or args.algo, args.algo,
                                depth=args.depth, simulations=args.simulations, vcf=args.vcf,
-                               ordering=args.ordering))
+                               ordering=args.ordering, rollout=args.rollout))
     except (OSError, ProtocolError, asyncio.IncompleteReadError) as error:
         logging.error("选手连接结束：%s", error)
         return 1

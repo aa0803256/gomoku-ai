@@ -67,7 +67,12 @@ def parse_bot_spec(spec):
         if ordering not in ("contiguous", "jump"):
             raise ValueError(f"无效的 ordering：{ordering}")
         cli_args.extend(["--ordering", ordering])
-    unknown = set(options) - {"depth", "simulations", "vcf", "ordering"}
+    if "rollout" in options:
+        rollout = options["rollout"]
+        if rollout not in ("random", "heuristic"):
+            raise ValueError(f"无效的 rollout：{rollout}")
+        cli_args.extend(["--rollout", rollout])
+    unknown = set(options) - {"depth", "simulations", "vcf", "ordering", "rollout"}
     if unknown:
         raise ValueError(f"不支持的选手参数：{', '.join(sorted(unknown))}")
     return {"name": name, "algo": algo, "options": options, "cli_args": cli_args}

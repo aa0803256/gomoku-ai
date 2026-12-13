@@ -59,9 +59,9 @@ async def _send(writer, packet):
 
 
 async def run_client(host, port, name, algorithm, *, depth=None, simulations=None, vcf=False,
-                     ordering='contiguous'):
+                     ordering='contiguous', rollout='random'):
     engine = create_engine(algorithm, depth=depth, simulations=simulations, vcf=vcf,
-                           ordering=ordering)
+                           ordering=ordering, rollout=rollout)
     reader, writer = await asyncio.open_connection(host, port, limit=FRAME_LIMIT + 1)
     game = None
     try:

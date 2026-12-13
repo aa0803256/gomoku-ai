@@ -8,9 +8,14 @@ from .mcts import MCTS
 ALGORITHMS = ('greedy', 'mcts', 'alphabeta', 'enhanced')
 
 
-def create_engine(algorithm, *, depth=None, simulations=None, vcf=False, ordering='contiguous'):
+def create_engine(algorithm, *, depth=None, simulations=None, vcf=False,
+                  ordering='contiguous', rollout='random'):
     if ordering not in ('contiguous', 'jump'):
         raise ValueError(f"未知候选排序方式：{ordering}")
+    if rollout not in ('random', 'heuristic'):
+        raise ValueError(f"未知 MCTS 模拟策略：{rollout}")
+    if rollout != 'random' and algorithm != 'mcts':
+        raise ValueError("--rollout 只适用于 mcts 选手")
     if vcf and algorithm != 'enhanced':
         raise ValueError("--vcf 只适用于 enhanced 选手")
     if depth is not None and (algorithm not in ('alphabeta', 'enhanced') or depth < 1):
@@ -21,7 +26,7 @@ def create_engine(algorithm, *, depth=None, simulations=None, vcf=False, orderin
     if algorithm == 'greedy':
         return Greedy(jump_ordering=jump_ordering)
     if algorithm == 'mcts':
-        return MCTS(simulations, jump_ordering=jump_ordering)
+        return MCTS(simulations, jump_ordering=jump_ordering, rollout=rollout)
     if algorithm == 'alphabeta':
         return AlphaBeta(3 if depth is None else depth, jump_ordering=jump_ordering)
     if algorithm == 'enhanced':

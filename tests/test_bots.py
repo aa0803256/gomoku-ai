@@ -12,7 +12,7 @@ from gomoku.bots import create_engine
 from gomoku.bots.alphabeta import Position
 from gomoku.bots.client import run_client
 from gomoku.bots.common import WIN_SCORE, SearchExpired, check_deadline, evaluate, patterns_at, ranked_moves
-from gomoku.bots.mcts import Node, immediate_threats, select_child
+from gomoku.bots.mcts import Node, _ThreatTracker, immediate_threats, select_child
 
 
 ALGORITHMS = ('greedy', 'mcts', 'alphabeta', 'enhanced')
@@ -213,6 +213,51 @@ class BotTests(unittest.TestCase):
             jumped = ranked_moves(board, board.color, deadline, jump=True)
             self.assertNotIn((4, 6), base)
             self.assertIn((4, 6), jumped)
+
+    def test_mcts_threat_tracker_matches_full_scan_across_sequence(self):
+        board = make_board(OPENING)
+        tracker = _ThreatTracker(board, time.monotonic() + 2)
+        rng = random.Random(41)
+        for _ in range(20):
+            empty = [(x, y) for y in range(15) for x in range(15) if board.cells[y][x] == 0]
+            mv = rng.choice(empty)
+            board.play(*mv, board.color)
+            tracker.update(*mv)
+            expected = immediate_threats(board, time.monotonic() + 2)
+            self.assertEqual(set(tracker.counts[1]), expected[1])
+            self.assertEqual(set(tracker.counts[2]), expected[2])
+
+    def test_mcts_heuristic_rollout_reproducible_tactical_and_safe(self):
+        board = make_board(OPENING)
+        before = board.snapshot()
+        engine = create_engine('mcts', simulations=12, rollout='heuristic')
+        runs = []
+        for _ in range(2):
+            engine.start_game(41)
+            runs.append(engine.choose_move(board, 1, time.monotonic() + 10))
+        self.assertEqual(runs[0].simulations, 12)
+        self.assertEqual(runs[0], runs[1])
+        self.assertEqual(board.snapshot(), before)
+
+        win_board = make_board([(x, 4, 1) for x in range(3, 7)])
+        win_dec = create_engine('mcts', simulations=5, rollout='heuristic').choose_move(
+            win_board, 1, time.monotonic() + 2)
+        self.assertIn((win_dec.x, win_dec.y), {(2, 4), (7, 4)})
+        self.assertEqual(win_dec.simulations, 0)
+
+        block_board = make_board([(0, 0, 1)] + [(x, 0, 2) for x in range(1, 5)])
+        block_dec = create_engine('mcts', simulations=5, rollout='heuristic').choose_move(
+            block_board, 1, time.monotonic() + 2)
+        self.assertEqual((block_dec.x, block_dec.y), (5, 0))
+
+        expired = create_engine('mcts', rollout='heuristic').choose_move(
+            board, 1, time.monotonic() - 1)
+        self.assertTrue(board.legal(expired.x, expired.y))
+        self.assertEqual(board.snapshot(), before)
+
+        for algo in ('greedy', 'alphabeta', 'enhanced'):
+            with self.subTest(algo=algo), self.assertRaises(ValueError):
+                create_engine(algo, rollout='heuristic')
 
 
 class ClientTests(unittest.IsolatedAsyncioTestCase):
