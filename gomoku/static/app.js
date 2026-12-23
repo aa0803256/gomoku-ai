@@ -1,15 +1,13 @@
-import { BOARD_SIZE, emptyBoard, formatTelemetry, replayPosition } from "./replay.mjs";
+import { BOARD_SIZE, emptyBoard, duration, engineConfigLabel, formatTelemetry } from "./replay.mjs";
+
+import { drawBoard, columns, boardInset, boardStep } from "./board.mjs";
+import { Spectator } from "./spectator.mjs";
 
 const $ = (id) => document.getElementById(id);
 const form = $("tournament-form");
 const historySelect = $("tournament-history");
-const slider = $("replay-slider");
 const canvas = $("board");
-const context = canvas.getContext("2d");
-const columns = "ABCDEFGHIJKLMNO";
 const blank = emptyBoard();
-const boardInset = 36;
-const boardStep = (600 - 2 * boardInset) / (BOARD_SIZE - 1);
 
 const tournamentStatuses = {
   RUNNING: "赛事进行中",
@@ -18,7 +16,7 @@ const tournamentStatuses = {
   INTERRUPTED: "赛事中断",
   STOPPED: "赛事已停止",
 };
-const phases = { QUEUED: "待开始", WAIT_READY: "等待选手就绪", WAIT_MOVE: "正在对局", FINISHED: "已结束" };
+const phases = { INTERRUPTED: "已中断", WATCH: "观战中", QUEUED: "待开始", WAIT_READY: "等待选手就绪", WAIT_MOVE: "正在对局", FINISHED: "已结束" };
 const outcomes = { BLACK_WIN: "黑方胜", WHITE_WIN: "白方胜", DRAW: "和棋", NO_CONTEST: "未开赛" };
 const reasons = {
   FIVE: "五连",
@@ -37,9 +35,6 @@ let players = [];
 let openings = [];
 let live = { tournament: null, game: null, save_error: null };
 let archive = null;
-let replay = null;
-let replayStep = 0;
-let playback = null;
 let turnEnds = null;
 let showMoveNumbers = false;
 let hoverMove = null;
@@ -50,10 +45,8 @@ let submitting = false;
 let saving = false;
 let snapshotCount = 0;
 let rosterGeneration = 0;
-let replayRequest = 0;
 let archiveRequest = 0;
 let historyRequest = 0;
-let pendingReplayId = null;
 let playerSignature = null;
 let fixtureSignature = null;
 let standingsSignature = null;
@@ -151,7 +144,8 @@ function renderPlayers(list) {
   const opponent = $("opponent");
   const selected = opponent.value;
   opponent.replaceChildren(...players.filter((player) => player.online).map((player) => {
-    const option = element("option", null, player.name || player.player_id);
+    const option = element("option", null, (player.name || player.player_id)+
+      (player.config?.profile ? " · "+player.config.profile : ""));
     option.value = player.player_id;
     return option;
   }));
@@ -174,7 +168,7 @@ function renderPlayers(list) {
     input.checked = player.online && (selectedPlayers.get(player.player_id) ?? true);
     const info = element("span", "player-info");
     info.append(element("strong", null, player.name || player.player_id));
-    const metadata = [player.algo_tag, player.version].filter(Boolean);
+    const metadata = [player.algo_tag, player.version, engineConfigLabel(player)].filter(Boolean);
     if (metadata.length) info.append(element("small", null, metadata.join(" · ")));
     const status = element("span", "player-state", player.online ? "在线" : "离线");
     status.dataset.online = player.online;
@@ -225,134 +219,62 @@ function buildMoveNumbers(moveHistory) {
   return numbers;
 }
 
-function drawBoard(board, lastMove, winningLine, moveNumbers) {
-  if (!context || !canvas.clientWidth) return;
-  const dpr = Math.min(window.devicePixelRatio || 1, 3);
-  const size = Math.round(canvas.clientWidth * dpr);
-  if (canvas.width !== size || canvas.height !== size) canvas.width = canvas.height = size;
-  // Draw on a logical 600-unit canvas across display sizes and device pixel ratios.
-  context.setTransform(size / 600, 0, 0, size / 600, 0, 0);
-  context.clearRect(0, 0, 600, 600);
-  const inset = boardInset;
-  const step = boardStep;
-  const point = (index) => inset + index * step;
-  const end = point(BOARD_SIZE - 1);
-
-  context.beginPath();
-  for (let index = 0; index < BOARD_SIZE; index += 1) {
-    const line = point(index);
-    context.moveTo(inset, line);
-    context.lineTo(end, line);
-    context.moveTo(line, inset);
-    context.lineTo(line, end);
-  }
-  context.lineWidth = 1.18;
-  context.strokeStyle = "#654526";
-  context.stroke();
-  context.strokeRect(inset, inset, end - inset, end - inset);
-  context.fillStyle = "#52361f";
-  context.font = "600 15px system-ui, sans-serif";
-  context.textAlign = "center";
-  context.textBaseline = "middle";
-  for (let index = 0; index < BOARD_SIZE; index += 1) {
-    context.fillText(columns[index], point(index), 17);
-    context.fillText(columns[index], point(index), 584);
-    context.fillText(String(index + 1), 16, point(index));
-    context.fillText(String(index + 1), 584, point(index));
-  }
-  for (const [x, y] of [[3, 3], [11, 3], [7, 7], [3, 11], [11, 11]]) {
-    context.beginPath();
-    context.arc(point(x), point(y), 3, 0, Math.PI * 2);
-    context.fill();
-  }
-
-  const radius = step * .415;
-  for (let y = 0; y < BOARD_SIZE; y += 1) {
-    for (let x = 0; x < BOARD_SIZE; x += 1) {
-      const color = board[y]?.[x];
-      if (color !== 1 && color !== 2) continue;
-      const cx = point(x);
-      const cy = point(y);
-      const tint = context.createRadialGradient(cx - 4, cy - 5, 1, cx, cy, radius);
-      tint.addColorStop(0, color === 1 ? "#656067" : "#fffef6");
-      tint.addColorStop(.58, color === 1 ? "#28272c" : "#eae4d6");
-      tint.addColorStop(1, color === 1 ? "#131215" : "#c5bbaa");
-      context.save();
-      context.beginPath();
-      context.arc(cx, cy, radius, 0, Math.PI * 2);
-      context.shadowColor = "#32190680";
-      context.shadowBlur = 3 * dpr;
-      context.shadowOffsetY = 2 * dpr;
-      context.fillStyle = tint;
-      context.fill();
-      context.restore();
-      const num = showMoveNumbers ? moveNumbers?.[y]?.[x] : 0;
-      if (num > 0) {
-        context.fillStyle = color === 1 ? "#f3efe4" : "#231a12";
-        context.font = `700 ${num >= 100 ? "10.5px" : "12px"} system-ui, sans-serif`;
-        context.textAlign = "center";
-        context.textBaseline = "middle";
-        context.fillText(String(num), cx, cy + 0.5);
-      }
-    }
-  }
-
-  if (canMove() && hoverMove && board[hoverMove.y]?.[hoverMove.x] === 0) {
-    const humanColor = live.game.human_id === live.game.black_id ? 1 : 2;
-    const cx = point(hoverMove.x);
-    const cy = point(hoverMove.y);
-    context.save();
-    context.globalAlpha = 0.42;
-    context.beginPath();
-    context.arc(cx, cy, radius, 0, Math.PI * 2);
-    context.fillStyle = humanColor === 1 ? "#1c1b20" : "#f7f3e8";
-    context.fill();
-    context.lineWidth = 1.5;
-    context.strokeStyle = humanColor === 1 ? "#d4d0c5" : "#4a331d";
-    context.stroke();
-    context.restore();
-  }
-
-  if (winningLine?.length > 1) {
-    const [first, last] = [winningLine[0], winningLine.at(-1)].map((move) => Array.isArray(move) ? move : [move.x, move.y]);
-    context.beginPath();
-    context.moveTo(point(first[0]), point(first[1]));
-    context.lineTo(point(last[0]), point(last[1]));
-    context.lineCap = "round";
-    context.lineWidth = 6;
-    context.strokeStyle = "#123d2e";
-    context.stroke();
-    context.lineWidth = 3;
-    context.strokeStyle = "#b5f2cd";
-    context.stroke();
-  }
-  if (lastMove) {
-    const markerRadius = showMoveNumbers && moveNumbers?.[lastMove.y]?.[lastMove.x] ? radius * 0.86 : 6;
-    context.beginPath();
-    context.arc(point(lastMove.x), point(lastMove.y), markerRadius, 0, Math.PI * 2);
-    context.lineWidth = markerRadius > 7 ? 3.2 : 4;
-    context.strokeStyle = "#4b1f16";
-    context.stroke();
-    context.lineWidth = markerRadius > 7 ? 1.6 : 2;
-    context.strokeStyle = "#ffc5a7";
-    context.stroke();
-  }
-}
-
 function setCompetitor(side, name, active) {
   $(`${side}-name`).textContent = name || "—";
   $(`${side}-player`).dataset.turn = active;
   $(`${side}-turn`).hidden = !active;
 }
 
+let spectator = new Spectator();
+let paused = false;
+let timer;
+function scheduleFrame() {
+  clearTimeout(timer);
+  timer = null;
+  if (paused || !spectator.queue.length) return;
+  const delay = Number($("pace").value) / Number($("rate").value);
+  timer = setTimeout(() => {
+    timer = null;
+    if (spectator.advance()) {
+      renderBoard();
+      scheduleFrame();
+    }
+  }, delay);
+}
+function pauseWatch(value) {
+  paused = value;
+  $("pause-live").textContent = paused ? "继续" : "暂停";
+  scheduleFrame();
+}
+$("pace").onchange = $("rate").onchange = scheduleFrame;
+$("pause-live").onclick = () => { pauseWatch(!paused); renderBoard(); };
+$("step-live").onclick = () => {
+  pauseWatch(true);
+  spectator.advance();
+  renderBoard();
+};
 function renderBoard() {
-  const game = live.game;
+  const progress = live.game?.progress;
+  const progressPanel = $("search-progress");
+  progressPanel.hidden = Boolean(!progress || paused);
+  if (!progressPanel.hidden) {
+    const count = progress.mcts ? "模拟 " + progress.simulations + " 次" :
+      "深度 " + progress.depth + " · " + progress.nodes + " 节点";
+    progressPanel.textContent = `实况 · 第 ${live.game.turn} 手思考中 · ${count}`;
+  }
+  const watching = live.game && !live.game.human_id;
+  $("spectator").hidden = Boolean(live.game?.human_id);
+  $("pause-live").disabled = $("step-live").disabled = !watching;
+  const game = watching ? spectator.frame : live.game;
+  const behind = spectator.queue.reduce((n,it)=>n+it.moves.length-it.step,0);
+  $("backlog").textContent = !watching ? "可提前设置速度" :
+    behind ? "待播 " + behind + " 手 · 赛程实时更新" : "已同步";
   const fixture = live.tournament?.fixtures?.find((row) => row.game_id === game?.game_id);
-  const boardMode = replay ? "replay" : "live";
-  $("board-mode").dataset.mode = boardMode;
-  $("board-mode").textContent = replay ? "棋谱回放" : "实况";
-  $("back-live").hidden = !replay;
-  $("replay-controls").hidden = !replay;
+  const lab = $("current-lab");
+  const latestFixture = live.tournament?.fixtures?.findLast(f => f.record_saved || f.draft);
+  lab.hidden = !game && !latestFixture;
+  lab.textContent = game ? "复盘本局 ↗" : "复盘最近一局 ↗";
+  if (game || latestFixture) lab.href = labURL(game?.game_id || latestFixture.game_id, game?.move_history?.length || 0);
 
   let blackName = playerName(game?.black_id, live.tournament);
   let whiteName = playerName(game?.white_id, live.tournament);
@@ -363,28 +285,8 @@ function renderBoard() {
   let subtitle = fixture ? `第 ${fixture.sequence} 场 · ${openingName(fixture.opening_id)}` : "等待对局快照";
   let status = "尚无进行中的对局";
 
-  if (replay) {
-    const position = replayPosition(replay, replayStep);
-    ({ board, moveNumbers, lastMove, result } = position);
-    blackName = replay.black.name || replay.black.player_id;
-    whiteName = replay.white.name || replay.white.player_id;
-    subtitle = `第 ${replay.sequence} 场 · ${openingName(replay.opening_id)}`;
-    const end = replay.moves.length;
-    slider.max = end;
-    slider.value = replayStep;
-    slider.disabled = end === 0;
-    const stepLabel = `第 ${replayStep} 步，共 ${end} 步`;
-    slider.setAttribute("aria-valuetext", stepLabel);
-    $("replay-progress").textContent = `${replayStep} / ${end}`;
-    $("replay-first").disabled = replayStep === 0;
-    $("replay-prev").disabled = replayStep === 0;
-    $("replay-next").disabled = replayStep === end;
-    $("replay-last").disabled = replayStep === end;
-    $("replay-play").disabled = end === 0 || pendingReplayId !== null;
-    $("replay-play").textContent = playback === null ? "播放" : "暂停";
-    status = replayStep > 0 ? stepLabel : `预置开局 · ${replay.initial_moves.length} 手`;
-  } else if (game) {
-    status = phases[game.phase] || status;
+  if (game) {
+    status = game.phase === "WATCH" ? "观战 · 第 " + game.move_history.length + " 手" : phases[game.phase] || status;
     if (game.turn && game.phase === "WAIT_MOVE") {
       const side = game.current_player_id === game.black_id ? "黑方" : "白方";
       const yours = game.current_player_id === game.human_id;
@@ -392,18 +294,21 @@ function renderBoard() {
     }
   } else if (!live.tournament) {
     subtitle = "等待第一场比赛";
+  } else if (!game && live.tournament?.status !== "RUNNING") {
+    subtitle = "已恢复最近赛事 · 在赛程中选择复盘";
   }
 
   if (result) status = [outcomes[result.outcome], reasons[result.reason] || result.reason].filter(Boolean).join(" · ");
-  const showTurn = !replay && game?.phase === "WAIT_MOVE";
+  const showTurn = game?.phase === "WAIT_MOVE";
   setCompetitor("black", blackName, showTurn && game.current_player_id === game.black_id);
   setCompetitor("white", whiteName, showTurn && game.current_player_id === game.white_id);
   $("arena-subtitle").textContent = subtitle;
   $("game-status").textContent = status;
   $("game-status").dataset.result = Boolean(result);
   const latest = lastMove ? `${lastMove.color === 1 ? "黑" : "白"} ${boardCoordinates(lastMove)}` : "—";
-  const elapsed = Number.isFinite(lastMove?.elapsed_ms) ? ` · ${lastMove.elapsed_ms} 毫秒` : "";
+  const elapsed = Number.isFinite(lastMove?.elapsed_ms) ? ` · ${duration(lastMove.elapsed_ms)}` : "";
   $("last-move").textContent = `最近一手 ${latest}${elapsed}`;
+
   const telemetryItems = formatTelemetry(lastMove?.telemetry);
   const telemetryStrip = $("move-telemetry");
   telemetryStrip.replaceChildren(...telemetryItems.map((item) => {
@@ -417,7 +322,27 @@ function renderBoard() {
   if (!playable) hoverMove = null;
   canvas.dataset.playable = playable;
   updateClock();
-  drawBoard(board, lastMove, result?.winning_line, moveNumbers);
+  drawBoard(canvas, board, lastMove, result?.winning_line, moveNumbers, {
+    showMoveNumbers, hoverMove: playable ? hoverMove : null,
+    humanColor: game?.human_id === game?.black_id ? 1 : 2,
+  });
+  const moveKey = game ? game.game_id + "/" + game.move_history?.length : "";
+  if (moveKey && canvas.dataset.move !== moveKey && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    canvas.dataset.move = moveKey;
+    if (result?.winning_line?.length) {
+      canvas.animate([{filter:"brightness(1.23)"}, {filter:"none"}], {duration:650});
+    } else if (lastMove) {
+      const dot = element("span", "arrival");
+      dot.style.left = (boardInset + lastMove.x * boardStep) / 6 + "%";
+      dot.style.top = (boardInset + lastMove.y * boardStep) / 6 + "%";
+      canvas.parentElement.append(dot);
+      dot.addEventListener("animationend", () => dot.remove(), {once:true});
+    }
+  }
+}
+
+function labURL(id, step = 0) {
+  return `/static/lab.html?game=${encodeURIComponent(id)}&step=${step}`;
 }
 
 function matchSide(side, name) {
@@ -431,7 +356,7 @@ function matchSide(side, name) {
 function renderFixtureTable(tournament) {
   const fixtures = tournament?.fixtures ?? [];
   const currentId = live.tournament?.status === "RUNNING" ? live.game?.game_id : null;
-  const signature = JSON.stringify([tournament?.tournament_id, fixtures, currentId, replay?.game_id, pendingReplayId, openings]);
+  const signature = JSON.stringify([tournament?.tournament_id, fixtures, currentId, openings]);
   if (signature === fixtureSignature) return;
   fixtureSignature = signature;
   const body = $("fixture-rows");
@@ -439,7 +364,6 @@ function renderFixtureTable(tournament) {
   const rows = fixtures.map((fixture) => {
     const row = element("tr");
     row.dataset.current = fixture.game_id === currentId;
-    row.dataset.replay = fixture.game_id === replay?.game_id;
     const sequence = element("th", null, String(fixture.sequence));
     sequence.scope = "row";
     const pair = element("div", "match-pair");
@@ -449,14 +373,11 @@ function renderFixtureTable(tournament) {
     const result = element("td", "table-result", outcomes[fixture.result?.outcome] || phases[fixture.phase] || "—");
     if (fixture.result?.reason) result.append(element("small", null, reasons[fixture.result.reason] || fixture.result.reason));
     const record = element("td");
-    if (fixture.record_saved) {
-      const label = pendingReplayId === fixture.game_id ? "加载中…" : "回放";
-      const button = element("button", "button button-secondary", label);
-      button.type = "button";
+    if (fixture.record_saved || fixture.draft) {
+      const button = element("a", "button button-secondary", fixture.draft ? "中断复盘" : "复盘");
+      button.href = labURL(fixture.game_id);
       button.dataset.gameId = fixture.game_id;
-      button.setAttribute("aria-label", `回放第 ${fixture.sequence} 场`);
-      button.setAttribute("aria-busy", String(pendingReplayId === fixture.game_id));
-      if (fixture.game_id === replay?.game_id) button.setAttribute("aria-current", "true");
+      button.setAttribute("aria-label", `复盘第 ${fixture.sequence} 场`);
       record.append(button);
     } else {
       record.className = "muted-cell";
@@ -469,7 +390,7 @@ function renderFixtureTable(tournament) {
   $("schedule-empty").hidden = Boolean(rows.length);
   body.replaceChildren(...rows);
   if (focusedGame) {
-    const button = Array.from(body.querySelectorAll("button")).find((node) => node.dataset.gameId === focusedGame);
+    const button = Array.from(body.querySelectorAll("a[data-game-id]")).find((node) => node.dataset.gameId === focusedGame);
     button?.focus({ preventScroll: true });
   }
 }
@@ -508,6 +429,8 @@ function renderTournament() {
   $("schedule-summary").textContent = tournament ?
     `${tournamentStatuses[tournament.status] || tournament.status} · ${savedCount(tournament)} / ${tournament.fixtures.length} 场已保存${current}` :
     "等待赛事";
+  $("remove-one").disabled = activeTournament() || !tournament || Boolean(tournament.source);
+  $("remove-all").disabled = activeTournament() || !observed;
   renderFixtureTable(tournament);
   renderStandings(tournament);
 
@@ -527,12 +450,12 @@ function renderHistoryOptions() {
       const date = new Date(entry.created_at);
       const label = Number.isNaN(date.getTime()) ? entry.tournament_id : dateFormat.format(date);
       const status = tournamentStatuses[entry.status] || entry.status;
-      const mode = entry.kind === "human" ? " · 人机" : "";
+      const mode = entry.source ? " · 实验 " + entry.source : entry.kind === "human" ? " · 人机" : "";
       const option = element("option", null, `${label}${mode} · ${status} · ${entry.tournament_id.slice(-6)}`);
       option.value = entry.tournament_id;
       return option;
     });
-  const current = element("option", null, "当前赛事");
+  const current = element("option", null, live.tournament?.name || "当前赛事");
   current.value = "";
   historySelect.replaceChildren(current, ...options);
   historySelect.value = selection;
@@ -563,7 +486,16 @@ async function loadHistory() {
 function acceptSnapshot(snapshot) {
   snapshotCount += 1;
   const previous = live.tournament;
+  if (previous?.tournament_id !== snapshot.tournament?.tournament_id) {
+    spectator = new Spectator();
+    pauseWatch(false);
+  }
   live = snapshot;
+  if (live.game && !live.game.human_id) {
+    spectator.push(live.game);
+    if (!spectator.frame && !paused) spectator.advance();
+    if (!timer) scheduleFrame();
+  }
   turnEnds = Number.isFinite(snapshot.game?.remaining_ms) ?
     performance.now() + snapshot.game.remaining_ms : null;
   if (previous?.tournament_id !== live.tournament?.tournament_id) notify("stop-message", "");
@@ -593,7 +525,14 @@ function connectLive() {
   function openSocket() {
     let lastRevision = -Infinity;
     const socket = new WebSocket(url);
+    let receiving = Promise.resolve();
     socket.addEventListener("message", (event) => {
+      receiving = receiving.then(() => receive(event)).catch(error => {
+        notify("history-message", "正在重新同步棋谱。" + error.message);
+        socket.close();
+      });
+    });
+    async function receive(event) {
       let snapshot;
       try {
         snapshot = JSON.parse(event.data);
@@ -605,12 +544,27 @@ function connectLive() {
       lastRevision = snapshot.revision;
       retryDelay = 800;
       if (!connected) showConnection("online", "实况已连接");
+      // A reconnect may span entire games. Fill missing fixtures before applying deltas.
+      if (firstFrame && snapshot.game && !snapshot.game.human_id &&
+          snapshot.tournament?.tournament_id === live.tournament?.tournament_id && spectator.seen.size) {
+        const fixtures = snapshot.tournament.fixtures;
+        const last = [...spectator.seen.keys()].at(-1);
+        const start = fixtures.findIndex(f => f.game_id === last);
+        for (const f of fixtures.slice(start)) {
+          if (f.game_id === snapshot.game.game_id) break;
+          if (f.record_saved && !spectator.seen.get(f.game_id)?.result) {
+            const record = await api(gamePath(f.game_id));
+            spectator.push({...record, black_id:f.black_id, white_id:f.white_id});
+          }
+        }
+      }
+      if (socket.readyState !== WebSocket.OPEN) return;
       acceptSnapshot(snapshot);
       if (firstFrame) {
         loadHistory();
         if (historySelect.value) selectArchive(historySelect.value);
       }
-    });
+    }
     socket.addEventListener("error", () => socket.close());
     socket.addEventListener("close", () => {
       showConnection("offline", "连接中断，正在重连");
@@ -651,13 +605,16 @@ form.addEventListener("submit", async (event) => {
     if (snapshotCount === before) {
       const previous = live.tournament;
       if (previous) tournamentHistory.set(previous.tournament_id, previous);
+      spectator = new Spectator();
+      pauseWatch(false);
       live = { tournament, game: null, save_error: null };
     }
     archiveRequest += 1;
     archive = null;
     historySelect.value = "";
     notify("history-message", "");
-    closeReplay();
+    renderBoard();
+    renderTournament();
     renderHistoryOptions();
   } catch (error) {
     notify("form-message", `无法开始赛事。${error.message}`);
@@ -689,100 +646,29 @@ async function selectArchive(id) {
   }
 }
 
-historySelect.addEventListener("change", () => selectArchive(historySelect.value));
-
-$("fixture-rows").addEventListener("click", async (event) => {
-  const id = event.target.closest("button[data-game-id]")?.dataset.gameId;
-  if (!id || id === pendingReplayId) return;
-  stopPlayback();
-  const request = ++replayRequest;
-  pendingReplayId = id;
-  renderBoard();
-  notify("history-message", "");
-  renderTournament();
+async function removeHistory(all) {
+  const key = all ? "all" : (archive || live.tournament)?.tournament_id;
+  if (!key || !confirm((all ? "重置全部本地历史" : "移除此赛事") + "？仅从列表隐藏，保留磁盘原件。")) return;
   try {
-    const record = await api(gamePath(id));
-    if (request !== replayRequest) return;
-    replay = record;
-    replayStep = 0;
+    await api("tournaments/" + key, { method: "DELETE" });
+    historySelect.value = "";
+    await selectArchive("");
     renderBoard();
-    $("arena-title").focus({ preventScroll: true });
-    $("arena").scrollIntoView({ block: "start" });
-  } catch (error) {
-    if (request === replayRequest) notify("history-message", `无法读取棋谱。${error.message}`);
-  } finally {
-    if (request === replayRequest) {
-      pendingReplayId = null;
-      renderBoard();
-      renderTournament();
-    }
-  }
-});
-
-function closeReplay() {
-  stopPlayback();
-  replayRequest += 1;
-  pendingReplayId = null;
-  replay = null;
-  renderBoard();
-  renderTournament();
+    renderTournament();
+    await loadHistory();
+  } catch (err) { notify("history-message", err.message); }
 }
+$("remove-one").onclick = () => removeHistory(false);
+$("remove-all").onclick = () => removeHistory(true);
 
-function stopPlayback() {
-  clearInterval(playback);
-  playback = null;
-}
-
-function startPlayback() {
-  if (!replay || !replay.moves.length || pendingReplayId) return;
-  if (replayStep === replay.moves.length) replayStep = 0;
-  playback = setInterval(() => stepTo(replayStep + 1), 1000 / Number($("replay-speed").value));
-  renderBoard();
-}
-
-$("replay-play").addEventListener("click", () => {
-  if (playback === null) startPlayback();
-  else {
-    stopPlayback();
-    renderBoard();
-  }
-});
-$("replay-speed").addEventListener("change", () => {
-  if (playback === null) return;
-  stopPlayback();
-  startPlayback();
-});
-
-function stepTo(step) {
-  if (!replay) return;
-  replayStep = Math.max(0, Math.min(replay.moves.length, step));
-  if (replayStep === replay.moves.length) stopPlayback();
-  renderBoard();
-}
-
-$("back-live").addEventListener("click", () => {
-  closeReplay();
-  $("arena-title").focus();
-});
-slider.addEventListener("input", () => stepTo(Number(slider.value)));
-$("replay-first").addEventListener("click", () => stepTo(0));
-$("replay-prev").addEventListener("click", () => stepTo(replayStep - 1));
-$("replay-next").addEventListener("click", () => stepTo(replayStep + 1));
-$("replay-last").addEventListener("click", () => stepTo(replay?.moves.length));
-document.addEventListener("keydown", (event) => {
-  if (!replay || event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey ||
-      event.target.closest("input, select, textarea, [contenteditable]")) return;
-  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-  event.preventDefault();
-  stopPlayback();
-  stepTo(replayStep + (event.key === "ArrowLeft" ? -1 : 1));
-});
-window.addEventListener("pagehide", stopPlayback);
+historySelect.addEventListener("change", () => selectArchive(historySelect.value));
 
 function updateClock() {
   const game = live.game;
   const clock = $("turn-clock");
-  clock.hidden = !connected || Boolean(replay) || game?.phase !== "WAIT_MOVE";
+  const caughtUp = game?.human_id || (!paused && spectator.frame?.game_id === game?.game_id &&
+    spectator.frame?.move_history.length === game?.move_history.length);
+  clock.hidden = !connected || !caughtUp || game?.phase !== "WAIT_MOVE";
   if (clock.hidden) return;
   clock.textContent = turnEnds === null ? "玩家不限时" :
     `剩余 ${(Math.max(0, turnEnds - performance.now()) / 1000).toFixed(1)} 秒`;
@@ -824,7 +710,8 @@ $("human-form").addEventListener("submit", async (event) => {
     archiveRequest += 1;
     archive = null;
     historySelect.value = "";
-    closeReplay();
+    renderBoard();
+    renderTournament();
     renderHistoryOptions();
     $("arena").scrollIntoView({ block: "start" });
   } catch (error) {
@@ -837,7 +724,7 @@ $("human-form").addEventListener("submit", async (event) => {
 
 function canMove() {
   const game = live.game;
-  return connected && !replay && !moving && game?.phase === "WAIT_MOVE" &&
+  return connected && !moving && game?.phase === "WAIT_MOVE" &&
     Boolean(game.human_id) && game.current_player_id === game.human_id;
 }
 

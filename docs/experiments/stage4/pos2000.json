@@ -1,0 +1,9634 @@
+[
+  {
+    "fixture": "game23-28",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.4718,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2284
+      }
+    }
+  },
+  {
+    "fixture": "game23-28",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.2549,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2130
+      }
+    }
+  },
+  {
+    "fixture": "game23-28",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.3004,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2155
+      }
+    }
+  },
+  {
+    "fixture": "game23-36",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.2333,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2101
+      }
+    }
+  },
+  {
+    "fixture": "game23-36",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.4231,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2289
+      }
+    }
+  },
+  {
+    "fixture": "game23-36",
+    "suite": "historical-vcf",
+    "kind": "archival_vcf",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 2.2748,
+    "deadline_exceeded": false,
+    "move": [
+      4,
+      6
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        4,
+        6
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 405,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 2138
+      }
+    }
+  },
+  {
+    "fixture": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "M8",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1997.6195,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      3
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 7639,
+    "work_completed": true,
+    "simulations_per_s": 3824.05,
+    "depth": 8,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        3,
+        8,
+        1663,
+        -7303,
+        90
+      ],
+      [
+        7,
+        4,
+        11,
+        1621,
+        -7316,
+        62
+      ]
+    ],
+    "first_proven_rollout": 9,
+    "first_target_proven_rollout": 62,
+    "packet_bytes": 1758,
+    "telemetry": {
+      "simulations": 7639,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            3,
+            1663,
+            -7303,
+            -6266
+          ],
+          [
+            7,
+            4,
+            1621,
+            -7316,
+            -6266
+          ],
+          [
+            5,
+            10,
+            517,
+            -8129,
+            -6270
+          ],
+          [
+            8,
+            10,
+            515,
+            -8133,
+            -6270
+          ],
+          [
+            9,
+            6,
+            514,
+            -8130,
+            -6265
+          ],
+          [
+            8,
+            11,
+            437,
+            -8291,
+            -6268
+          ],
+          [
+            8,
+            5,
+            436,
+            -8292,
+            -6267
+          ],
+          [
+            8,
+            6,
+            431,
+            -8302,
+            -6265
+          ],
+          [
+            9,
+            8,
+            390,
+            -8406,
+            -6265
+          ],
+          [
+            10,
+            8,
+            381,
+            -8437,
+            -6270
+          ],
+          [
+            6,
+            11,
+            374,
+            -8453,
+            -6266
+          ],
+          [
+            5,
+            6,
+            360,
+            -8498,
+            -6269
+          ]
+        ],
+        "samples": [
+          [
+            2,
+            5,
+            6,
+            1
+          ],
+          [
+            4,
+            5,
+            6,
+            1
+          ],
+          [
+            8,
+            8,
+            5,
+            1
+          ],
+          [
+            16,
+            8,
+            6,
+            4
+          ],
+          [
+            32,
+            8,
+            6,
+            8
+          ],
+          [
+            64,
+            8,
+            6,
+            17
+          ],
+          [
+            128,
+            8,
+            6,
+            26
+          ],
+          [
+            256,
+            8,
+            6,
+            37
+          ],
+          [
+            512,
+            8,
+            6,
+            75
+          ],
+          [
+            1024,
+            7,
+            3,
+            117
+          ],
+          [
+            2048,
+            7,
+            4,
+            314
+          ],
+          [
+            4096,
+            7,
+            4,
+            818
+          ]
+        ],
+        "replies": [
+          [
+            7,
+            4,
+            1662
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            7,
+            4,
+            0
+          ],
+          [
+            5,
+            10,
+            0
+          ],
+          [
+            8,
+            10,
+            0
+          ],
+          [
+            9,
+            6,
+            1
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            8,
+            5,
+            0
+          ],
+          [
+            8,
+            6,
+            0
+          ],
+          [
+            9,
+            8,
+            0
+          ],
+          [
+            10,
+            8,
+            0
+          ],
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            5,
+            6,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 1,
+        "terminal_loss": 4862,
+        "proven_win": 601,
+        "proven_loss": 1726,
+        "draw": 0,
+        "estimated": 449,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 63,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            2010,
+            100000,
+            202010,
+            1160,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            9,
+            6,
+            840,
+            100000,
+            200840,
+            56,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            8,
+            10,
+            40,
+            100020,
+            200080,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            5,
+            10,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            5,
+            6,
+            1020,
+            10000,
+            21020,
+            8,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            8,
+            800,
+            10050,
+            20900,
+            40,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            10,
+            8,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            5,
+            50,
+            10000,
+            20050,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            11,
+            0,
+            10020,
+            20040,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            8,
+            11,
+            40,
+            10000,
+            20040,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            4,
+            10000,
+            0,
+            10000,
+            4,
+            0,
+            2,
+            15,
+            -1
+          ],
+          [
+            7,
+            3,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            16,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            7,
+            4,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 8,
+        "roots": [
+          [
+            5,
+            6,
+            1,
+            360,
+            -8498,
+            50
+          ],
+          [
+            6,
+            11,
+            2,
+            374,
+            -8453,
+            218
+          ],
+          [
+            8,
+            10,
+            3,
+            515,
+            -8133,
+            108
+          ],
+          [
+            8,
+            11,
+            4,
+            437,
+            -8291,
+            232
+          ],
+          [
+            8,
+            5,
+            5,
+            436,
+            -8292,
+            104
+          ],
+          [
+            5,
+            10,
+            6,
+            517,
+            -8129,
+            18
+          ],
+          [
+            10,
+            8,
+            7,
+            381,
+            -8437,
+            207
+          ],
+          [
+            7,
+            3,
+            8,
+            1663,
+            -7303,
+            90
+          ],
+          [
+            8,
+            6,
+            9,
+            431,
+            -8302,
+            9
+          ],
+          [
+            9,
+            6,
+            10,
+            514,
+            -8130,
+            71
+          ],
+          [
+            7,
+            4,
+            11,
+            1621,
+            -7316,
+            62
+          ],
+          [
+            9,
+            8,
+            12,
+            390,
+            -8406,
+            53
+          ]
+        ]
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 905
+      }
+    }
+  },
+  {
+    "fixture": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "C",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1997.9551,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      4
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 9832,
+    "work_completed": true,
+    "simulations_per_s": 4921.03,
+    "depth": 8,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        3,
+        1,
+        4899,
+        -8323,
+        6
+      ],
+      [
+        7,
+        4,
+        2,
+        4933,
+        -8320,
+        3
+      ]
+    ],
+    "first_proven_rollout": 3,
+    "first_target_proven_rollout": 3,
+    "packet_bytes": 1557,
+    "telemetry": {
+      "simulations": 9832,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            4,
+            4933,
+            -8320,
+            -7710
+          ],
+          [
+            7,
+            3,
+            4899,
+            -8323,
+            -7710
+          ]
+        ],
+        "samples": [
+          [
+            4,
+            7,
+            4,
+            3
+          ],
+          [
+            8,
+            7,
+            4,
+            4
+          ],
+          [
+            16,
+            7,
+            4,
+            9
+          ],
+          [
+            32,
+            7,
+            4,
+            18
+          ],
+          [
+            64,
+            7,
+            4,
+            39
+          ],
+          [
+            128,
+            7,
+            4,
+            88
+          ],
+          [
+            256,
+            7,
+            4,
+            138
+          ],
+          [
+            512,
+            7,
+            4,
+            292
+          ],
+          [
+            1024,
+            7,
+            3,
+            514
+          ],
+          [
+            2048,
+            7,
+            4,
+            1024
+          ],
+          [
+            4096,
+            7,
+            3,
+            2090
+          ],
+          [
+            8192,
+            7,
+            3,
+            4109
+          ]
+        ],
+        "replies": [
+          [
+            7,
+            3,
+            4932
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            4,
+            0
+          ],
+          [
+            7,
+            3,
+            1
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 1,
+        "terminal_loss": 6991,
+        "proven_win": 600,
+        "proven_loss": 1760,
+        "draw": 0,
+        "estimated": 480,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 63,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            2010,
+            100000,
+            202010,
+            1160,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            9,
+            6,
+            840,
+            100000,
+            200840,
+            56,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            8,
+            10,
+            40,
+            100020,
+            200080,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            5,
+            10,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            5,
+            6,
+            1020,
+            10000,
+            21020,
+            8,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            8,
+            800,
+            10050,
+            20900,
+            40,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            10,
+            8,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            5,
+            50,
+            10000,
+            20050,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            11,
+            0,
+            10020,
+            20040,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            8,
+            11,
+            40,
+            10000,
+            20040,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            4,
+            10000,
+            0,
+            10000,
+            4,
+            0,
+            2,
+            15,
+            -1
+          ],
+          [
+            7,
+            3,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            16,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            7,
+            3,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 8,
+        "roots": [
+          [
+            7,
+            3,
+            1,
+            4899,
+            -8323,
+            6
+          ],
+          [
+            7,
+            4,
+            2,
+            4933,
+            -8320,
+            3
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            8,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            4,
+            0,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            3,
+            0,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 955
+      }
+    }
+  },
+  {
+    "fixture": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "CO",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1994.8592,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      4
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 9467,
+    "work_completed": true,
+    "simulations_per_s": 4745.7,
+    "depth": 8,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        3,
+        1,
+        4695,
+        -8275,
+        6
+      ],
+      [
+        7,
+        4,
+        2,
+        4772,
+        -8270,
+        3
+      ]
+    ],
+    "first_proven_rollout": 3,
+    "first_target_proven_rollout": 3,
+    "packet_bytes": 1560,
+    "telemetry": {
+      "simulations": 9467,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            4,
+            4772,
+            -8270,
+            -7651
+          ],
+          [
+            7,
+            3,
+            4695,
+            -8275,
+            -7650
+          ]
+        ],
+        "samples": [
+          [
+            4,
+            7,
+            4,
+            3
+          ],
+          [
+            8,
+            7,
+            4,
+            4
+          ],
+          [
+            16,
+            7,
+            4,
+            9
+          ],
+          [
+            32,
+            7,
+            4,
+            18
+          ],
+          [
+            64,
+            7,
+            4,
+            39
+          ],
+          [
+            128,
+            7,
+            4,
+            88
+          ],
+          [
+            256,
+            7,
+            4,
+            138
+          ],
+          [
+            512,
+            7,
+            4,
+            292
+          ],
+          [
+            1024,
+            7,
+            3,
+            514
+          ],
+          [
+            2048,
+            7,
+            4,
+            1024
+          ],
+          [
+            4096,
+            7,
+            3,
+            2090
+          ],
+          [
+            8192,
+            7,
+            3,
+            4109
+          ]
+        ],
+        "replies": [
+          [
+            7,
+            3,
+            4771
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            4,
+            0
+          ],
+          [
+            7,
+            3,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 6669,
+        "proven_win": 597,
+        "proven_loss": 1728,
+        "draw": 0,
+        "estimated": 473,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 63,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            2010,
+            100000,
+            202010,
+            1160,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            9,
+            6,
+            840,
+            100000,
+            200840,
+            56,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            8,
+            10,
+            40,
+            100020,
+            200080,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            5,
+            10,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            5,
+            6,
+            1020,
+            10000,
+            21020,
+            8,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            8,
+            800,
+            10050,
+            20900,
+            40,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            10,
+            8,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            5,
+            50,
+            10000,
+            20050,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            11,
+            0,
+            10020,
+            20040,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            8,
+            11,
+            40,
+            10000,
+            20040,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            4,
+            10000,
+            0,
+            10000,
+            4,
+            0,
+            2,
+            15,
+            -1
+          ],
+          [
+            7,
+            3,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            16,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            7,
+            3,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 8,
+        "roots": [
+          [
+            7,
+            3,
+            1,
+            4695,
+            -8275,
+            6
+          ],
+          [
+            7,
+            4,
+            2,
+            4772,
+            -8270,
+            3
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            8,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            4,
+            0,
+            "limit",
+            0,
+            []
+          ],
+          [
+            7,
+            3,
+            0,
+            "limit",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1013
+      }
+    }
+  },
+  {
+    "fixture": "archive-fb15320a83804a49993993cde43f9739-18",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1998.1241,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      3
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 4441,
+    "work_completed": true,
+    "simulations_per_s": 2222.58,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        3,
+        8,
+        953,
+        -6467,
+        87
+      ],
+      [
+        8,
+        2,
+        10,
+        905,
+        -6500,
+        14
+      ]
+    ],
+    "first_proven_rollout": 13,
+    "first_target_proven_rollout": 14,
+    "packet_bytes": 1742,
+    "telemetry": {
+      "simulations": 4441,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            3,
+            953,
+            -6467,
+            -5140
+          ],
+          [
+            8,
+            2,
+            905,
+            -6500,
+            -5137
+          ],
+          [
+            4,
+            10,
+            311,
+            -7468,
+            -5144
+          ],
+          [
+            2,
+            6,
+            308,
+            -7477,
+            -5142
+          ],
+          [
+            8,
+            6,
+            302,
+            -7496,
+            -5138
+          ],
+          [
+            6,
+            10,
+            301,
+            -7505,
+            -5143
+          ],
+          [
+            3,
+            11,
+            247,
+            -7753,
+            -5145
+          ],
+          [
+            9,
+            5,
+            245,
+            -7766,
+            -5148
+          ],
+          [
+            1,
+            5,
+            233,
+            -7821,
+            -5136
+          ],
+          [
+            7,
+            11,
+            233,
+            -7834,
+            -5149
+          ],
+          [
+            2,
+            10,
+            206,
+            -8008,
+            -5152
+          ],
+          [
+            3,
+            9,
+            197,
+            -8059,
+            -5139
+          ]
+        ],
+        "samples": [
+          [
+            2,
+            3,
+            9,
+            1
+          ],
+          [
+            4,
+            3,
+            9,
+            1
+          ],
+          [
+            8,
+            8,
+            6,
+            1
+          ],
+          [
+            16,
+            8,
+            6,
+            3
+          ],
+          [
+            32,
+            8,
+            2,
+            6
+          ],
+          [
+            64,
+            8,
+            6,
+            10
+          ],
+          [
+            128,
+            8,
+            6,
+            18
+          ],
+          [
+            256,
+            8,
+            6,
+            33
+          ],
+          [
+            512,
+            8,
+            6,
+            72
+          ],
+          [
+            1024,
+            8,
+            2,
+            133
+          ],
+          [
+            2048,
+            7,
+            3,
+            347
+          ],
+          [
+            4096,
+            7,
+            3,
+            888
+          ]
+        ],
+        "replies": [
+          [
+            8,
+            2,
+            952
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ],
+          [
+            4,
+            10,
+            0
+          ],
+          [
+            2,
+            6,
+            0
+          ],
+          [
+            8,
+            6,
+            0
+          ],
+          [
+            6,
+            10,
+            0
+          ],
+          [
+            3,
+            11,
+            0
+          ],
+          [
+            9,
+            5,
+            0
+          ],
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            7,
+            11,
+            0
+          ],
+          [
+            2,
+            10,
+            0
+          ],
+          [
+            3,
+            9,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 2205,
+        "proven_win": 299,
+        "proven_loss": 1293,
+        "draw": 0,
+        "estimated": 644,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 66,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            1050,
+            100000,
+            201050,
+            8,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            6,
+            10,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            4,
+            10,
+            0,
+            100000,
+            200000,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            3,
+            9,
+            0,
+            10020,
+            20040,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            3,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            2,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            1,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            3,
+            10080,
+            0,
+            10080,
+            52,
+            0,
+            2,
+            11,
+            -1
+          ],
+          [
+            8,
+            2,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            12,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            8,
+            2,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            3,
+            9,
+            1,
+            197,
+            -8059,
+            124
+          ],
+          [
+            1,
+            5,
+            2,
+            233,
+            -7821,
+            69
+          ],
+          [
+            9,
+            5,
+            3,
+            245,
+            -7766,
+            25
+          ],
+          [
+            4,
+            10,
+            4,
+            311,
+            -7468,
+            184
+          ],
+          [
+            8,
+            6,
+            5,
+            302,
+            -7496,
+            13
+          ],
+          [
+            2,
+            10,
+            6,
+            206,
+            -8008,
+            2105
+          ],
+          [
+            6,
+            10,
+            7,
+            301,
+            -7505,
+            248
+          ],
+          [
+            7,
+            3,
+            8,
+            953,
+            -6467,
+            87
+          ],
+          [
+            2,
+            6,
+            9,
+            308,
+            -7477,
+            31
+          ],
+          [
+            8,
+            2,
+            10,
+            905,
+            -6500,
+            14
+          ],
+          [
+            3,
+            11,
+            11,
+            247,
+            -7753,
+            295
+          ],
+          [
+            7,
+            11,
+            12,
+            233,
+            -7834,
+            159
+          ]
+        ]
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1345
+      }
+    }
+  },
+  {
+    "fixture": "archive-fb15320a83804a49993993cde43f9739-18",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1996.2571,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      3
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 5661,
+    "work_completed": true,
+    "simulations_per_s": 2835.81,
+    "depth": 8,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        8,
+        2,
+        1,
+        2299,
+        -7611,
+        14
+      ],
+      [
+        7,
+        3,
+        2,
+        3362,
+        -7461,
+        11
+      ]
+    ],
+    "first_proven_rollout": 11,
+    "first_target_proven_rollout": 11,
+    "packet_bytes": 1539,
+    "telemetry": {
+      "simulations": 5661,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            3,
+            3362,
+            -7461,
+            -6744
+          ],
+          [
+            8,
+            2,
+            2299,
+            -7611,
+            -6744
+          ]
+        ],
+        "samples": [
+          [
+            2,
+            8,
+            2,
+            1
+          ],
+          [
+            4,
+            8,
+            2,
+            3
+          ],
+          [
+            8,
+            8,
+            2,
+            5
+          ],
+          [
+            16,
+            7,
+            3,
+            8
+          ],
+          [
+            32,
+            8,
+            2,
+            19
+          ],
+          [
+            64,
+            8,
+            2,
+            42
+          ],
+          [
+            128,
+            8,
+            2,
+            94
+          ],
+          [
+            256,
+            8,
+            2,
+            179
+          ],
+          [
+            512,
+            8,
+            2,
+            289
+          ],
+          [
+            1024,
+            8,
+            2,
+            527
+          ],
+          [
+            2048,
+            7,
+            3,
+            1120
+          ],
+          [
+            4096,
+            7,
+            3,
+            2376
+          ]
+        ],
+        "replies": [
+          [
+            8,
+            2,
+            3361
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 3199,
+        "proven_win": 381,
+        "proven_loss": 1435,
+        "draw": 0,
+        "estimated": 646,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 66,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            1050,
+            100000,
+            201050,
+            8,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            6,
+            10,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            4,
+            10,
+            0,
+            100000,
+            200000,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            3,
+            9,
+            0,
+            10020,
+            20040,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            3,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            2,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            1,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            3,
+            10080,
+            0,
+            10080,
+            52,
+            0,
+            2,
+            11,
+            -1
+          ],
+          [
+            8,
+            2,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            12,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            8,
+            2,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 8,
+        "roots": [
+          [
+            8,
+            2,
+            1,
+            2299,
+            -7611,
+            14
+          ],
+          [
+            7,
+            3,
+            2,
+            3362,
+            -7461,
+            11
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            8,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            1,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            3,
+            0,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            2,
+            0,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1420
+      }
+    }
+  },
+  {
+    "fixture": "archive-fb15320a83804a49993993cde43f9739-18",
+    "suite": "historical-defense",
+    "kind": "deny",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1996.8464,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      3
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 5646,
+    "work_completed": true,
+    "simulations_per_s": 2827.46,
+    "depth": 8,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        8,
+        2,
+        1,
+        2294,
+        -7606,
+        14
+      ],
+      [
+        7,
+        3,
+        2,
+        3352,
+        -7456,
+        11
+      ]
+    ],
+    "first_proven_rollout": 11,
+    "first_target_proven_rollout": 11,
+    "packet_bytes": 1541,
+    "telemetry": {
+      "simulations": 5646,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            3,
+            3352,
+            -7456,
+            -6738
+          ],
+          [
+            8,
+            2,
+            2294,
+            -7606,
+            -6738
+          ]
+        ],
+        "samples": [
+          [
+            2,
+            8,
+            2,
+            1
+          ],
+          [
+            4,
+            8,
+            2,
+            3
+          ],
+          [
+            8,
+            8,
+            2,
+            5
+          ],
+          [
+            16,
+            7,
+            3,
+            8
+          ],
+          [
+            32,
+            8,
+            2,
+            19
+          ],
+          [
+            64,
+            8,
+            2,
+            42
+          ],
+          [
+            128,
+            8,
+            2,
+            94
+          ],
+          [
+            256,
+            8,
+            2,
+            179
+          ],
+          [
+            512,
+            8,
+            2,
+            289
+          ],
+          [
+            1024,
+            8,
+            2,
+            527
+          ],
+          [
+            2048,
+            7,
+            3,
+            1120
+          ],
+          [
+            4096,
+            7,
+            3,
+            2376
+          ]
+        ],
+        "replies": [
+          [
+            8,
+            2,
+            3351
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            8,
+            2,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 3190,
+        "proven_win": 381,
+        "proven_loss": 1430,
+        "draw": 0,
+        "estimated": 645,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 66,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            8,
+            6,
+            1050,
+            100000,
+            201050,
+            8,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            6,
+            10,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            3,
+            -1
+          ],
+          [
+            4,
+            10,
+            0,
+            100000,
+            200000,
+            0,
+            2,
+            2,
+            4,
+            -1
+          ],
+          [
+            3,
+            9,
+            0,
+            10020,
+            20040,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            9,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            7,
+            -1
+          ],
+          [
+            3,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            8,
+            -1
+          ],
+          [
+            2,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            1,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            7,
+            3,
+            10080,
+            0,
+            10080,
+            52,
+            0,
+            2,
+            11,
+            -1
+          ],
+          [
+            8,
+            2,
+            10000,
+            0,
+            10000,
+            68,
+            0,
+            2,
+            12,
+            -1
+          ]
+        ],
+        "targets": [
+          [
+            8,
+            2,
+            1
+          ]
+        ]
+      },
+      "mcts_trace": {
+        "depth": 8,
+        "roots": [
+          [
+            8,
+            2,
+            1,
+            2294,
+            -7606,
+            14
+          ],
+          [
+            7,
+            3,
+            2,
+            3352,
+            -7456,
+            11
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            8,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            1,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            3,
+            0,
+            "limit",
+            0,
+            []
+          ],
+          [
+            8,
+            2,
+            0,
+            "limit",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1366
+      }
+    }
+  },
+  {
+    "fixture": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "M8",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.4716,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 316
+      }
+    }
+  },
+  {
+    "fixture": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "C",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.3916,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 244
+      }
+    }
+  },
+  {
+    "fixture": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "CO",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.3163,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 189
+      }
+    }
+  },
+  {
+    "fixture": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "M8",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.3034,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 181
+      }
+    }
+  },
+  {
+    "fixture": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "C",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.2985,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 178
+      }
+    }
+  },
+  {
+    "fixture": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "CO",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.3078,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      7
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        7
+      ],
+      [
+        5,
+        11
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 186
+      }
+    }
+  },
+  {
+    "fixture": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "M8",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.2898,
+    "deadline_exceeded": false,
+    "move": [
+      5,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        9
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 170
+      }
+    }
+  },
+  {
+    "fixture": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "C",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.2821,
+    "deadline_exceeded": false,
+    "move": [
+      5,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        9
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 168
+      }
+    }
+  },
+  {
+    "fixture": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "suite": "holdout",
+    "kind": "fork",
+    "group": "CO",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.2841,
+    "deadline_exceeded": false,
+    "move": [
+      5,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "vcf",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        9
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 380,
+    "telemetry": {
+      "simulations": 0,
+      "vcf": 1,
+      "analysis": {
+        "vcf_path": [
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "vcf"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      },
+      "vcf_probe": {
+        "status": "proven",
+        "elapsed_us": 169
+      }
+    }
+  },
+  {
+    "fixture": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "M8",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1994.2065,
+    "deadline_exceeded": false,
+    "move": [
+      8,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1710,
+    "work_completed": true,
+    "simulations_per_s": 857.48,
+    "depth": 7,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        4,
+        5
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        8,
+        7,
+        1,
+        318,
+        1596,
+        1
+      ],
+      [
+        8,
+        9,
+        3,
+        602,
+        2454,
+        3
+      ],
+      [
+        7,
+        6,
+        10,
+        34,
+        -3084,
+        99
+      ],
+      [
+        4,
+        5,
+        11,
+        503,
+        2055,
+        71
+      ]
+    ],
+    "first_proven_rollout": 1,
+    "first_target_proven_rollout": 1,
+    "packet_bytes": 1753,
+    "telemetry": {
+      "simulations": 1710,
+      "analysis": {
+        "mcts": [
+          [
+            8,
+            9,
+            602,
+            2454,
+            4026
+          ],
+          [
+            4,
+            5,
+            503,
+            2055,
+            3775
+          ],
+          [
+            8,
+            7,
+            318,
+            1596,
+            3760
+          ],
+          [
+            3,
+            4,
+            48,
+            -1905,
+            3665
+          ],
+          [
+            10,
+            5,
+            36,
+            -2683,
+            3748
+          ],
+          [
+            9,
+            10,
+            34,
+            -2827,
+            3790
+          ],
+          [
+            7,
+            6,
+            34,
+            -3084,
+            3533
+          ],
+          [
+            4,
+            3,
+            32,
+            -3296,
+            3525
+          ],
+          [
+            6,
+            9,
+            31,
+            -3425,
+            3505
+          ],
+          [
+            4,
+            4,
+            27,
+            -3740,
+            3686
+          ],
+          [
+            7,
+            1,
+            23,
+            -4236,
+            3810
+          ],
+          [
+            10,
+            4,
+            22,
+            -4540,
+            3687
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            8,
+            7,
+            1
+          ],
+          [
+            2,
+            8,
+            7,
+            1
+          ],
+          [
+            4,
+            8,
+            7,
+            1
+          ],
+          [
+            8,
+            8,
+            7,
+            1
+          ],
+          [
+            16,
+            8,
+            9,
+            2
+          ],
+          [
+            32,
+            6,
+            9,
+            5
+          ],
+          [
+            64,
+            8,
+            9,
+            12
+          ],
+          [
+            128,
+            4,
+            5,
+            26
+          ],
+          [
+            256,
+            8,
+            9,
+            68
+          ],
+          [
+            512,
+            8,
+            9,
+            169
+          ],
+          [
+            1024,
+            4,
+            5,
+            426
+          ]
+        ],
+        "replies": [
+          [
+            6,
+            8,
+            33
+          ],
+          [
+            4,
+            7,
+            33
+          ],
+          [
+            4,
+            4,
+            37
+          ],
+          [
+            4,
+            5,
+            57
+          ],
+          [
+            7,
+            10,
+            38
+          ],
+          [
+            8,
+            8,
+            25
+          ],
+          [
+            8,
+            7,
+            124
+          ],
+          [
+            4,
+            3,
+            30
+          ],
+          [
+            10,
+            7,
+            76
+          ],
+          [
+            10,
+            4,
+            45
+          ],
+          [
+            7,
+            1,
+            73
+          ],
+          [
+            7,
+            6,
+            30
+          ]
+        ],
+        "wins": [
+          [
+            8,
+            9,
+            0
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            8,
+            7,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            10,
+            5,
+            0
+          ],
+          [
+            9,
+            10,
+            0
+          ],
+          [
+            7,
+            6,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            6,
+            9,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            7,
+            1,
+            0
+          ],
+          [
+            10,
+            4,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 32,
+        "proven_win": 427,
+        "proven_loss": 284,
+        "draw": 0,
+        "estimated": 967,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 77,
+        "entered": 12,
+        "protected": 7,
+        "complete": true,
+        "rows": [
+          [
+            4,
+            5,
+            50,
+            100010,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            8,
+            9,
+            40,
+            100000,
+            200040,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            3,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            8,
+            7,
+            10040,
+            1010,
+            12060,
+            68,
+            8,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            6,
+            10000,
+            10,
+            10020,
+            84,
+            0,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            1,
+            2000,
+            100,
+            2200,
+            1160,
+            0,
+            2,
+            7,
+            -1
+          ],
+          [
+            10,
+            5,
+            50,
+            880,
+            1810,
+            0,
+            56,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            9,
+            40,
+            800,
+            1640,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            4,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            10,
+            -1
+          ],
+          [
+            10,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            4,
+            3,
+            1010,
+            0,
+            1010,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 7,
+        "roots": [
+          [
+            8,
+            7,
+            1,
+            318,
+            1596,
+            1
+          ],
+          [
+            9,
+            10,
+            2,
+            34,
+            -2827,
+            328
+          ],
+          [
+            8,
+            9,
+            3,
+            602,
+            2454,
+            3
+          ],
+          [
+            4,
+            4,
+            4,
+            27,
+            -3740,
+            4
+          ],
+          [
+            6,
+            9,
+            5,
+            31,
+            -3425,
+            27
+          ],
+          [
+            7,
+            1,
+            6,
+            23,
+            -4236,
+            151
+          ],
+          [
+            10,
+            5,
+            7,
+            36,
+            -2683,
+            7
+          ],
+          [
+            4,
+            3,
+            8,
+            32,
+            -3296,
+            8
+          ],
+          [
+            3,
+            4,
+            9,
+            48,
+            -1905,
+            78
+          ],
+          [
+            7,
+            6,
+            10,
+            34,
+            -3084,
+            99
+          ],
+          [
+            4,
+            5,
+            11,
+            503,
+            2055,
+            71
+          ],
+          [
+            10,
+            4,
+            12,
+            22,
+            -4540,
+            103
+          ]
+        ]
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1257
+      }
+    }
+  },
+  {
+    "fixture": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "C",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1996.5247,
+    "deadline_exceeded": false,
+    "move": [
+      8,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1920,
+    "work_completed": true,
+    "simulations_per_s": 961.67,
+    "depth": 7,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        4,
+        5
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        8,
+        7,
+        1,
+        771,
+        2898,
+        1
+      ],
+      [
+        4,
+        5,
+        2,
+        324,
+        1898,
+        8
+      ],
+      [
+        8,
+        9,
+        3,
+        795,
+        2680,
+        6
+      ],
+      [
+        7,
+        6,
+        4,
+        30,
+        -3218,
+        154
+      ]
+    ],
+    "first_proven_rollout": 1,
+    "first_target_proven_rollout": 1,
+    "packet_bytes": 1681,
+    "telemetry": {
+      "simulations": 1920,
+      "analysis": {
+        "mcts": [
+          [
+            8,
+            9,
+            795,
+            2680,
+            4059
+          ],
+          [
+            8,
+            7,
+            771,
+            2898,
+            4299
+          ],
+          [
+            4,
+            5,
+            324,
+            1898,
+            4058
+          ],
+          [
+            7,
+            6,
+            30,
+            -3218,
+            3881
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            8,
+            7,
+            1
+          ],
+          [
+            2,
+            8,
+            7,
+            1
+          ],
+          [
+            4,
+            8,
+            7,
+            1
+          ],
+          [
+            8,
+            8,
+            9,
+            3
+          ],
+          [
+            16,
+            8,
+            9,
+            7
+          ],
+          [
+            32,
+            8,
+            7,
+            14
+          ],
+          [
+            64,
+            4,
+            5,
+            24
+          ],
+          [
+            128,
+            4,
+            5,
+            51
+          ],
+          [
+            256,
+            8,
+            9,
+            106
+          ],
+          [
+            512,
+            8,
+            9,
+            294
+          ],
+          [
+            1024,
+            8,
+            9,
+            650
+          ]
+        ],
+        "replies": [
+          [
+            4,
+            4,
+            31
+          ],
+          [
+            4,
+            7,
+            81
+          ],
+          [
+            10,
+            7,
+            140
+          ],
+          [
+            4,
+            5,
+            89
+          ],
+          [
+            8,
+            7,
+            148
+          ],
+          [
+            10,
+            4,
+            57
+          ],
+          [
+            7,
+            10,
+            59
+          ],
+          [
+            7,
+            1,
+            54
+          ],
+          [
+            4,
+            3,
+            23
+          ],
+          [
+            6,
+            8,
+            27
+          ],
+          [
+            7,
+            6,
+            48
+          ],
+          [
+            8,
+            8,
+            37
+          ]
+        ],
+        "wins": [
+          [
+            8,
+            9,
+            0
+          ],
+          [
+            8,
+            7,
+            13
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            7,
+            6,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 13,
+        "terminal_loss": 6,
+        "proven_win": 573,
+        "proven_loss": 229,
+        "draw": 0,
+        "estimated": 1099,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 77,
+        "entered": 12,
+        "protected": 7,
+        "complete": true,
+        "rows": [
+          [
+            4,
+            5,
+            50,
+            100010,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            8,
+            9,
+            40,
+            100000,
+            200040,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            3,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            8,
+            7,
+            10040,
+            1010,
+            12060,
+            68,
+            8,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            6,
+            10000,
+            10,
+            10020,
+            84,
+            0,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            1,
+            2000,
+            100,
+            2200,
+            1160,
+            0,
+            2,
+            7,
+            -1
+          ],
+          [
+            10,
+            5,
+            50,
+            880,
+            1810,
+            0,
+            56,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            9,
+            40,
+            800,
+            1640,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            4,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            10,
+            -1
+          ],
+          [
+            10,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            4,
+            3,
+            1010,
+            0,
+            1010,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 7,
+        "roots": [
+          [
+            8,
+            7,
+            1,
+            771,
+            2898,
+            1
+          ],
+          [
+            4,
+            5,
+            2,
+            324,
+            1898,
+            8
+          ],
+          [
+            8,
+            9,
+            3,
+            795,
+            2680,
+            6
+          ],
+          [
+            7,
+            6,
+            4,
+            30,
+            -3218,
+            154
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            4,
+            5,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            9,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            7,
+            0,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            6,
+            0,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            1,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            3,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 8,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1294
+      }
+    }
+  },
+  {
+    "fixture": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "CO",
+    "color": 1,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1995.9349,
+    "deadline_exceeded": false,
+    "move": [
+      8,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1860,
+    "work_completed": true,
+    "simulations_per_s": 931.89,
+    "depth": 7,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        4,
+        5
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        8,
+        7,
+        1,
+        711,
+        2822,
+        1
+      ],
+      [
+        4,
+        5,
+        2,
+        324,
+        1898,
+        8
+      ],
+      [
+        8,
+        9,
+        3,
+        795,
+        2680,
+        6
+      ],
+      [
+        7,
+        6,
+        4,
+        30,
+        -3218,
+        154
+      ]
+    ],
+    "first_proven_rollout": 1,
+    "first_target_proven_rollout": 1,
+    "packet_bytes": 1683,
+    "telemetry": {
+      "simulations": 1860,
+      "analysis": {
+        "mcts": [
+          [
+            8,
+            9,
+            795,
+            2680,
+            4056
+          ],
+          [
+            8,
+            7,
+            711,
+            2822,
+            4278
+          ],
+          [
+            4,
+            5,
+            324,
+            1898,
+            4054
+          ],
+          [
+            7,
+            6,
+            30,
+            -3218,
+            3866
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            8,
+            7,
+            1
+          ],
+          [
+            2,
+            8,
+            7,
+            1
+          ],
+          [
+            4,
+            8,
+            7,
+            1
+          ],
+          [
+            8,
+            8,
+            9,
+            3
+          ],
+          [
+            16,
+            8,
+            9,
+            7
+          ],
+          [
+            32,
+            8,
+            7,
+            14
+          ],
+          [
+            64,
+            4,
+            5,
+            24
+          ],
+          [
+            128,
+            4,
+            5,
+            51
+          ],
+          [
+            256,
+            8,
+            9,
+            106
+          ],
+          [
+            512,
+            8,
+            9,
+            294
+          ],
+          [
+            1024,
+            8,
+            9,
+            650
+          ]
+        ],
+        "replies": [
+          [
+            4,
+            4,
+            31
+          ],
+          [
+            4,
+            7,
+            81
+          ],
+          [
+            10,
+            7,
+            140
+          ],
+          [
+            4,
+            5,
+            89
+          ],
+          [
+            8,
+            7,
+            148
+          ],
+          [
+            10,
+            4,
+            57
+          ],
+          [
+            7,
+            10,
+            59
+          ],
+          [
+            7,
+            1,
+            54
+          ],
+          [
+            4,
+            3,
+            23
+          ],
+          [
+            6,
+            8,
+            27
+          ],
+          [
+            7,
+            6,
+            48
+          ],
+          [
+            8,
+            8,
+            37
+          ]
+        ],
+        "wins": [
+          [
+            8,
+            9,
+            0
+          ],
+          [
+            8,
+            7,
+            8
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            7,
+            6,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 8,
+        "terminal_loss": 6,
+        "proven_win": 555,
+        "proven_loss": 227,
+        "draw": 0,
+        "estimated": 1064,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 77,
+        "entered": 12,
+        "protected": 7,
+        "complete": true,
+        "rows": [
+          [
+            4,
+            5,
+            50,
+            100010,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            8,
+            9,
+            40,
+            100000,
+            200040,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            3,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            8,
+            7,
+            10040,
+            1010,
+            12060,
+            68,
+            8,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            6,
+            10000,
+            10,
+            10020,
+            84,
+            0,
+            2,
+            6,
+            -1
+          ],
+          [
+            7,
+            1,
+            2000,
+            100,
+            2200,
+            1160,
+            0,
+            2,
+            7,
+            -1
+          ],
+          [
+            10,
+            5,
+            50,
+            880,
+            1810,
+            0,
+            56,
+            1,
+            8,
+            -1
+          ],
+          [
+            6,
+            9,
+            40,
+            800,
+            1640,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            4,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            10,
+            -1
+          ],
+          [
+            10,
+            4,
+            1030,
+            10,
+            1050,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            4,
+            3,
+            1010,
+            0,
+            1010,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 7,
+        "roots": [
+          [
+            8,
+            7,
+            1,
+            711,
+            2822,
+            1
+          ],
+          [
+            4,
+            5,
+            2,
+            324,
+            1898,
+            8
+          ],
+          [
+            8,
+            9,
+            3,
+            795,
+            2680,
+            6
+          ],
+          [
+            7,
+            6,
+            4,
+            30,
+            -3218,
+            154
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            4,
+            5,
+            1,
+            "limit",
+            0,
+            []
+          ],
+          [
+            8,
+            9,
+            1,
+            "limit",
+            0,
+            []
+          ],
+          [
+            9,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            7,
+            0,
+            "limit",
+            0,
+            []
+          ],
+          [
+            7,
+            6,
+            0,
+            "limit",
+            0,
+            []
+          ],
+          [
+            7,
+            1,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            3,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 8,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 1398
+      }
+    }
+  },
+  {
+    "fixture": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1997.336,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 2098,
+    "work_completed": true,
+    "simulations_per_s": 1050.4,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        5,
+        5,
+        596,
+        -1972,
+        145
+      ],
+      [
+        7,
+        9,
+        8,
+        883,
+        -1622,
+        14
+      ]
+    ],
+    "first_proven_rollout": 6,
+    "first_target_proven_rollout": 14,
+    "packet_bytes": 1768,
+    "telemetry": {
+      "simulations": 2098,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            9,
+            883,
+            -1622,
+            -305
+          ],
+          [
+            7,
+            5,
+            596,
+            -1972,
+            -370
+          ],
+          [
+            7,
+            10,
+            96,
+            -4411,
+            -419
+          ],
+          [
+            7,
+            4,
+            73,
+            -4951,
+            -374
+          ],
+          [
+            6,
+            9,
+            67,
+            -5211,
+            -433
+          ],
+          [
+            3,
+            6,
+            65,
+            -5222,
+            -371
+          ],
+          [
+            5,
+            6,
+            61,
+            -5390,
+            -382
+          ],
+          [
+            9,
+            7,
+            54,
+            -5740,
+            -417
+          ],
+          [
+            8,
+            7,
+            53,
+            -5826,
+            -454
+          ],
+          [
+            8,
+            9,
+            51,
+            -5918,
+            -441
+          ],
+          [
+            4,
+            5,
+            51,
+            -5947,
+            -471
+          ],
+          [
+            9,
+            10,
+            48,
+            -6116,
+            -471
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            9,
+            7,
+            1
+          ],
+          [
+            2,
+            3,
+            6,
+            1
+          ],
+          [
+            4,
+            3,
+            6,
+            1
+          ],
+          [
+            8,
+            7,
+            10,
+            1
+          ],
+          [
+            16,
+            7,
+            10,
+            2
+          ],
+          [
+            32,
+            7,
+            9,
+            5
+          ],
+          [
+            64,
+            7,
+            9,
+            9
+          ],
+          [
+            128,
+            7,
+            9,
+            22
+          ],
+          [
+            256,
+            7,
+            9,
+            63
+          ],
+          [
+            512,
+            7,
+            9,
+            138
+          ],
+          [
+            1024,
+            7,
+            9,
+            361
+          ],
+          [
+            2048,
+            7,
+            9,
+            860
+          ]
+        ],
+        "replies": [
+          [
+            8,
+            5,
+            34
+          ],
+          [
+            7,
+            5,
+            59
+          ],
+          [
+            3,
+            6,
+            34
+          ],
+          [
+            8,
+            10,
+            27
+          ],
+          [
+            4,
+            6,
+            37
+          ],
+          [
+            4,
+            8,
+            32
+          ],
+          [
+            6,
+            10,
+            32
+          ],
+          [
+            8,
+            7,
+            185
+          ],
+          [
+            6,
+            9,
+            117
+          ],
+          [
+            8,
+            8,
+            59
+          ],
+          [
+            5,
+            6,
+            128
+          ],
+          [
+            8,
+            9,
+            138
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            9,
+            0
+          ],
+          [
+            7,
+            5,
+            0
+          ],
+          [
+            7,
+            10,
+            0
+          ],
+          [
+            7,
+            4,
+            0
+          ],
+          [
+            6,
+            9,
+            0
+          ],
+          [
+            3,
+            6,
+            0
+          ],
+          [
+            5,
+            6,
+            0
+          ],
+          [
+            9,
+            7,
+            0
+          ],
+          [
+            8,
+            7,
+            0
+          ],
+          [
+            8,
+            9,
+            0
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            9,
+            10,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 153,
+        "proven_win": 227,
+        "proven_loss": 604,
+        "draw": 0,
+        "estimated": 1114,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 44,
+        "entered": 12,
+        "protected": 6,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            5,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            7,
+            9,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            7,
+            10,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            7,
+            0,
+            10080,
+            20160,
+            0,
+            4,
+            2,
+            4,
+            -1
+          ],
+          [
+            9,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            5,
+            6,
+            50,
+            1010,
+            2070,
+            0,
+            8,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            9,
+            0,
+            1000,
+            2000,
+            0,
+            8,
+            1,
+            8,
+            -1
+          ],
+          [
+            4,
+            5,
+            20,
+            800,
+            1620,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            800,
+            1600,
+            0,
+            40,
+            1,
+            10,
+            -1
+          ],
+          [
+            6,
+            9,
+            1010,
+            40,
+            1090,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            3,
+            6,
+            1000,
+            0,
+            1000,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            9,
+            7,
+            1,
+            54,
+            -5740,
+            341
+          ],
+          [
+            3,
+            6,
+            2,
+            65,
+            -5222,
+            88
+          ],
+          [
+            8,
+            7,
+            3,
+            53,
+            -5826,
+            313
+          ],
+          [
+            4,
+            5,
+            4,
+            51,
+            -5947,
+            106
+          ],
+          [
+            7,
+            5,
+            5,
+            596,
+            -1972,
+            145
+          ],
+          [
+            7,
+            10,
+            6,
+            96,
+            -4411,
+            6
+          ],
+          [
+            7,
+            4,
+            7,
+            73,
+            -4951,
+            796
+          ],
+          [
+            7,
+            9,
+            8,
+            883,
+            -1622,
+            14
+          ],
+          [
+            9,
+            10,
+            9,
+            48,
+            -6116,
+            0
+          ],
+          [
+            8,
+            9,
+            10,
+            51,
+            -5918,
+            0
+          ],
+          [
+            6,
+            9,
+            11,
+            67,
+            -5211,
+            140
+          ],
+          [
+            5,
+            6,
+            12,
+            61,
+            -5390,
+            0
+          ]
+        ]
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 448
+      }
+    }
+  },
+  {
+    "fixture": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1998.0851,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 2147,
+    "work_completed": true,
+    "simulations_per_s": 1074.53,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        9,
+        1,
+        1157,
+        -1492,
+        4
+      ],
+      [
+        7,
+        5,
+        2,
+        990,
+        -1670,
+        13
+      ]
+    ],
+    "first_proven_rollout": 4,
+    "first_target_proven_rollout": 4,
+    "packet_bytes": 1596,
+    "telemetry": {
+      "simulations": 2147,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            9,
+            1157,
+            -1492,
+            -340
+          ],
+          [
+            7,
+            5,
+            990,
+            -1670,
+            -425
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            7,
+            9,
+            1
+          ],
+          [
+            2,
+            7,
+            5,
+            1
+          ],
+          [
+            4,
+            7,
+            9,
+            2
+          ],
+          [
+            8,
+            7,
+            9,
+            5
+          ],
+          [
+            16,
+            7,
+            5,
+            9
+          ],
+          [
+            32,
+            7,
+            5,
+            17
+          ],
+          [
+            64,
+            7,
+            9,
+            43
+          ],
+          [
+            128,
+            7,
+            9,
+            71
+          ],
+          [
+            256,
+            7,
+            9,
+            166
+          ],
+          [
+            512,
+            7,
+            9,
+            342
+          ],
+          [
+            1024,
+            7,
+            9,
+            666
+          ],
+          [
+            2048,
+            7,
+            9,
+            1058
+          ]
+        ],
+        "replies": [
+          [
+            6,
+            9,
+            79
+          ],
+          [
+            8,
+            5,
+            100
+          ],
+          [
+            8,
+            9,
+            310
+          ],
+          [
+            3,
+            6,
+            84
+          ],
+          [
+            5,
+            6,
+            150
+          ],
+          [
+            8,
+            10,
+            35
+          ],
+          [
+            4,
+            6,
+            68
+          ],
+          [
+            8,
+            7,
+            80
+          ],
+          [
+            6,
+            10,
+            47
+          ],
+          [
+            7,
+            5,
+            82
+          ],
+          [
+            8,
+            8,
+            43
+          ],
+          [
+            4,
+            8,
+            78
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            9,
+            0
+          ],
+          [
+            7,
+            5,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 6,
+        "proven_win": 298,
+        "proven_loss": 569,
+        "draw": 0,
+        "estimated": 1274,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 44,
+        "entered": 12,
+        "protected": 6,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            5,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            7,
+            9,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            7,
+            10,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            7,
+            0,
+            10080,
+            20160,
+            0,
+            4,
+            2,
+            4,
+            -1
+          ],
+          [
+            9,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            5,
+            6,
+            50,
+            1010,
+            2070,
+            0,
+            8,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            9,
+            0,
+            1000,
+            2000,
+            0,
+            8,
+            1,
+            8,
+            -1
+          ],
+          [
+            4,
+            5,
+            20,
+            800,
+            1620,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            800,
+            1600,
+            0,
+            40,
+            1,
+            10,
+            -1
+          ],
+          [
+            6,
+            9,
+            1010,
+            40,
+            1090,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            3,
+            6,
+            1000,
+            0,
+            1000,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            7,
+            9,
+            1,
+            1157,
+            -1492,
+            4
+          ],
+          [
+            7,
+            5,
+            2,
+            990,
+            -1670,
+            13
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            7,
+            5,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            9,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 357
+      }
+    }
+  },
+  {
+    "fixture": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1997.3881,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 2109,
+    "work_completed": true,
+    "simulations_per_s": 1055.88,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        7,
+        9,
+        1,
+        1119,
+        -1520,
+        4
+      ],
+      [
+        7,
+        5,
+        2,
+        990,
+        -1670,
+        13
+      ]
+    ],
+    "first_proven_rollout": 4,
+    "first_target_proven_rollout": 4,
+    "packet_bytes": 1597,
+    "telemetry": {
+      "simulations": 2109,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            9,
+            1119,
+            -1520,
+            -351
+          ],
+          [
+            7,
+            5,
+            990,
+            -1670,
+            -427
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            7,
+            9,
+            1
+          ],
+          [
+            2,
+            7,
+            5,
+            1
+          ],
+          [
+            4,
+            7,
+            9,
+            2
+          ],
+          [
+            8,
+            7,
+            9,
+            5
+          ],
+          [
+            16,
+            7,
+            5,
+            9
+          ],
+          [
+            32,
+            7,
+            5,
+            17
+          ],
+          [
+            64,
+            7,
+            9,
+            43
+          ],
+          [
+            128,
+            7,
+            9,
+            71
+          ],
+          [
+            256,
+            7,
+            9,
+            166
+          ],
+          [
+            512,
+            7,
+            9,
+            342
+          ],
+          [
+            1024,
+            7,
+            9,
+            666
+          ],
+          [
+            2048,
+            7,
+            9,
+            1058
+          ]
+        ],
+        "replies": [
+          [
+            6,
+            9,
+            69
+          ],
+          [
+            8,
+            5,
+            96
+          ],
+          [
+            8,
+            9,
+            307
+          ],
+          [
+            3,
+            6,
+            83
+          ],
+          [
+            5,
+            6,
+            149
+          ],
+          [
+            8,
+            10,
+            35
+          ],
+          [
+            4,
+            6,
+            68
+          ],
+          [
+            8,
+            7,
+            80
+          ],
+          [
+            6,
+            10,
+            47
+          ],
+          [
+            7,
+            5,
+            81
+          ],
+          [
+            8,
+            8,
+            36
+          ],
+          [
+            4,
+            8,
+            67
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            9,
+            0
+          ],
+          [
+            7,
+            5,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 6,
+        "proven_win": 290,
+        "proven_loss": 562,
+        "draw": 0,
+        "estimated": 1251,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 44,
+        "entered": 12,
+        "protected": 6,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            5,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            7,
+            9,
+            10,
+            100000,
+            200010,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            7,
+            10,
+            800,
+            10000,
+            20800,
+            40,
+            68,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            7,
+            0,
+            10080,
+            20160,
+            0,
+            4,
+            2,
+            4,
+            -1
+          ],
+          [
+            9,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            5,
+            -1
+          ],
+          [
+            7,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            6,
+            -1
+          ],
+          [
+            5,
+            6,
+            50,
+            1010,
+            2070,
+            0,
+            8,
+            1,
+            7,
+            -1
+          ],
+          [
+            8,
+            9,
+            0,
+            1000,
+            2000,
+            0,
+            8,
+            1,
+            8,
+            -1
+          ],
+          [
+            4,
+            5,
+            20,
+            800,
+            1620,
+            0,
+            40,
+            1,
+            9,
+            -1
+          ],
+          [
+            9,
+            10,
+            0,
+            800,
+            1600,
+            0,
+            40,
+            1,
+            10,
+            -1
+          ],
+          [
+            6,
+            9,
+            1010,
+            40,
+            1090,
+            8,
+            0,
+            1,
+            11,
+            -1
+          ],
+          [
+            3,
+            6,
+            1000,
+            0,
+            1000,
+            8,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            7,
+            9,
+            1,
+            1119,
+            -1520,
+            4
+          ],
+          [
+            7,
+            5,
+            2,
+            990,
+            -1670,
+            13
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            7,
+            5,
+            1,
+            "limit",
+            0,
+            []
+          ],
+          [
+            7,
+            9,
+            1,
+            "limit",
+            0,
+            []
+          ],
+          [
+            7,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            7,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            9,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            6,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            6,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 362
+      }
+    }
+  },
+  {
+    "fixture": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1996.9449,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      10
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1661,
+    "work_completed": true,
+    "simulations_per_s": 831.77,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        10
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        3,
+        6,
+        3,
+        622,
+        90,
+        90
+      ],
+      [
+        7,
+        10,
+        6,
+        642,
+        131,
+        180
+      ]
+    ],
+    "first_proven_rollout": 4,
+    "first_target_proven_rollout": 90,
+    "packet_bytes": 1781,
+    "telemetry": {
+      "simulations": 1661,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            10,
+            642,
+            131,
+            1651
+          ],
+          [
+            3,
+            6,
+            622,
+            90,
+            1634
+          ],
+          [
+            8,
+            11,
+            60,
+            -3486,
+            1486
+          ],
+          [
+            2,
+            5,
+            50,
+            -3885,
+            1561
+          ],
+          [
+            4,
+            11,
+            41,
+            -4386,
+            1628
+          ],
+          [
+            10,
+            7,
+            41,
+            -4442,
+            1572
+          ],
+          [
+            5,
+            4,
+            39,
+            -4620,
+            1546
+          ],
+          [
+            10,
+            8,
+            37,
+            -4718,
+            1613
+          ],
+          [
+            5,
+            10,
+            37,
+            -4808,
+            1523
+          ],
+          [
+            11,
+            7,
+            37,
+            -4888,
+            1443
+          ],
+          [
+            5,
+            9,
+            34,
+            -5020,
+            1585
+          ],
+          [
+            4,
+            3,
+            21,
+            -6887,
+            1516
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            10,
+            7,
+            1
+          ],
+          [
+            2,
+            8,
+            11,
+            1
+          ],
+          [
+            4,
+            11,
+            7,
+            1
+          ],
+          [
+            8,
+            11,
+            7,
+            1
+          ],
+          [
+            16,
+            5,
+            10,
+            2
+          ],
+          [
+            32,
+            5,
+            10,
+            4
+          ],
+          [
+            64,
+            7,
+            10,
+            8
+          ],
+          [
+            128,
+            3,
+            6,
+            28
+          ],
+          [
+            256,
+            3,
+            6,
+            62
+          ],
+          [
+            512,
+            7,
+            10,
+            163
+          ],
+          [
+            1024,
+            3,
+            6,
+            407
+          ]
+        ],
+        "replies": [
+          [
+            10,
+            8,
+            17
+          ],
+          [
+            3,
+            6,
+            52
+          ],
+          [
+            4,
+            5,
+            41
+          ],
+          [
+            8,
+            11,
+            36
+          ],
+          [
+            5,
+            4,
+            35
+          ],
+          [
+            10,
+            7,
+            55
+          ],
+          [
+            5,
+            10,
+            41
+          ],
+          [
+            7,
+            11,
+            33
+          ],
+          [
+            5,
+            9,
+            164
+          ],
+          [
+            8,
+            9,
+            45
+          ],
+          [
+            6,
+            10,
+            26
+          ],
+          [
+            9,
+            10,
+            96
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            10,
+            0
+          ],
+          [
+            3,
+            6,
+            0
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            2,
+            5,
+            0
+          ],
+          [
+            4,
+            11,
+            0
+          ],
+          [
+            10,
+            7,
+            0
+          ],
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            10,
+            8,
+            0
+          ],
+          [
+            5,
+            10,
+            0
+          ],
+          [
+            11,
+            7,
+            0
+          ],
+          [
+            5,
+            9,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 67,
+        "proven_win": 204,
+        "proven_loss": 248,
+        "draw": 0,
+        "estimated": 1142,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 81,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            10,
+            70,
+            100000,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            3,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            5,
+            10,
+            0,
+            10080,
+            20160,
+            0,
+            52,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            11,
+            120,
+            10000,
+            20120,
+            48,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            10,
+            7,
+            80,
+            10000,
+            20080,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            5,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            11,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            7,
+            -1
+          ],
+          [
+            4,
+            3,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            8,
+            -1
+          ],
+          [
+            4,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            2,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            5,
+            9,
+            10,
+            110,
+            230,
+            0,
+            16,
+            1,
+            11,
+            -1
+          ],
+          [
+            10,
+            8,
+            120,
+            40,
+            200,
+            16,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            10,
+            7,
+            1,
+            41,
+            -4442,
+            432
+          ],
+          [
+            8,
+            11,
+            2,
+            60,
+            -3486,
+            204
+          ],
+          [
+            3,
+            6,
+            3,
+            622,
+            90,
+            90
+          ],
+          [
+            11,
+            7,
+            4,
+            37,
+            -4888,
+            4
+          ],
+          [
+            2,
+            5,
+            5,
+            50,
+            -3885,
+            438
+          ],
+          [
+            7,
+            10,
+            6,
+            642,
+            131,
+            180
+          ],
+          [
+            5,
+            10,
+            7,
+            37,
+            -4808,
+            7
+          ],
+          [
+            5,
+            4,
+            8,
+            39,
+            -4620,
+            39
+          ],
+          [
+            5,
+            9,
+            9,
+            34,
+            -5020,
+            214
+          ],
+          [
+            4,
+            3,
+            10,
+            21,
+            -6887,
+            0
+          ],
+          [
+            10,
+            8,
+            11,
+            37,
+            -4718,
+            11
+          ],
+          [
+            4,
+            11,
+            12,
+            41,
+            -4386,
+            202
+          ]
+        ]
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 367
+      }
+    }
+  },
+  {
+    "fixture": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1996.1953,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      10
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1763,
+    "work_completed": true,
+    "simulations_per_s": 883.18,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        10
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        3,
+        6,
+        1,
+        734,
+        -87,
+        20
+      ],
+      [
+        7,
+        10,
+        2,
+        1029,
+        199,
+        10
+      ]
+    ],
+    "first_proven_rollout": 10,
+    "first_target_proven_rollout": 10,
+    "packet_bytes": 1612,
+    "telemetry": {
+      "simulations": 1763,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            10,
+            1029,
+            199,
+            1405
+          ],
+          [
+            3,
+            6,
+            734,
+            -87,
+            1340
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            3,
+            6,
+            1
+          ],
+          [
+            2,
+            7,
+            10,
+            1
+          ],
+          [
+            4,
+            7,
+            10,
+            2
+          ],
+          [
+            8,
+            3,
+            6,
+            4
+          ],
+          [
+            16,
+            7,
+            10,
+            10
+          ],
+          [
+            32,
+            7,
+            10,
+            19
+          ],
+          [
+            64,
+            7,
+            10,
+            38
+          ],
+          [
+            128,
+            7,
+            10,
+            85
+          ],
+          [
+            256,
+            7,
+            10,
+            176
+          ],
+          [
+            512,
+            7,
+            10,
+            317
+          ],
+          [
+            1024,
+            7,
+            10,
+            631
+          ]
+        ],
+        "replies": [
+          [
+            5,
+            4,
+            54
+          ],
+          [
+            10,
+            7,
+            103
+          ],
+          [
+            10,
+            8,
+            57
+          ],
+          [
+            4,
+            5,
+            84
+          ],
+          [
+            8,
+            11,
+            73
+          ],
+          [
+            5,
+            9,
+            130
+          ],
+          [
+            3,
+            6,
+            65
+          ],
+          [
+            5,
+            10,
+            68
+          ],
+          [
+            9,
+            10,
+            130
+          ],
+          [
+            7,
+            11,
+            68
+          ],
+          [
+            8,
+            9,
+            119
+          ],
+          [
+            6,
+            10,
+            77
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            10,
+            0
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 227,
+        "proven_loss": 142,
+        "draw": 0,
+        "estimated": 1394,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 81,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            10,
+            70,
+            100000,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            3,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            5,
+            10,
+            0,
+            10080,
+            20160,
+            0,
+            52,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            11,
+            120,
+            10000,
+            20120,
+            48,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            10,
+            7,
+            80,
+            10000,
+            20080,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            5,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            11,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            7,
+            -1
+          ],
+          [
+            4,
+            3,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            8,
+            -1
+          ],
+          [
+            4,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            2,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            5,
+            9,
+            10,
+            110,
+            230,
+            0,
+            16,
+            1,
+            11,
+            -1
+          ],
+          [
+            10,
+            8,
+            120,
+            40,
+            200,
+            16,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            3,
+            6,
+            1,
+            734,
+            -87,
+            20
+          ],
+          [
+            7,
+            10,
+            2,
+            1029,
+            199,
+            10
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            7,
+            10,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            3,
+            6,
+            1,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            11,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            3,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 0
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 404
+      }
+    }
+  },
+  {
+    "fixture": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "suite": "holdout",
+    "kind": "deny",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 1995.5907,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      10
+    ],
+    "correct": true,
+    "tactic": "clear",
+    "reason": "search",
+    "direct": false,
+    "simulations": 1676,
+    "work_completed": true,
+    "simulations_per_s": 839.85,
+    "depth": 6,
+    "target_candidate": true,
+    "target_candidate_native": true,
+    "target_eligible": [
+      [
+        7,
+        10
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "target_expanded": true,
+    "target_roots": [
+      [
+        3,
+        6,
+        1,
+        678,
+        -70,
+        20
+      ],
+      [
+        7,
+        10,
+        2,
+        998,
+        158,
+        10
+      ]
+    ],
+    "first_proven_rollout": 10,
+    "first_target_proven_rollout": 10,
+    "packet_bytes": 1622,
+    "telemetry": {
+      "simulations": 1676,
+      "analysis": {
+        "mcts": [
+          [
+            7,
+            10,
+            998,
+            158,
+            1377
+          ],
+          [
+            3,
+            6,
+            678,
+            -70,
+            1410
+          ]
+        ],
+        "samples": [
+          [
+            1,
+            3,
+            6,
+            1
+          ],
+          [
+            2,
+            7,
+            10,
+            1
+          ],
+          [
+            4,
+            7,
+            10,
+            2
+          ],
+          [
+            8,
+            3,
+            6,
+            4
+          ],
+          [
+            16,
+            7,
+            10,
+            10
+          ],
+          [
+            32,
+            7,
+            10,
+            19
+          ],
+          [
+            64,
+            7,
+            10,
+            38
+          ],
+          [
+            128,
+            7,
+            10,
+            85
+          ],
+          [
+            256,
+            7,
+            10,
+            176
+          ],
+          [
+            512,
+            7,
+            10,
+            317
+          ],
+          [
+            1024,
+            7,
+            10,
+            631
+          ]
+        ],
+        "replies": [
+          [
+            5,
+            4,
+            52
+          ],
+          [
+            10,
+            7,
+            103
+          ],
+          [
+            10,
+            8,
+            55
+          ],
+          [
+            4,
+            5,
+            81
+          ],
+          [
+            8,
+            11,
+            72
+          ],
+          [
+            5,
+            9,
+            114
+          ],
+          [
+            3,
+            6,
+            65
+          ],
+          [
+            5,
+            10,
+            67
+          ],
+          [
+            9,
+            10,
+            129
+          ],
+          [
+            7,
+            11,
+            67
+          ],
+          [
+            8,
+            9,
+            117
+          ],
+          [
+            6,
+            10,
+            75
+          ]
+        ],
+        "wins": [
+          [
+            7,
+            10,
+            0
+          ],
+          [
+            3,
+            6,
+            0
+          ]
+        ]
+      },
+      "tactical": {
+        "state": "clear",
+        "reason": "search"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 210,
+        "proven_loss": 135,
+        "draw": 0,
+        "estimated": 1331,
+        "unresolved": 0,
+        "timeout": 1
+      },
+      "candidates": {
+        "nearby": 81,
+        "entered": 12,
+        "protected": 8,
+        "complete": true,
+        "rows": [
+          [
+            7,
+            10,
+            70,
+            100000,
+            200070,
+            0,
+            2,
+            2,
+            1,
+            -1
+          ],
+          [
+            3,
+            6,
+            20,
+            100000,
+            200020,
+            0,
+            2,
+            2,
+            2,
+            -1
+          ],
+          [
+            5,
+            10,
+            0,
+            10080,
+            20160,
+            0,
+            52,
+            2,
+            3,
+            -1
+          ],
+          [
+            8,
+            11,
+            120,
+            10000,
+            20120,
+            48,
+            68,
+            2,
+            4,
+            -1
+          ],
+          [
+            10,
+            7,
+            80,
+            10000,
+            20080,
+            0,
+            4,
+            2,
+            5,
+            -1
+          ],
+          [
+            5,
+            4,
+            0,
+            10000,
+            20000,
+            0,
+            4,
+            2,
+            6,
+            -1
+          ],
+          [
+            11,
+            7,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            7,
+            -1
+          ],
+          [
+            4,
+            3,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            2,
+            8,
+            -1
+          ],
+          [
+            4,
+            11,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            9,
+            -1
+          ],
+          [
+            2,
+            5,
+            0,
+            10000,
+            20000,
+            0,
+            68,
+            1,
+            10,
+            -1
+          ],
+          [
+            5,
+            9,
+            10,
+            110,
+            230,
+            0,
+            16,
+            1,
+            11,
+            -1
+          ],
+          [
+            10,
+            8,
+            120,
+            40,
+            200,
+            16,
+            0,
+            1,
+            12,
+            -1
+          ]
+        ],
+        "targets": []
+      },
+      "mcts_trace": {
+        "depth": 6,
+        "roots": [
+          [
+            3,
+            6,
+            1,
+            678,
+            -70,
+            20
+          ],
+          [
+            7,
+            10,
+            2,
+            998,
+            158,
+            10
+          ]
+        ]
+      },
+      "guard": {
+        "rows": [
+          [
+            7,
+            10,
+            1,
+            "timeout",
+            14999,
+            []
+          ],
+          [
+            3,
+            6,
+            1,
+            "limit",
+            0,
+            []
+          ],
+          [
+            5,
+            10,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            8,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            4,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            11,
+            7,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            3,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            4,
+            11,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            2,
+            5,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            5,
+            9,
+            2,
+            "skip",
+            0,
+            []
+          ],
+          [
+            10,
+            8,
+            2,
+            "skip",
+            0,
+            []
+          ]
+        ],
+        "excluded": 10,
+        "risk_us": 0,
+        "budget_us": 120000,
+        "total_us": 14999
+      },
+      "vcf_probe": {
+        "status": "unknown",
+        "elapsed_us": 456
+      }
+    }
+  },
+  {
+    "fixture": "win-02",
+    "suite": "direct",
+    "kind": "win",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.145,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "win",
+    "reason": "win",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 289,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "win",
+        "reason": "win"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  },
+  {
+    "fixture": "win-02",
+    "suite": "direct",
+    "kind": "win",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.1515,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "win",
+    "reason": "win",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 289,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "win",
+        "reason": "win"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  },
+  {
+    "fixture": "win-02",
+    "suite": "direct",
+    "kind": "win",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.1218,
+    "deadline_exceeded": false,
+    "move": [
+      7,
+      9
+    ],
+    "correct": true,
+    "tactic": "win",
+    "reason": "win",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        7,
+        9
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 289,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "win",
+        "reason": "win"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  },
+  {
+    "fixture": "block-02",
+    "suite": "direct",
+    "kind": "block",
+    "group": "M8",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.1207,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      10
+    ],
+    "correct": true,
+    "tactic": "block",
+    "reason": "block",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        10
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 294,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "block",
+        "reason": "block"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  },
+  {
+    "fixture": "block-02",
+    "suite": "direct",
+    "kind": "block",
+    "group": "C",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.1194,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      10
+    ],
+    "correct": true,
+    "tactic": "block",
+    "reason": "block",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        10
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 294,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "block",
+        "reason": "block"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  },
+  {
+    "fixture": "block-02",
+    "suite": "direct",
+    "kind": "block",
+    "group": "CO",
+    "color": 2,
+    "seed": 9337,
+    "sim_cap": null,
+    "budget_ms": 2000,
+    "full": true,
+    "elapsed_ms": 0.1189,
+    "deadline_exceeded": false,
+    "move": [
+      9,
+      10
+    ],
+    "correct": true,
+    "tactic": "block",
+    "reason": "block",
+    "direct": true,
+    "simulations": 0,
+    "work_completed": true,
+    "simulations_per_s": 0.0,
+    "depth": 0,
+    "target_candidate": true,
+    "target_candidate_native": null,
+    "target_eligible": [
+      [
+        9,
+        10
+      ]
+    ],
+    "target_expanded": false,
+    "target_roots": [],
+    "first_proven_rollout": null,
+    "first_target_proven_rollout": null,
+    "packet_bytes": 294,
+    "telemetry": {
+      "simulations": 0,
+      "tactical": {
+        "state": "block",
+        "reason": "block"
+      },
+      "rollout_stats": {
+        "terminal_win": 0,
+        "terminal_loss": 0,
+        "proven_win": 0,
+        "proven_loss": 0,
+        "draw": 0,
+        "estimated": 0,
+        "unresolved": 0,
+        "timeout": 0
+      }
+    }
+  }
+]

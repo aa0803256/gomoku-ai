@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "tournament_id": "976cb460522240b3bfece447479a9090",
+  "created_at": "2026-12-16T11:13:46.451872+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 250,
+  "base_seed": 6653,
+  "players": [
+    {
+      "player_id": "46d6a44526fc4d9e9bace954163ddb74",
+      "name": "refA",
+      "algo_tag": "alphabeta",
+      "version": "1.2",
+      "config": {
+        "profile": "baseline",
+        "depth": 3,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "basic"
+      }
+    },
+    {
+      "player_id": "4a0178ad45fa4bea8c69253f5ded76ed",
+      "name": "C",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "balanced",
+      "name": "中心对峙",
+      "move_count": 4,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 6
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "98b8c6ebd035457f9f3de8959a9a501b",
+      "tournament_id": "976cb460522240b3bfece447479a9090",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black_id": "46d6a44526fc4d9e9bace954163ddb74",
+      "white_id": "4a0178ad45fa4bea8c69253f5ded76ed",
+      "seeds": {
+        "46d6a44526fc4d9e9bace954163ddb74": 6653,
+        "4a0178ad45fa4bea8c69253f5ded76ed": 6654
+      }
+    },
+    {
+      "game_id": "3cd1bb6c7ef54d658f09a6ec1fc72111",
+      "tournament_id": "976cb460522240b3bfece447479a9090",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black_id": "4a0178ad45fa4bea8c69253f5ded76ed",
+      "white_id": "46d6a44526fc4d9e9bace954163ddb74",
+      "seeds": {
+        "46d6a44526fc4d9e9bace954163ddb74": 6653,
+        "4a0178ad45fa4bea8c69253f5ded76ed": 6654
+      }
+    }
+  ],
+  "name": "双循环赛 · 9a9090"
+}

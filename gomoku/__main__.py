@@ -46,7 +46,9 @@ async def wait_for_startup(url, children):
 
 async def run(args):
     arena = Arena()
+    logging.info("赛事数据 %s", args.data.resolve())
     service = TournamentService(arena, args.data)
+    service.mount_experiments(Path(__file__).resolve().parents[1] / "docs" / "experiments")
     runner = web.AppRunner(create_app(service), shutdown_timeout=3)
     children = []
     listener = None
@@ -72,7 +74,8 @@ async def run(args):
             for mode in BUILTIN_BOTS:
                 children.append(await asyncio.create_subprocess_exec(
                     sys.executable, "-B", "-m", "gomoku.bots", "--algo", mode,
-                    "--host", host, "--port", str(tcp_port)))
+                    "--host", host, "--port", str(tcp_port), "--telemetry", args.telemetry,
+                    "--profile", args.bot_profile))
             web_host = local_host(args.web_host)
             if ":" in web_host:
                 web_host = f"[{web_host}]"
@@ -111,10 +114,13 @@ def main():
     parser.add_argument("--tcp-port", default=8765, type=int)
     parser.add_argument("--web-host", default="127.0.0.1")
     parser.add_argument("--web-port", default=8080, type=int)
-    parser.add_argument("--data", default=Path("data"), type=Path,
+    parser.add_argument("--data", default=Path(__file__).resolve().parents[1] / "data", type=Path,
                         help="保存比赛配置与棋谱的目录")
-    parser.add_argument("--with-bots", action="store_true", help="同时启动三个独立基线选手")
-    parser.add_argument("--open-browser", action="store_true", help="选手和首页就绪后打开默认浏览器")
+    parser.add_argument("--with-bots", action="store_true", help="同时启动三个独立选手")
+    parser.add_argument("--bot-profile", choices=("baseline", "correctness", "tactical"),
+                        default="baseline", help="联启选手的算法配置")
+    parser.add_argument("--open-browser", action=argparse.BooleanOptionalAction, help="选手和首页就绪后打开默认浏览器")
+    parser.add_argument("--telemetry", choices=("off", "basic", "full"), default="full")
     args = parser.parse_args()
     if args.open_browser and not args.with_bots:
         parser.error("--open-browser 需要与 --with-bots 一起使用")

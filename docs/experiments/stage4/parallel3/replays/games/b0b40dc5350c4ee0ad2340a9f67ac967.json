@@ -1,0 +1,390 @@
+{
+  "schema_version": 1,
+  "game_id": "b0b40dc5350c4ee0ad2340a9f67ac967",
+  "started_at": "2026-12-16T11:23:17.195744+00:00",
+  "final_board": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "elapsed_by_color_ms": {
+    "black": 1812,
+    "white": 0
+  },
+  "tournament_id": "1169ff94a1d84ae9839fb97f6ab30499",
+  "sequence": 1,
+  "black": {
+    "name": "M8-basic",
+    "algo_tag": "mcts",
+    "version": "1.2",
+    "player_id": "63ca4ddd80f445a4ab5651c5fd395401",
+    "config": {
+      "profile": "correctness",
+      "depth": null,
+      "simulations": null,
+      "ordering": "jump",
+      "rollout": "heuristic",
+      "vcf": true,
+      "pvs": false,
+      "candidate_policy": "protected",
+      "candidate_radius": 2,
+      "candidate_limit": 12,
+      "reserve_limit": 8,
+      "composite_scoring": false,
+      "reply_check": false,
+      "telemetry": "basic",
+      "candidate_scope": "root",
+      "expansion": "random",
+      "rollout_plies": 12,
+      "rollout_sample": 6,
+      "rollout_cutoff": "static",
+      "vcf_attacks": 5,
+      "vcf_ms": 100,
+      "root_proof": false
+    }
+  },
+  "white": {
+    "player_id": "0b966610c44d4be49229b9cf2675063b",
+    "name": "验证方（收到一手后认输）",
+    "algo_tag": "human",
+    "version": "1"
+  },
+  "opening_id": "midgame",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "initial_moves": [
+    {
+      "x": 7,
+      "y": 8
+    },
+    {
+      "x": 9,
+      "y": 5
+    },
+    {
+      "x": 6,
+      "y": 3
+    },
+    {
+      "x": 4,
+      "y": 5
+    },
+    {
+      "x": 2,
+      "y": 4
+    },
+    {
+      "x": 10,
+      "y": 5
+    },
+    {
+      "x": 6,
+      "y": 9
+    },
+    {
+      "x": 3,
+      "y": 8
+    },
+    {
+      "x": 7,
+      "y": 4
+    },
+    {
+      "x": 8,
+      "y": 8
+    }
+  ],
+  "seeds": {
+    "63ca4ddd80f445a4ab5651c5fd395401": 113
+  },
+  "moves": [
+    {
+      "turn": 11,
+      "x": 8,
+      "y": 5,
+      "color": 1,
+      "elapsed_ms": 1812,
+      "telemetry": {
+        "elapsed_ms": 1812,
+        "simulations": 1455,
+        "tactical": {
+          "state": "clear",
+          "reason": "search"
+        },
+        "rollout_stats": {
+          "terminal_win": 3,
+          "terminal_loss": 0,
+          "proven_win": 377,
+          "proven_loss": 206,
+          "draw": 0,
+          "estimated": 869,
+          "unresolved": 0,
+          "timeout": 1
+        },
+        "vcf_probe": {
+          "status": "unknown",
+          "elapsed_us": 485
+        }
+      }
+    }
+  ],
+  "result": {
+    "outcome": "BLACK_WIN",
+    "winner": "63ca4ddd80f445a4ab5651c5fd395401",
+    "reason": "RESIGN",
+    "winning_line": [],
+    "finished_at": "2026-12-16T11:23:18.999694+00:00"
+  }
+}

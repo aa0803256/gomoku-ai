@@ -1,0 +1,176 @@
+{
+  "commit": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+  "dirty": true,
+  "mode": "round-robin",
+  "target": null,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "time_limit_ms": 2000,
+  "base_seed": 519193,
+  "openings": [
+    "select5"
+  ],
+  "custom_openings": {
+    "screen5": [
+      {
+        "x": 7,
+        "y": 7
+      },
+      {
+        "x": 8,
+        "y": 9
+      },
+      {
+        "x": 6,
+        "y": 6
+      },
+      {
+        "x": 9,
+        "y": 8
+      },
+      {
+        "x": 7,
+        "y": 9
+      },
+      {
+        "x": 5,
+        "y": 8
+      }
+    ],
+    "select5": [
+      {
+        "x": 7,
+        "y": 7
+      },
+      {
+        "x": 8,
+        "y": 6
+      },
+      {
+        "x": 6,
+        "y": 8
+      },
+      {
+        "x": 9,
+        "y": 7
+      },
+      {
+        "x": 5,
+        "y": 7
+      },
+      {
+        "x": 7,
+        "y": 9
+      }
+    ],
+    "league5": [
+      {
+        "x": 7,
+        "y": 7
+      },
+      {
+        "x": 6,
+        "y": 8
+      },
+      {
+        "x": 9,
+        "y": 8
+      },
+      {
+        "x": 8,
+        "y": 9
+      },
+      {
+        "x": 7,
+        "y": 5
+      },
+      {
+        "x": 5,
+        "y": 7
+      }
+    ],
+    "work5": [
+      {
+        "x": 7,
+        "y": 7
+      },
+      {
+        "x": 8,
+        "y": 7
+      },
+      {
+        "x": 6,
+        "y": 9
+      },
+      {
+        "x": 7,
+        "y": 9
+      },
+      {
+        "x": 9,
+        "y": 6
+      },
+      {
+        "x": 5,
+        "y": 8
+      }
+    ]
+  },
+  "pairings": [
+    [
+      "M8",
+      "C"
+    ]
+  ],
+  "bots": {
+    "M8": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "M8",
+      "--vcf",
+      "--ordering",
+      "jump",
+      "--rollout",
+      "heuristic",
+      "--profile",
+      "correctness",
+      "--candidate-policy",
+      "protected",
+      "--telemetry",
+      "full",
+      "--candidate-scope",
+      "root"
+    ],
+    "C": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "C",
+      "--vcf",
+      "--ordering",
+      "jump",
+      "--rollout",
+      "heuristic",
+      "--profile",
+      "correctness",
+      "--candidate-policy",
+      "protected",
+      "--telemetry",
+      "full",
+      "--candidate-scope",
+      "root",
+      "--guard",
+      "dynamic",
+      "--fast-order",
+      "--adaptive"
+    ]
+  }
+}

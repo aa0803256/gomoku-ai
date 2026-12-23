@@ -2,17 +2,18 @@
 
 import asyncio
 import logging
+import os
 import time
 from dataclasses import dataclass
 
 from ..board import SIZE, Board
 from ..protocol import FRAME_LIMIT, VERSION, ProtocolError, encode_frame, read_frame, valid_id
-from . import create_engine
+from . import create_engine, engine_config
 from .common import MoveDecision, fallback_move
 
 
 LOGGER = logging.getLogger(__name__)
-CLIENT_VERSION = '1.0'
+CLIENT_VERSION = '1.2'
 
 
 @dataclass(frozen=True, slots=True)
@@ -36,20 +37,35 @@ def _initialize_game(engine, message):
     return Game(game_id, color)
 
 
+def _reserve_ms(engine, remain_ms):
+    if getattr(engine, "adaptive", False):
+        return min(120, 13 + remain_ms * .045)
+    return min(200, max(10, remain_ms / 10))
+
+
 def _choose_move(engine, board, color, received_at, remain_ms):
     backup = fallback_move(board)
     if backup is None:
         raise ProtocolError("满盘后收到落子请求")
-    reserve_ms = min(200, max(10, remain_ms / 10))
-    deadline = received_at + (remain_ms - reserve_ms) / 1_000
-    if time.monotonic() < deadline:
+    deadline = received_at + (remain_ms - _reserve_ms(engine, remain_ms)) / 1_000
+    correctness = getattr(engine, "correctness", False)
+    if time.monotonic() < deadline or correctness:
         try:
-            result = engine.choose_move(board, color, deadline)
+            if getattr(engine, "_timing", False):
+                started = time.perf_counter_ns()
+                try:
+                    result = engine.choose_move(board, color, deadline)
+                finally:
+                    engine._duration_us = (time.perf_counter_ns() - started) // 1000
+            else:
+                result = engine.choose_move(board, color, deadline)
             if result is not None and board.legal(result.x, result.y):
                 return result
             LOGGER.warning("引擎返回了无效坐标，使用备用落点")
         except Exception:
             LOGGER.exception("搜索异常，使用备用落点")
+    if correctness:
+        return MoveDecision(*backup, tactic="unknown", reason="legal_fallback")
     return MoveDecision(*backup)
 
 
@@ -59,14 +75,24 @@ async def _send(writer, packet):
 
 
 async def run_client(host, port, name, algorithm, *, depth=None, simulations=None, vcf=False,
-                     ordering='contiguous', rollout='random', pvs=False):
+                     ordering=None, rollout='random', pvs=False, telemetry_mode='basic',
+                     profile='baseline', **candidate_settings):
     engine = create_engine(algorithm, depth=depth, simulations=simulations, vcf=vcf,
-                           ordering=ordering, rollout=rollout, pvs=pvs)
+                           ordering=ordering, rollout=rollout, pvs=pvs, profile=profile,
+                           **candidate_settings)
+    collect_timing = algorithm != "cpp_enhanced" and os.getenv("GOMOKU_TIMING") == "1"
+    if algorithm != 'cpp_enhanced':
+        engine._timing = collect_timing
+        engine.trace = telemetry_mode == 'full'
     reader, writer = await asyncio.open_connection(host, port, limit=FRAME_LIMIT + 1)
     game = None
     try:
-        await _send(writer, {'type': 'REGISTER', 'protocol_version': VERSION, 'name': name,
-                             'algo_tag': algorithm, 'version': CLIENT_VERSION})
+        hello = {'type': 'REGISTER', 'protocol_version': VERSION, 'name': name,
+                 'algo_tag': algorithm, 'version': CLIENT_VERSION,
+                 'config': engine_config(engine, profile, telemetry_mode)}
+        if telemetry_mode == "full":
+            hello["progress"] = True
+        await _send(writer, hello)
         registration = await read_frame(reader)
         if registration.get('type') == 'ERROR':
             raise ProtocolError(registration.get('message', '注册失败'))
@@ -84,6 +110,7 @@ async def run_client(host, port, name, algorithm, *, depth=None, simulations=Non
                 if error.partial:
                     raise ProtocolError("主控在半帧时断开连接") from error
                 return
+            received_ns = time.perf_counter_ns() if collect_timing else 0
             received_at = time.monotonic()
             kind = message.get('type')
             if kind == 'GAME_START':
@@ -101,11 +128,52 @@ async def run_client(host, port, name, algorithm, *, depth=None, simulations=Non
                     board = Board(cells)
                 except ValueError as error:
                     raise ProtocolError("主控发来了无效的棋盘快照") from error
-                decision = _choose_move(engine, board, game.color, received_at, remain_ms)
-                telemetry = decision.telemetry()
-                telemetry['elapsed_ms'] = int((time.monotonic() - received_at) * 1_000)
-                await _send(writer, {'type': 'MOVE', 'game_id': game.id, 'turn': turn,
-                                     'x': decision.x, 'y': decision.y, 'telemetry': telemetry})
+                if collect_timing:
+                    engine._duration_us = 0
+                if (telemetry_mode == "full" and registration.get("progress") is True
+                        and algorithm in ("mcts", "alphabeta", "enhanced")):
+                    loop = asyncio.get_running_loop()
+                    next_update = received_at + 0.25
+
+                    def progress(build):
+                        nonlocal next_update
+                        now = time.monotonic()
+                        if now >= next_update:
+                            next_update = now + 0.25
+                            frame = encode_frame({"type": "THINK", "game_id": game.id,
+                                                  "turn": turn, "analysis": build()})
+                            loop.call_soon_threadsafe(writer.write, frame)
+
+                    engine.progress = progress
+                    decision = await asyncio.to_thread(_choose_move, engine, board, game.color,
+                                                       received_at, remain_ms)
+                else:
+                    decision = _choose_move(engine, board, game.color, received_at, remain_ms)
+                packet = {'type': 'MOVE', 'game_id': game.id, 'turn': turn,
+                          'x': decision.x, 'y': decision.y}
+                if telemetry_mode != 'off':
+                    packet['telemetry'] = decision.telemetry()
+                    elapsed = time.monotonic() - received_at
+                    packet["telemetry"]["elapsed_ms"] = int(elapsed * 1_000)
+                    if decision.guard is not None or getattr(engine, "adaptive", False):
+                        engine_deadline_ms = remain_ms - _reserve_ms(engine, remain_ms)
+                        packet["telemetry"]["search_clock"] = {
+                            "engine_deadline_us": round(engine_deadline_ms * 1000),
+                            "engine_headroom_us": round(engine_deadline_ms * 1000 - elapsed * 1e6),
+                        }
+                if collect_timing:
+                    ready = time.perf_counter_ns()
+                    wire = encode_frame(packet)
+                    encoded = time.perf_counter_ns()
+                    writer.write(wire)
+                    await writer.drain()
+                    sent = time.perf_counter_ns()
+                    LOGGER.warning("TIMING %s %d %d %d %d %d %d %d %d", game.id, turn,
+                                   (ready - received_ns) // 1000, (encoded - ready) // 1000,
+                                   (sent - encoded) // 1000, len(wire), engine._duration_us,
+                                   received_ns, encoded)
+                else:
+                    await _send(writer, packet)
             elif kind == 'GAME_OVER' and game is not None and message.get('game_id') == game.id:
                 LOGGER.info("对局 %s 结束，%s", game.id, message.get('reason'))
                 game = None

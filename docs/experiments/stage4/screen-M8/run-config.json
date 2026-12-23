@@ -1,0 +1,68 @@
+{
+  "commit": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+  "dirty": true,
+  "mode": "gauntlet",
+  "target": "refM8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "time_limit_ms": 250,
+  "base_seed": 6653,
+  "openings": [
+    "balanced"
+  ],
+  "pairings": [
+    [
+      "refM8",
+      "C"
+    ]
+  ],
+  "bots": {
+    "refM8": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "refM8",
+      "--vcf",
+      "--ordering",
+      "jump",
+      "--rollout",
+      "heuristic",
+      "--profile",
+      "correctness",
+      "--candidate-policy",
+      "protected",
+      "--candidate-scope",
+      "root"
+    ],
+    "C": [
+      "-B",
+      "-m",
+      "gomoku.bots",
+      "--algo",
+      "mcts",
+      "--name",
+      "C",
+      "--vcf",
+      "--ordering",
+      "jump",
+      "--rollout",
+      "heuristic",
+      "--profile",
+      "correctness",
+      "--candidate-policy",
+      "protected",
+      "--telemetry",
+      "full",
+      "--candidate-scope",
+      "root",
+      "--guard",
+      "dynamic",
+      "--fast-order",
+      "--adaptive"
+    ]
+  }
+}

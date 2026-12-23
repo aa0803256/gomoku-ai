@@ -1,0 +1,23 @@
+[
+  "-B",
+  "-X",
+  "utf8",
+  "scripts/match_runner.py",
+  "--output",
+  "E:\\Doubao_space\\AI_course\\projects\\gomoku-ai-git\\docs\\experiments\\stage4\\verified\\work-M8",
+  "--allow-dirty",
+  "--mode",
+  "gauntlet",
+  "--target",
+  "refM8",
+  "--openings",
+  "balanced",
+  "--timeout-ms",
+  "2000",
+  "--seed",
+  "6653",
+  "--bot",
+  "refM8:mcts:profile=correctness,ordering=jump,candidate_policy=protected,candidate_scope=root,rollout=heuristic,vcf=1,simulations=48,telemetry=full",
+  "--bot",
+  "C:mcts:profile=correctness,ordering=jump,candidate_policy=protected,candidate_scope=root,rollout=heuristic,vcf=1,guard=dynamic,fast_order=1,adaptive=1,simulations=48,telemetry=full"
+]

@@ -1,0 +1,2712 @@
+{
+  "started_at": "2026-12-16T19:13:42.877025+08:00",
+  "finished_at": "2026-12-16T19:15:41.199960+08:00",
+  "duration_s": 118.323,
+  "tournament_ids": [
+    "dbb6288113f743d58d7267e997e5a7a4",
+    "24bb9097b25945ea8d7dccef434bc03e",
+    "0109f98cc3a44401acff0c6653a3dbe3",
+    "71bee9d50a254f70bbf4f915c9124a22",
+    "ace2277fc2eb41b1b78e17d2943bb1c4",
+    "2736071dde2943f18ce9cb2c4cc56674",
+    "737b637657d542bb9172afcd302b7bdb",
+    "9f3f84add7c04a4fa04a79086c2606d8",
+    "85678dbf08b246d99a23434534f1013e",
+    "7704d85992f645e39deb74bb84fcff10",
+    "a34e494080f647fcb4654bb5316b300c",
+    "593e832354684c44a1c49f8485f2df45",
+    "23d3257f81f240e597693955fd2c2fa2",
+    "c3e0ae5710aa4cb484152f1824902698"
+  ],
+  "settings": {
+    "commit": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+    "dirty": true,
+    "mode": "gauntlet",
+    "target": "refG",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "time_limit_ms": 250,
+    "base_seed": 6653,
+    "openings": [
+      "balanced"
+    ],
+    "pairings": [
+      [
+        "refG",
+        "M1"
+      ],
+      [
+        "refG",
+        "M4"
+      ],
+      [
+        "refG",
+        "M7"
+      ],
+      [
+        "refG",
+        "M8"
+      ],
+      [
+        "refG",
+        "static"
+      ],
+      [
+        "refG",
+        "D"
+      ],
+      [
+        "refG",
+        "O"
+      ],
+      [
+        "refG",
+        "F"
+      ],
+      [
+        "refG",
+        "T"
+      ],
+      [
+        "refG",
+        "tree4"
+      ],
+      [
+        "refG",
+        "quota"
+      ],
+      [
+        "refG",
+        "noOwn"
+      ],
+      [
+        "refG",
+        "C"
+      ],
+      [
+        "refG",
+        "CO"
+      ]
+    ],
+    "bots": {
+      "refG": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "greedy",
+        "--name",
+        "refG",
+        "--ordering",
+        "jump",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected"
+      ],
+      "M1": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M1",
+        "--profile",
+        "correctness",
+        "--telemetry",
+        "full"
+      ],
+      "M4": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M4",
+        "--ordering",
+        "jump",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root"
+      ],
+      "M7": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M7",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root"
+      ],
+      "M8": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M8",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root"
+      ],
+      "static": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "static",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--guard",
+        "static"
+      ],
+      "D": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "D",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--guard",
+        "dynamic"
+      ],
+      "O": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "O",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--opponent-vcf"
+      ],
+      "F": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "F",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--fast-order"
+      ],
+      "T": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "T",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--adaptive"
+      ],
+      "tree4": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "tree4",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "tree"
+      ],
+      "quota": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "quota",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--reserve-limit",
+        "2",
+        "--candidate-scope",
+        "root"
+      ],
+      "noOwn": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "noOwn",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--opponent-vcf"
+      ],
+      "C": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "C",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--guard",
+        "dynamic",
+        "--fast-order",
+        "--adaptive"
+      ],
+      "CO": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "CO",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--guard",
+        "dynamic",
+        "--fast-order",
+        "--adaptive",
+        "--opponent-vcf"
+      ]
+    }
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "bbd0c5af2981876f8757153255f5c42e18b9e1847bc884320d9a3be311cb0e06",
+    "gomoku/service.py": "9d533464e3e7c73e1d019cf99fe7f9e442b16b3b8ebd7f00360c0ace74c25018",
+    "gomoku/protocol.py": "b22e69a838ebdd304bc81128782cedb83fa42c2956ccf159baa72ae582df6b2b",
+    "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+    "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+    "gomoku/bots/client.py": "e0fb7fd694a58c43bd6249d85c1d88392ccfe8a5b25ee0401693c32bd4f03d74",
+    "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+    "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+    "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+    "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+    "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+    "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+    "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+    "gomoku/bots/guard.py": "bb91b939f31df6508a1071f240e9f40e771a402a7af6b82756c7496fdaa57d3b",
+    "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+  },
+  "total_games": 28,
+  "total_formal_moves": 1255,
+  "all_records_replayed": true,
+  "all_clients_online_after_games": true,
+  "standings": {
+    "refG": {
+      "wins": 20,
+      "draws": 1,
+      "losses": 7,
+      "no_contests": 0
+    },
+    "M1": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "M4": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "M7": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "M8": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "no_contests": 0
+    },
+    "static": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "no_contests": 0
+    },
+    "D": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "O": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "F": {
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "no_contests": 0
+    },
+    "T": {
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "no_contests": 0
+    },
+    "tree4": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "quota": {
+      "wins": 0,
+      "draws": 1,
+      "losses": 1,
+      "no_contests": 0
+    },
+    "noOwn": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "C": {
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "no_contests": 0
+    },
+    "CO": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "refG": {
+      "black": {
+        "wins": 9,
+        "draws": 1,
+        "losses": 4,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 11,
+        "draws": 0,
+        "losses": 3,
+        "no_contests": 0
+      }
+    },
+    "M1": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "M4": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "M7": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "M8": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "static": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "D": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "O": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "F": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "T": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "tree4": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "quota": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "noOwn": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "C": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "CO": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    }
+  },
+  "head_to_head": {
+    "refG": {
+      "M1": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "M1": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "M4": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "M7": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "M8": {
+      "refG": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "static": {
+      "refG": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "D": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "O": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "F": {
+      "refG": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "T": {
+      "refG": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "tree4": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "quota": {
+      "refG": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "noOwn": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "C": {
+      "refG": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "CO": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    },
+    "CO": {
+      "refG": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      },
+      "M1": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "M8": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "static": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "D": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "O": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "F": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "T": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "tree4": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "quota": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "noOwn": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "C": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "reasons": {
+    "FIVE": 23,
+    "MOVE_TIMEOUT": 4,
+    "BOARD_FULL": 1
+  },
+  "telemetry": {
+    "refG": {
+      "moves": 631,
+      "median_elapsed_ms": 0,
+      "max_elapsed_ms": 16,
+      "depth_distribution": null,
+      "simulations": null
+    },
+    "M1": {
+      "moves": 19,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 19,
+        "min": 0,
+        "median": 34,
+        "max": 47
+      }
+    },
+    "M4": {
+      "moves": 11,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 11,
+        "min": 0,
+        "median": 36,
+        "max": 45
+      }
+    },
+    "M7": {
+      "moves": 25,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 25,
+        "min": 0,
+        "median": 42,
+        "max": 55
+      }
+    },
+    "M8": {
+      "moves": 32,
+      "median_elapsed_ms": 234.0,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 32,
+        "min": 0,
+        "median": 140.5,
+        "max": 214
+      }
+    },
+    "static": {
+      "moves": 46,
+      "median_elapsed_ms": 234.0,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 46,
+        "min": 0,
+        "median": 115.0,
+        "max": 154
+      }
+    },
+    "D": {
+      "moves": 74,
+      "median_elapsed_ms": 234.0,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 74,
+        "min": 0,
+        "median": 115.0,
+        "max": 158
+      }
+    },
+    "O": {
+      "moves": 109,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 109,
+        "min": 0,
+        "median": 123,
+        "max": 189
+      }
+    },
+    "F": {
+      "moves": 27,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 27,
+        "min": 0,
+        "median": 136,
+        "max": 208
+      }
+    },
+    "T": {
+      "moves": 20,
+      "median_elapsed_ms": 234.0,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 20,
+        "min": 0,
+        "median": 137.0,
+        "max": 167
+      }
+    },
+    "tree4": {
+      "moves": 57,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 57,
+        "min": 0,
+        "median": 89,
+        "max": 2943
+      }
+    },
+    "quota": {
+      "moves": 127,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 127,
+        "min": 0,
+        "median": 114,
+        "max": 24762
+      }
+    },
+    "noOwn": {
+      "moves": 19,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 19,
+        "min": 0,
+        "median": 141,
+        "max": 197
+      }
+    },
+    "C": {
+      "moves": 23,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 23,
+        "min": 0,
+        "median": 155,
+        "max": 221
+      }
+    },
+    "CO": {
+      "moves": 35,
+      "median_elapsed_ms": 234,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 35,
+        "min": 0,
+        "median": 147,
+        "max": 238
+      }
+    }
+  },
+  "elo": {
+    "ratings": {
+      "refG": {
+        "elo": 1713.2,
+        "games": 28,
+        "points": 20.5,
+        "win_rate": 0.7321,
+        "extremal": false
+      },
+      "M1": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "M4": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "M7": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "M8": {
+        "elo": 1670.5,
+        "games": 2,
+        "points": 1.0,
+        "win_rate": 0.5,
+        "extremal": false
+      },
+      "static": {
+        "elo": 1670.5,
+        "games": 2,
+        "points": 1.0,
+        "win_rate": 0.5,
+        "extremal": false
+      },
+      "D": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "O": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "F": {
+        "elo": 2054.8,
+        "games": 2,
+        "points": 2.0,
+        "win_rate": 1.0,
+        "extremal": true
+      },
+      "T": {
+        "elo": 1670.5,
+        "games": 2,
+        "points": 1.0,
+        "win_rate": 0.5,
+        "extremal": false
+      },
+      "tree4": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "quota": {
+        "elo": 1514.9,
+        "games": 2,
+        "points": 0.5,
+        "win_rate": 0.25,
+        "extremal": false
+      },
+      "noOwn": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "C": {
+        "elo": 2054.8,
+        "games": 2,
+        "points": 2.0,
+        "win_rate": 1.0,
+        "extremal": true
+      },
+      "CO": {
+        "elo": 1268.8,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      }
+    },
+    "extremal": [
+      "M1",
+      "M4",
+      "M7",
+      "D",
+      "O",
+      "F",
+      "tree4",
+      "noOwn",
+      "C",
+      "CO"
+    ],
+    "prior_draws": 0.5,
+    "note": "Bradley-Terry MLE centered at 1500 (scale=400, prior_draws=0.5 against virtual anchor). Extremal (100%/0%) regularized players: M1, M4, M7, D, O, F, tree4, noOwn, C, CO."
+  },
+  "games": [
+    {
+      "game_id": "17092ee81f504d2a88529c68d35a1b14",
+      "tournament_id": "dbb6288113f743d58d7267e997e5a7a4",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "M1",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "a3bef6ad290f482493584f6c9d37bc1e",
+      "tournament_id": "dbb6288113f743d58d7267e997e5a7a4",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "M1",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 22,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "b01a9afe7111471e9f1c39c7799fae10",
+      "tournament_id": "24bb9097b25945ea8d7dccef434bc03e",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "M4",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 11,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "171fb4cc9a554460896d9d01eda59cff",
+      "tournament_id": "24bb9097b25945ea8d7dccef434bc03e",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "M4",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 12,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "85baaacfb4724f3da2c66b0b3861887c",
+      "tournament_id": "0109f98cc3a44401acff0c6653a3dbe3",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "M7",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "0b6598ab66994868aa06e07b84a9616b",
+      "tournament_id": "0109f98cc3a44401acff0c6653a3dbe3",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "M7",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 32,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "91f4bcc8097b4ca7b55e2191dfceebd4",
+      "tournament_id": "71bee9d50a254f70bbf4f915c9124a22",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "M8",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "656e171c132b462e9e3a6548aa3c21c6",
+      "tournament_id": "71bee9d50a254f70bbf4f915c9124a22",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "M8",
+      "white": "refG",
+      "winner": "M8",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 47,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "bad47c9e5992432a86a0b961bbf171e2",
+      "tournament_id": "ace2277fc2eb41b1b78e17d2943bb1c4",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "static",
+      "winner": "static",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 40,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "edd52ce087e44269a7f4be0a9faa4f24",
+      "tournament_id": "ace2277fc2eb41b1b78e17d2943bb1c4",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "static",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 52,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "ec55fdfebd794ed389fef1d52d2206d8",
+      "tournament_id": "2736071dde2943f18ce9cb2c4cc56674",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "D",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "MOVE_TIMEOUT",
+      "formal_moves": 53,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "c944bdef18be48fdb45c09d41f0c05ae",
+      "tournament_id": "2736071dde2943f18ce9cb2c4cc56674",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "D",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 96,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "21eaacea48c54c6c9e22cd8666526a30",
+      "tournament_id": "737b637657d542bb9172afcd302b7bdb",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "O",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "MOVE_TIMEOUT",
+      "formal_moves": 181,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "85588305a56547a08d6944d376580480",
+      "tournament_id": "737b637657d542bb9172afcd302b7bdb",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "O",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 38,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "d1ae267a35bd43dca58631d78a1455e2",
+      "tournament_id": "9f3f84add7c04a4fa04a79086c2606d8",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "F",
+      "winner": "F",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 34,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "f20008f74de6411d842000316369fb65",
+      "tournament_id": "9f3f84add7c04a4fa04a79086c2606d8",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "F",
+      "white": "refG",
+      "winner": "F",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 19,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "68bb61bd368641e5b3755d71cec88ba1",
+      "tournament_id": "85678dbf08b246d99a23434534f1013e",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "T",
+      "winner": "T",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 20,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "b5aef49125504059921ba2f8d029a659",
+      "tournament_id": "85678dbf08b246d99a23434534f1013e",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "T",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 20,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "432212c2daff4c52b22560d91182b22c",
+      "tournament_id": "7704d85992f645e39deb74bb84fcff10",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "tree4",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 57,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "dc3495151f904e0aaa691254731310a2",
+      "tournament_id": "7704d85992f645e39deb74bb84fcff10",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "tree4",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 58,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "99cd5fa36a6145e28f92b3aabcd4b038",
+      "tournament_id": "a34e494080f647fcb4654bb5316b300c",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "quota",
+      "winner": null,
+      "outcome": "DRAW",
+      "reason": "BOARD_FULL",
+      "formal_moves": 221,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "a1e09cbfbb4f4076a3560d6c673c7720",
+      "tournament_id": "a34e494080f647fcb4654bb5316b300c",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "quota",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 34,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "cf0affc0b20a40f48281f099c98dec27",
+      "tournament_id": "593e832354684c44a1c49f8485f2df45",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "noOwn",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "MOVE_TIMEOUT",
+      "formal_moves": 15,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "bae29662c8e64e05ace0c4c046e5bcd5",
+      "tournament_id": "593e832354684c44a1c49f8485f2df45",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "noOwn",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 24,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "35736a50dbc54942bdbdcb2c6b5f62b5",
+      "tournament_id": "23d3257f81f240e597693955fd2c2fa2",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "C",
+      "winner": "C",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 20,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "ccdd4785cc6c45f78f21c197c5f11280",
+      "tournament_id": "23d3257f81f240e597693955fd2c2fa2",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "C",
+      "white": "refG",
+      "winner": "C",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 25,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "7451f25e0d9449908c689af85a131ec8",
+      "tournament_id": "c3e0ae5710aa4cb484152f1824902698",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "CO",
+      "winner": "refG",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 45,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "51c5e17a31ab44a8b8f531b1e02ffe55",
+      "tournament_id": "c3e0ae5710aa4cb484152f1824902698",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "CO",
+      "white": "refG",
+      "winner": "refG",
+      "outcome": "WHITE_WIN",
+      "reason": "MOVE_TIMEOUT",
+      "formal_moves": 26,
+      "initial_moves": 4
+    }
+  ]
+}

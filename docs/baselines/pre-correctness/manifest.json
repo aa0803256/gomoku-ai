@@ -1,0 +1,518 @@
+{
+  "head": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+  "branch": "main",
+  "dirty": true,
+  "worktree_status": [
+    " M README.md",
+    " M gomoku/__main__.py",
+    " M gomoku/arena.py",
+    " M gomoku/bots/__main__.py",
+    " M gomoku/bots/alphabeta.py",
+    " M gomoku/bots/client.py",
+    " M gomoku/bots/common.py",
+    " M gomoku/bots/greedy.py",
+    " M gomoku/bots/mcts.py",
+    " M gomoku/bots/vcf.py",
+    " M gomoku/protocol.py",
+    " M gomoku/service.py",
+    " M gomoku/static/app.js",
+    " M gomoku/static/index.html",
+    " M gomoku/static/replay.mjs",
+    " M gomoku/static/styles.css",
+    " M gomoku/web.py",
+    " M tests/test_replay.mjs",
+    "?? docs/博弈算法源码审计与优化方案.md",
+    "?? docs/实验数据与环境溯源.md",
+    "?? gomoku/static/analysis.mjs",
+    "?? gomoku/static/board.mjs",
+    "?? gomoku/static/case23.json",
+    "?? gomoku/static/decision.mjs",
+    "?? gomoku/static/lab.css",
+    "?? gomoku/static/lab.html",
+    "?? gomoku/static/lab.mjs",
+    "?? gomoku/static/spectator.mjs",
+    "?? tests/test_observation.py"
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "python": "3.12.12",
+    "aiohttp": "3.13.3",
+    "node": "v24.14.0",
+    "compiler_available": "g++ (x86_64-posix-seh-rev1, Built by MinGW-Builds project) 13.2.0",
+    "cpp_binary": "existing binary, original compiler invocation unverified"
+  },
+  "defaults": {
+    "ordering": "contiguous",
+    "telemetry_standalone": "basic",
+    "telemetry_launcher": "full",
+    "greedy": {},
+    "mcts": {
+      "simulations": null,
+      "rollout": "random",
+      "random_plies": 24,
+      "heuristic_plies": 12,
+      "heuristic_sample": 6
+    },
+    "alphabeta": {
+      "depth": 3
+    },
+    "enhanced": {
+      "depth": 8,
+      "vcf": false
+    },
+    "cpp_enhanced": {
+      "depth": 12,
+      "vcf": false,
+      "pvs": false
+    },
+    "match_runner": {
+      "seed": 41,
+      "timeout_ms": 2000
+    }
+  },
+  "fixed_work": {
+    "inputs": {
+      "opening": [
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "seed": 49,
+      "depth": 2,
+      "simulations": 16
+    },
+    "engines": {
+      "greedy": {
+        "options": {},
+        "decision": {
+          "x": 8,
+          "y": 5,
+          "score": null
+        },
+        "repetitions": 3
+      },
+      "mcts": {
+        "options": {
+          "simulations": 16
+        },
+        "decision": {
+          "x": 8,
+          "y": 5,
+          "score": null,
+          "simulations": 16
+        },
+        "repetitions": 3
+      },
+      "alphabeta": {
+        "options": {
+          "depth": 2
+        },
+        "decision": {
+          "x": 8,
+          "y": 5,
+          "score": 50,
+          "nodes": 39,
+          "depth": 2
+        },
+        "repetitions": 3
+      },
+      "enhanced": {
+        "options": {
+          "depth": 2
+        },
+        "decision": {
+          "x": 8,
+          "y": 5,
+          "score": 50,
+          "nodes": 52,
+          "depth": 2,
+          "tt_hits": 0
+        },
+        "repetitions": 3
+      },
+      "cpp_enhanced": {
+        "options": {
+          "depth": 2
+        },
+        "decision": {
+          "x": 8,
+          "y": 5,
+          "score": 50,
+          "nodes": 52,
+          "depth": 2,
+          "tt_hits": 0
+        },
+        "repetitions": 3
+      }
+    }
+  },
+  "known_failures": {
+    "root_input": [
+      [
+        0,
+        0
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        14,
+        12
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "root": {
+      "greedy": {
+        "expired": [
+          7,
+          7
+        ],
+        "normal": [
+          4,
+          0
+        ]
+      },
+      "mcts": {
+        "expired": [
+          7,
+          7
+        ],
+        "normal": [
+          4,
+          0
+        ]
+      },
+      "alphabeta": {
+        "expired": [
+          7,
+          7
+        ],
+        "normal": [
+          4,
+          0
+        ]
+      },
+      "enhanced": {
+        "expired": [
+          7,
+          7
+        ],
+        "normal": [
+          4,
+          0
+        ]
+      }
+    },
+    "heuristic_cutoff": {
+      "value": 0.9769124950321554,
+      "next_color": 1,
+      "black_wins": [
+        [
+          8,
+          11
+        ]
+      ]
+    }
+  },
+  "workspace_files_sha256": {
+    ".gitignore": "6a48eefed7feefe65a9c1712853c2bf06f3209b92a8a6fadbdc5c56cf00110a0",
+    "README.md": "0bbb7e4e7f102cfa904f4fda5f65ce44d2ff0b19201afd0255b0b2c1c8bb7dad",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67",
+    "cpp/gomoku_engine.exe": "8cdb97404d7daa44a1d8ad6578781a91240f7dba2bd3e095c0f345a4613f3a85",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/alphabeta.log": "aa8e2f23e030deacf27de7456977c79624273dc88da1583391fb7cf235a74607",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/enhanced.log": "ccac1f4dd865bca24092f2a593538834a96435f44268bd595202679ae002ddff",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/43b8f88ea9b247a3bbfd366adca3cbf8.json": "f94f5f906558a4090468035cf8c6d002a8e4b27412a31be0577cd58456b894f3",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/739ad2e5105e4a328e8725e2bb84e455.json": "156b26824620c1d5b143d12bc55366cb4712fa2a26d64030cc30d6c68881fd59",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/9c7f0df16e1f4edd9970fe46b04d2a9f.json": "90fae0379c6222aac0de667d11863b80c5c591b3e1b42d68d069dfd4155abe7e",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/a2437c88f3894a61aa7d444718e95e45.json": "c1a1d023f8d4dafd2b91afa32a18b7d31296aba181993f943442f0a5e7de7a2a",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/a488f4878d84440fbbfd4f05460e47e5.json": "3d30a519c6d7c102d4d1f827ced37c55c82b83efaebbe992d65510ac57439d6f",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/games/fcd86b6c939d46b4a87f66a87c5848c5.json": "ab7e5ba3d560564eca2560cfbb00c75c829b9532b415e837ecb21b4fb105a65a",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/referee.log": "73355e86ad7b50216f89f8025679a7bc9441d3ad19612c9e0653028fca01affb",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/summary.json": "320fb5a96d0aa51ce8bfb08d80ca8dd66cbc1feceb74655d76577aa2f8418b7f",
+    "docs/experiments/2026-12-12-195617-alpha-beta-match/tournaments/b0ec281c999342a2b2a549c26900e8b0.json": "5ee478811cf444d1ba43a446d8c622f3b68d2f029309f242fca468a023b3ce83",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/alphabeta.log": "aa730e0908aad12f9131761436cfbaa581a1e242269ab28bd42f7a23b1437574",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/enhanced.log": "835641bcd08deb0ff8d72bb8e4d150347ca7a32610be482fc4a916d46de58123",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/0408032aa8ce4aca98ef4aab3364f809.json": "427005d3569ca469607f36d35d64d70fe1472191c25b36d9334f424c563d1947",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/093a571b7c6a49fab61f1e86ae949293.json": "39444b6a3bf3d3f68312cfb737a575454cc60e86e45616b972ec7ac9e773903b",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/0eaa565e25f74a5cb6c2b31149384f75.json": "10ba228064e829aad29222b6372db52acd8972574c7434a03def921c52e16465",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/156e72e0a1aa41a09b8ab18d9f863bce.json": "7589ef76ad927296c4ec2b3e23541f8f59b678565d75af1f6c0e32f625f19965",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/1e863add6c1f485a9f8dbc71ec1487be.json": "e159c63ff982a5899825f0104a557b347e94cb27bca359c575d50b5392c45c1f",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/219dc229b68747c8a92d814070ca2782.json": "64e90f02756fde782d5262034a1273c30969a48449662ca9733b847e93efd0c7",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/2cb4afef3648499688185e6a5bd361ad.json": "250b288152a6a09017c805de9e993ae2e2ce081ac13b5af5923871044d3f5912",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/332e2fa949c44633aefdccc841e691ae.json": "3213fcceaa6c9c955f2ab980ecad5c4ca078a5d41d57d331fc6a13e6ab12b520",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/42fd81bb0bd7462f99b45c69577bc66f.json": "7823c5d11a4eb79b76b0d8fc2e101177bc3bc00ab577ac566f057d0ba67b7f95",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/430ae33159644c3e95798e8e85718910.json": "cca8130b5ff11ef9269055fa524584aaa289433a510ed204b9f255c54cd2990e",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/4528fe6e3168423b88e1e8980928fca1.json": "8a3ec0a093d655efc23e0a820f5e8baec44ec9912405f3758d37c4daee950bc1",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/465687105bbb4849a1d7bc98a250aff7.json": "95c804d8aba4d5dae79b70140210a3af82aad80f1af8db169fb63c5cc771df44",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/5f9c05f2394747eda654ab8c15839949.json": "6462e80b28aa95aec43f417d24ef2d9b2bdf7665643d806ad328e1aea604eff5",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/635128c7606440b4ac9c43a58f4743af.json": "a1e91e2278273839c5c6c3c93941ba78cdb06f5315ee4f9b442785e1b1424529",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/649f709af32540d6a098668dfd1855a0.json": "d18485f8bba5c9b08b8005af2e5d4f8ca712aa22577067e6fad15b59f6cd8352",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/69b8e944efc2437d9f76df43270fdc3a.json": "e843db09157bfe2f8f22925656af1f6d86df7e7d9edb8aa7f684e1a7714c25e9",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/7472c65088d649d29518c7bd976993c9.json": "35969f997bac85121a4da9c079c8291dccd7b7263925c1dc78376314ed2c3949",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/8458c2889729455f919e73359c601dd6.json": "ca4fa1b54ab6b7b315f3d8c8f431951ac632805427691ee5e62d07ca1870858a",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/8f1ce59d1ba14f079021fe11c8e2bb0e.json": "a04d4c5bcd8d0ab6763497b443cfe1194126e24c6f20f3282210e46f71ee2dbf",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/8fead4eaaee542e7aa2f11f9726ca1d2.json": "198c7f5803551a3c9e8e954bcb3e5fdb607f2dc6fba3958d06a3c9c5d11757b9",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/907c4a6ce6aa41be9516e459c7ac319f.json": "34f27eb082ea358e67a064cda4a8a681b45009df165eb405848e9e725e0d6cfb",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/915460400f7b42b8aa6fe6546f3210b7.json": "3e4e163dc6cc966dad7a7b112fd33f4fbbcad9eb2a367ded468e4d9f8426fc09",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/933d8d0a5dd8478d95b2dbc3766a3339.json": "abcf37380bfd98dac200ed155fae24e5e3be5b99da114402cdd2887e86feccfc",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/9a567bee4106438ba84b66b357d6e6e9.json": "90941199c2bb20bf8944c3a16ce426d31970e6c5ff7612551a9542beeb0bd5ce",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/a779604829ba469ebfe0771976247d61.json": "eaba05710bcc0247517caa132db1e954ae258cc4e376c9c5702e4c9ecce169ca",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/b8f1f92e05814e8da3b53012da82dd53.json": "34f270564d2a42509aede512e6b8dbd6d6e5070ba937dcb13378c227df2c02a9",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/b981a038273e45cd969ea3c968e3a619.json": "7645f3afff5ed7bb87d1331033e2a1bd8e347065d803468a146d887263a0d46c",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/d472591777134effabd5d3243de22f8b.json": "819d84cb9ec8388f46bbe8bb369dcec11d3218edbe8f6fa04c663fd6ba872712",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/d8136f0f3d364a18a850ac2df234d01e.json": "f63cc7b8753ce2ecfeebc139a8d986026cf3fa4bd2ed3bbbf8d2e184950ee183",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/def8b68951cf4c69b9c74548bf7ba447.json": "359edf79af44389c3615a2659dcc6dda557a91e17d7df0c92e0be0d5dc92a2d6",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/e5ab68a8301d441fb3d7a9775bd8201c.json": "39eff048cc13721bf981b9f80debda866a39794007fce97d1695ced7d16817b1",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/e6ee06387948432288350963b9ada765.json": "32aa568deb1d2a5637bb560278d31794239844a565d17df5401f781bcd168c15",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/f1a4620f44b94a8dba58e42302847a6c.json": "3929390f6f3362ab1be9e0e0f93debad92c8564116be0090d19afb3f6b80aa6e",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/f35cce7e0c1842c2b4e81d688faa91b4.json": "a2d95dde8f6921270d80d421d95f1481f33c737972fda03601bc767026ad41f7",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/f703c5d1f1fe4d71ba35874bb59c8739.json": "59db3b30838ebbf618663db7babfa6b4bfd44b4328575560e192e82b567f4672",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/games/f97f48a5454e4d8582302fd0e5f0bf62.json": "ab031cea6f734235008961cd19250c7e780666e7914c178b229c49f916cc6d3b",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/greedy.log": "9a7c9870ca9d599ffd35edbe9c9e4a394d84752f05d633a358627388fca72c1c",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/mcts.log": "2a6296c98c3a84c8db602f6dfa139a7caae630499e20258e16aa0e6f51f39bfb",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/referee.log": "a0173b0ad0290ce3cb9a99a14171a3b419d5752fa03d1ec804ac4e3831b15d1c",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/run-config.json": "7ff696e982706c89f5d6d80a2dba106c68d2bc20e874e453726b2c6209ec3e1a",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/summary.json": "57ed16a5689d42b2e8b89e6a29b9712bb564b286049dc34e77bd379007d926c3",
+    "docs/experiments/2026-12-12-200645-four-engine-round-robin/tournaments/e2e5265df2b44455bd913920392de777.json": "c40cc90af108431510ea9a784eee441aced1417b64065d743e57704887d09eb5",
+    "docs/experiments/2026-12-12-browser-acceptance/games/3dcb8b50694b49d6b60d2b2a2ea0d686.json": "dc0bc11336fe265ea7d0b47a8fd4264fffddf9bc0688ae24c64843ec6db6e72f",
+    "docs/experiments/2026-12-12-browser-acceptance/games/e28a92d8d2ef494b9830a5105e0d9d52.json": "8d2d01973b73814728b7c2735ca33c58e18567d2a4d568c5b09e66823a6a4af4",
+    "docs/experiments/2026-12-12-browser-acceptance/games/f71e6cf6df7444c59f261e93148e8320.json": "4cbeda3823bbb874e961d52443edf8cfd367108dcaef4d880aaec1832ae63f19",
+    "docs/experiments/2026-12-12-browser-acceptance/human.json": "7c85845d22b9a4a4c577ac9d560f1842f7ad6efc814ccf1b16db1be7d4a4d4b6",
+    "docs/experiments/2026-12-12-browser-acceptance/launcher.log": "5a1f758e941de51d112ec4c009fea25003bc8d1bf05eacdb22e15ff6505b5b15",
+    "docs/experiments/2026-12-12-browser-acceptance/ready.json": "37560473726bc92fc902c7e2e5217dc7f0afa523e0c891c618b857df64b8d980",
+    "docs/experiments/2026-12-12-browser-acceptance/reload.json": "9759a1eb101c7b276b50281821364e1676a563abfa7214c0e5eaae5a65d165f0",
+    "docs/experiments/2026-12-12-browser-acceptance/replay.json": "ae32be725197aff5236722fd1462ef8ba8779d57a5658b14cb60692daddf76be",
+    "docs/experiments/2026-12-12-browser-acceptance/stop.signal": "c3ebb7beec0a50a865f3778e95734a1ed571749827a693cf7a8278c0e52f5d8d",
+    "docs/experiments/2026-12-12-browser-acceptance/stops/d585bdedcb794676b8fc4097bd01a5bd.json": "81c56f9b99413c1cf4a22678cf45de6f2c53e8f35bb11c2085577fbb9c5f9508",
+    "docs/experiments/2026-12-12-browser-acceptance/tournaments/45d7b6dc3c284a2e97126cfa37d612bf.json": "b73c72b69b9323170567a16af2a92200c2a9c7f6cfa311531069cb1b404fb371",
+    "docs/experiments/2026-12-12-browser-acceptance/tournaments/d585bdedcb794676b8fc4097bd01a5bd.json": "02a12f56f803a2041a71670ca5c15c61d8aa9009902fe9fd40d73effeb12eb4e",
+    "docs/experiments/2026-12-12-browser-acceptance/tournaments/ec01af717b494e8496cbbf4bb8af27ac.json": "1ad0b5409bde860013d43679271439e79b268403058f9105d2e094ea9e11f5a0",
+    "docs/experiments/2026-12-12-search-baseline.json": "49790ec45c4f3b243fde87fadabd2bd9122676b6dfab468f712eb471acc94466",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/42a19e5716d848fcb821da0485b29f56.json": "e0d063bff565b641dab467cf5fa9b961b04e05ac705099adf64ecfcb384fbe3d",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/4ae62814dce440bda4c0daae378a652c.json": "38c48134448ab881dde265049d5883d2afbfdf4c4b67c58d6412459882158f68",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/7564ab1c35e4438781f116d137304e04.json": "84625d6812039160c5754e7f7e2d23d415f542693e7c66e174445e91c384af5e",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/8c6821cc0fb146d9a1a449563b0f83ab.json": "4b4d1b9af094c9d1d392c1f42056b49c32c51edbd1e917e071b8bf18ad03987a",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/b4249d1c4d384731ad316187f5c2a6e9.json": "82289e484cc8ce602a3c9ca2c5f45e2a3b6868ec4190ce2d260f71a4963042c4",
+    "docs/experiments/2026-12-12-vcf-on-off/run/games/e7fff606c9ba46d594b5124c5cdebd7c.json": "d30e1ad69ec1b0e6fef3556ce15d3c6e2901b501b3114b737357ba4f6929e5f4",
+    "docs/experiments/2026-12-12-vcf-on-off/run/run-config.json": "2fdb0baefae9562d75f2c991f1f841e8c3ba6cd200c16fcc28ab3dddef6d9e0e",
+    "docs/experiments/2026-12-12-vcf-on-off/run/summary.json": "91161e0ed5b397f0de44d18d1d4ad60785457d1ba5a438fe27a8fbfe6a671c71",
+    "docs/experiments/2026-12-12-vcf-on-off/run/tournaments/d1d5204736d449c88d9cfd46ca632cca.json": "902c6a20f195556e52e5bc9928440999689368b008377ee1c06f6d09189b461d",
+    "docs/experiments/2026-12-12-vcf-on-off/run/vcf-off.log": "12c025db82bbf62f8d14d2b078fba13847bd27fff656b4550da9843a78bc6be2",
+    "docs/experiments/2026-12-12-vcf-on-off/run/vcf-on.log": "ddfbbcbabbdf17bb31584d1ca3ef531dc51edab8770921bbb3b86939b5f6d7fc",
+    "docs/experiments/2026-12-12-vcf-on-off/run_match.py": "2b16cc49f020283f40c4b34cc6a948111511547b6c59292bfed531c32a5018ae",
+    "docs/experiments/2026-12-12-vcf-on-off/tactical-replay.json": "f89a140b25aedfba1b92c0ce749aaa2c23d23e5a63154df871945c3e946a06eb",
+    "docs/experiments/2026-12-13-ablation-baseline/summary.json": "1ffde4edb4a832b2acae9a8f7607b557a14b91cb4abf6a66c2402695439d1c0b",
+    "docs/experiments/2026-12-13-ablation-baseline/summary.md": "ff673e5f1e594c50d4269d0955847d8efa6a304446aefbed9139d32749c0b14d",
+    "docs/experiments/2026-12-13-cpp-benchmark/summary.json": "2af5ebd3770c3ae9069b758d901ffded7fca717c2bdd96895deb04f8b7a5d271",
+    "docs/experiments/2026-12-13-cpp-benchmark/summary.md": "743ec99db9aa2cbaac90e56ce1e8cee78cbd445880cc474804c8dee2f9817a9e",
+    "docs/experiments/2026-12-13-cpp-vs-python/cpp-enhanced.log": "627b603f16c9260b0c33b82e0b7fbe824d3f457cd6266321569fa811ba89049b",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/018d1ff1c86f4e1b9853ea1da3f70ce8.json": "0b88cf53403195d5966ed02320b569305954a8192e63d7b962ed5a0283e6af3d",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/04ed29a9f72c4bfca4aae6ad17a3d10b.json": "dac431f372c8513906e0fe39b9e14330b1aeea44b94a33b85480644c56447eb4",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/10ee6a4ff54145eea46b53eea129a427.json": "cc7c025815462d0072ea1ff6aa5701c37a249e20d558841bdce468f7deb28aa3",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/3d08c7d1e83d4aa181c312f74402a830.json": "74ec8dbc76b3fb038fb7b3da5a113e9e2489d950c196cf1be0af753d80710bf3",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/3fb06f333906406590b2088e29d84528.json": "69e9f714b4b2443cedbdf4e18ef53d1fa2a63f0652db1940ceb5894a6e9fbd4a",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/43b4cab29b39404ca12b3112f08d7cbf.json": "ec8b71ee4467184f50f6d6bcb6db9b93835889491546c9990226ead86bfc70a7",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/7e0decf14b924c978399a83e676a0026.json": "242cd2490d559648898373e02ac2c5a3abbb6ded131006bc652d4d16d57523bf",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/875dd1b25fea4a1885c4e1ea5c9b118e.json": "ccfd30f92e02bc3192924fe70402670302ab539b106ef28ebe0c525a0b8dcfae",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/8fb4df90b9b941d7a40714af044d72ca.json": "1d1f55414db7985d63d0d225422523d4c19a3393330bbfd786ec37b398389074",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/d3c53a031adc4aae9f5099dcae91dae5.json": "a110fa56459ead23c542d0cb2a057d5377e73737e7d97497a824b1c1c066aa26",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/ed7af21fb180419890df6e031888cc64.json": "9503ac00876d602389c8a98f319a92f1a4fae3696948fba9f547d0881a769db1",
+    "docs/experiments/2026-12-13-cpp-vs-python/games/fd5f42d3335d47179bec0fb5b6572cda.json": "1165125c4d305a1394f5fb3754d026dcd2e1782b75526faa1264d9221ed78da2",
+    "docs/experiments/2026-12-13-cpp-vs-python/py-enhanced.log": "b274663f425fb19a67903f53ee5fdfd1930292659b827d1c01e66b5d2af90b41",
+    "docs/experiments/2026-12-13-cpp-vs-python/run-config.json": "597d5d9f24260667105c511feaf0c481394d98e2d9d0d939a4cde8964ddbee2c",
+    "docs/experiments/2026-12-13-cpp-vs-python/summary.json": "d7dd666950adf1d96276284d1e30938e003a64cf017c78ce837480266a5a6d2e",
+    "docs/experiments/2026-12-13-cpp-vs-python/tournaments/91370e2f19064c979693cbac8b782ad3.json": "fe5992cd0ef50260efc1adeeaca64cd50e1cef9bb4c37694d47f71550bee8981",
+    "docs/experiments/2026-12-13-jump-ordering/game23-replay.json": "db86bb5066ac214dcd5482f5c1b8bc36823da128fa980e41eb4f95df2f116913",
+    "docs/experiments/2026-12-13-jump-ordering/match/enhanced-base.log": "2b7ba4323aa69cbefeccc1117e1be3ed5a33ea1b1cd6f9e80a0353c6ff6ad26e",
+    "docs/experiments/2026-12-13-jump-ordering/match/enhanced-jump.log": "4dfaab6caacfc42c3edc894ab5d1a0fd2b0913900d9d06785f0fc8e41797b208",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/30a9eace1d284439a73ccdec39462d5c.json": "e0f06901b2caabb8b5d2117f38f27b8d26b38fe178fb104821d02143a3918582",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/33ef3833840b4c06b19c87f9e6768695.json": "d4e1b5e67f5a166f17b17d926850c327f7bd3d57f950de0ae2d27051ea1b9548",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/3552da44a1294d1ab3744006293eec40.json": "60377ce39991361640867ec31504556e748f8d9a1486efd750c7c93c4187f839",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/4b9cea94815d4a8f8af977ee26918261.json": "b8ca04e3a6ed5d13370d307f6b4e4ecdd9a8593a6adea533870e63789c0d2253",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/4f8c15c3934c48519e7fd63b59c2f211.json": "491ee59f6c6db90da4847e2e72403e84839f52f9ddd0c01435e49d73d191fcc0",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/5ee1be65a2604192b56fed443db89934.json": "59525bed59b2bae88ba5a5ebd612f0fdaaeb8dc70a6b907da0f0c84708492739",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/6f9f5d6cfbf6488ba37d761815b18f51.json": "6448de9a5db16d003eba92496d5276cfc1cc09868a8491cb50f6bea250f62b71",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/977c04d4504843d2ace4225d74fb96d8.json": "108c9b51936ab162864673426f2da5c244c10090a126bb30afcc7578fbdda275",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/ac9b0360f238465681c8c96e41ce0169.json": "8d51692b37c2f77fe55b5561de2709ae3d155a3494a6d1c7716c055bdb44225b",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/bc34116b652e49b8b6b2d8ed58cd4c3a.json": "3c5f93d6332e17ec80f8fbaf652895236e95e66ef3128be72e9e7e241d0915bd",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/c25044c885dc463e85733dafe82e9f75.json": "812f61e36bf5f6e9be2dbd3fb899fb94ac8a934d7e68e56672bce17b808b12f8",
+    "docs/experiments/2026-12-13-jump-ordering/match/games/f1d38f3e9bae46ac84389dd7a4c04c0a.json": "e3d3391a0e004280947f500106a2b9f020428fa5e53ebe64ec1bf4915f96433e",
+    "docs/experiments/2026-12-13-jump-ordering/match/run-config.json": "65e653573565b579aedf46aa225a8d286c37aa54017dc8296fd89854193df210",
+    "docs/experiments/2026-12-13-jump-ordering/match/summary.json": "f583492cb9425b2651d34ad9b7cfb3eea655e28d03455e1f90073bf3c523f57a",
+    "docs/experiments/2026-12-13-jump-ordering/match/tournaments/3a3cebe3c9614c57865f6c4e432b97bc.json": "f8e6c8a35a65f59b6bf363d4f79322e6e13b9c2fd49344ae69e8360fd7f0e3de",
+    "docs/experiments/2026-12-13-jump-ordering/verify_game23.py": "b0df3312843cceb4ff8160b7d6e25135eb03cc3fe0991c41065e31226d964efc",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/alphabeta.log": "cb11c467d31a20b98b2e49e4a3a3bf583b8e9a99956269c316a6d65e4f17f46e",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/enhanced.log": "707e41a79536c9674366df93cd292c0505004bd8606acf860624007ab934537f",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/0293eee519b347f9bfc461543d0e54c5.json": "7100645452fd1f76b9336800e85b00aee024b18827312eb2e3a0277231ccbcc4",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/0f2c5fee0c9148ca82628f26ff804d19.json": "d758b31b56b299f26643bfc51df49a26eb444989f4b59f433dba6987a5d1591c",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/29248a8e12c04ab1a3ef6aa38c48f8ec.json": "cb0752868120efeec29ebde8112b0c73b32dab0e482e673d935c694adc62d1c4",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/296f12aae83c413984aead2be76b4309.json": "641fe0dcfc00acf9e010338d6df0a095bb346e4d23a6f2b53aec98b34bfa2415",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/3e21daf257ac4e07be283066e668df1d.json": "0cda99bc68d716701c071b153e3d013cfeba23c515aafe2e4202a70193b4fd3d",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/3eec0ee8175844caa9660f64ae9c8424.json": "56361ddce7dbdd0812396929a8828c51d583b89b1ac13b30292c873e8de50f8d",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/42e64098a2c74f4bb947b04444a881e0.json": "bfe32f4ef7f3a84c173305091326f930b6561868b05dbaa4d4ce6c95e5cd36d7",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/5957eef93632474095eb0e92a3dbe42c.json": "b7672cafbf6daa49eb934341c9f66d5a64199ed7ed19e7f2c60c6899bc4adfbe",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/6662b89fb07e463f8b1a419c332ffaa5.json": "a08bd18c1407471b197165153c171cc076a49a31d382bff0d2320243f7c5e8ba",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/777e8a5c09a84052899cf9f1385ae2c0.json": "f620d5331d89cc4f0f9ed2bf0a9643b1e40898e46ed58c790cd3240561596a13",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/7d12c88ca0134601be96684bdedda4f4.json": "e3018fe0f618ec8ba5d79b8d6157bee7cda38537297001ced1d8deb29a2d059f",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/7f2b12b1967847a6b0a397ff39f6ebe8.json": "b197e74f77e78765ca498a103b7d5499add02472aaf76e6d36185342c746490c",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/907ec950bac449e3a58b446592552c3c.json": "d91875e524c7a2e9c110720e7951505778043d93ce9a54c90db3ee021dfede10",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/92c9fd18afeb4cc2a27b9704252c822d.json": "47db8af98448628e578d9160632f66e87f0cd28256e8ce23a5a8673febbafc40",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/95f4d2ed7b5147c5884179e572cb2abd.json": "87a489ba933649635b788bca61986ab16e3edd391fb2d4d94aa6c7b0210c7a21",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/9fe4dfdc38904ad795049424755000e2.json": "2c5b664cdc676d57c714bb707f4432c1a912ab8cc1299ce8acea9493a37a7e00",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/a86074f56ddb473ea793eec1e5351eec.json": "f2fd1e1ea77574403c34b55314dbe4d232d72be04e9111d7b97f20daad6b7376",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/bafb2c5304564756874535f05cd25d34.json": "c37418574398031ce888cf2670299df8e9907a5cb5cdc0a0d94c325856971902",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/c717a1da7b1d449ba8a6350de9fee7f1.json": "ab88d9f20fa2dcb868190532d800160152e459270a577dc79e24b33568a1f462",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/cf857a83d13542a297e455d46c98dc9d.json": "82f5249550e4975004769e2db01134cb6bd8efdeb7a496611eb515b89bae032d",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/d653c9fb96e94101b9abb575b0ea8ce9.json": "9d77fd42e53a188c4e2e301a43aaa12bd490efbd591baecaec72a3cdf0628327",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/e9c7e53d361446c1a8c2101625ab07dc.json": "b834602f1a199bb656939bd45a46158e8f785094305fc06275779164b80344c6",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/f12a2bc828464aefab345b10c4fd22ba.json": "ae30040c2aa985bfac34d542169fa988da4ee2fb82888696b825d8de276a2b4d",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/games/f88b79ca2338404eb1729586e1f95b70.json": "3cf2f781c30db5ee3956c826a2c1a779ff3eab12e37034de05e2f095b4ed87f5",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/greedy.log": "cb23bb9917c354a5730f72190d32f275790296a6c6b8d737c38f1cc22544923d",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/mcts-2s.log": "8b8f2ee7a8efeb7d13a4489803c5b39e3a86328b858d4ea42722ca08dd9b22ff",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/mcts-64.log": "c8e1922bf1c321db829f2281cf4e3ae4fdc33dd9766f736b3c6f993b0b0dba85",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/run-config.json": "88260ea2a5101bd11b4a0bdfa8975df11cd6429ee26aab5a25a338361c37fc2f",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/summary.json": "940f30658b254cdc528dd9d67175f4b401892af0f44c18d96cc7b193a1413597",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/tournaments/16e61a7f92dc4447b00f0d5524a700af.json": "93f05bff4519e5cfcf9b8cdd160324986ed307a3ec8a1f692689cc239c4783a4",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/tournaments/1db1fa595e1c4e4295886880846bf072.json": "302bcab15abafb359e5fd3b559aa36d87498c784b7a1dd0023a38a1019cc90c8",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/tournaments/6cb30bce672d428294720216a1fe6651.json": "b74f8d747bb0056162aa59af75b87a3607bc60c50a65ea43b2c19585337560c8",
+    "docs/experiments/2026-12-13-mcts-2s-gauntlet/tournaments/6db88f48f1914c0fb1d5746775b78ef9.json": "2255c431443300b6834a4d17472f10a3692553243f3f1475871729cab7f520ec",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/alphabeta.log": "9836a450d86e1dd4b04c3f81a6060d53eb9058740a2f9dd48bfcdf8762d3b5a3",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/enhanced.log": "8ee6dd9104bbc2f78d81cbb4ffebf0a9d6b000c823568efee348f6438b18558c",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/09c8dee6ca7c4b4881880236cd596b2c.json": "9df0ff27e82f7cb96525aa15544fecc92644e01184d211fc2d537545086dc6fa",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/0abe421c2c1c4c0e8b78eebd7162717e.json": "8aee260d89effe8d6b1344e51e2f267b4cd2aa3703b3617e208417375438c16d",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/28397413a32f47299a83012d68eb6be6.json": "fb04d2cd639f8d4977a11f48ab2ec3a7ec7df4362dd72e24d4f3437c3c9ee0d4",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/2a501d1732cf4ea886d45b962b845ad4.json": "7aa5bdff3b1529f9bb489cd0121f8be32f87a068f9c36731cdc5f9ae8770efc9",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/2b7fa5fbcf814ceea87baf8246fe5a08.json": "ac7911076db28f95b094536260106786ab3d8054f6def5ee8dcdf528b70c52df",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/2dfdd774da254167bc9807419aa7e80a.json": "2ee0966967569045e69f007948c27e549d554e621c952fa24983bd421f422f31",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/3785e825734743fba510b53ca26055e7.json": "6749c49fd125935c72baef807016666a396957d94800c985af2f2c1eb299e6f7",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/3923c40d2e874415a592dfe7568d95ab.json": "4c57520c85db7a8a8b76626b82f8c34e1bc5a7dbaaadc85d887d185a2cdf4330",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/41f274ecf935425ebe35a5728b2242fb.json": "5a3e02352204db52c56ae2bfb21c153f99bc564f820460d3e1b9b60ff5d67d10",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/55a67e0e5ed143b98fa1363901a5260a.json": "319d08733d480eeac102027fa86f11df491d1a124d54d10f98d6cc14d6597bde",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/5b1309533e764e33b7370dcfc4e58a4a.json": "d7ef84e64f4fea3bde80ed82544ec41432357dd705fef1d61e5e54bd70c4254d",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/62917134aa084d39a8fb9118c0ff1b1d.json": "9c2456e480ffe3da47e91334304f9c1bae69f772a2de232adbf8480e0c4c44dc",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/68ccf91b628d481ca68f6771d932475d.json": "d974e3a61eee2b32af08cdd08240a8984959dab9bc985551f2e273cf7f8a65e8",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/773eac7ac615445fa1f416d4236ade87.json": "6b468c74ff206ed7df2243e2cf50ec6573557990da55cb513db475beba79976f",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/7adf07bd9e114ac58c91f2af615bb984.json": "099b4595105bc3d6a2fc372f17cd5a8085a13ee44f51047acbeb566241db7a9a",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/91487e2f027048f08c7a01917b79848c.json": "d48cfef3d68a9320b6b14baddf7dd5e7cb11cef5b082faa108de190f5ff48ae6",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/bde99d69b1ac4e9981a6ffe6f340fe3a.json": "f5697d23f602822ef14374d07aef2967221e05c8d8bbe266bd7b6ff8a36d6ba0",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/c118e6984aab40138d4581e35463da96.json": "ddd459b4f957adc7aa67cc6f68344107d43789d1976a5cb5969d64f9ddcbfeda",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/d81c1f1f461d4383921fddd894d6aa75.json": "46d80971d0d17f884f1db035aca3f6f5af4dba5bff3cad3064ffb31b00ef2014",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/da2ef5e3d1f940c68be6dbaacf741267.json": "b218beec9c8dd971405e2d4a6c70a8423aceb83604e2cec47916b32fb8918456",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/e045bc04436147c1a415eb094467d568.json": "e1c380cb5e42444b32bbae610738a9fe6dd8ffa792614dfd1c396ec8deac4efb",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/e4c418ab0c064efebe2f29bea02cbc68.json": "81e54400d48aa8f15dbb40838ee4d48a63c172aec3bcf498825668a891b4980e",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/f6aa400021c54723b26d759a0dccbd5e.json": "8684ec55c22ca34e68b97d46ace83ce061d4f1d70ce7d65896119408ccccdf87",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/games/fb15320a83804a49993993cde43f9739.json": "4c68e28fa2d8eef7af192a8e3006f2dbdc7897c90796a99caea78f41bb3e0a0c",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/greedy.log": "77aa9680d1ac0ed86663ddd424702e31b2ee20a71561aa92d2e7cfaac4d57dcb",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/mcts-base.log": "1d4de637a3688d87cd52f7d406d3d9e37d86a54b49e5daa9509de8a711852f21",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/mcts-heur.log": "5d27393e623eff5446b5ab45008c36858aa989999171c9a12495675fc95c6e10",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/run-config.json": "58756c39464d530920c18aae115d51756cd99c6a4b987d1b0526ebcd2893951d",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/summary.json": "65fb7f4f3d6877a2ca3f12e67d1e57d8bbf404b6d6f4d8423eca753d2f8e0190",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/tournaments/11ae0fa70ada4774a46b3d76d0637b9d.json": "497d4ce2aec3a985c7c410c09ec0a15a6f7daf94b856d43d5802490a164674c5",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/tournaments/1bf50718e67f45b8aba163f1425106e3.json": "670550f597f7182e2772e7916089965913a28ff9057cc06f9c964cf38956d02b",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/tournaments/a8687f1cdfbc4ba0b9bda26a8d8414fe.json": "d53998a018e81cd88ca50f9648c5615d968da530b35367437507833071609d8f",
+    "docs/experiments/2026-12-13-mcts-heuristic-gauntlet/tournaments/af57b36786674202ad8b318f4e128b22.json": "1f5aea41ad75be4cb73f1a61a307ce1d73db4f1cef023cbe38d5c89809bf2dde",
+    "docs/博弈算法源码审计与优化方案.md": "33a906ded7e131f97b87578c828b4d910914324c716f17126a9f0a454e97683d",
+    "docs/实验数据与环境溯源.md": "1460b764427060fcfaa1cf95409a1d42afd6f2c968afdc39c3f3819d01683287",
+    "docs/课程报告-初稿.md": "80e4e09c367532226aaa04c94c916e4c3118e4c9cb3d8e1e3cd777cfc2dcce50",
+    "gomoku/__init__.py": "698f9f910c38a02d7b150139d61cfe6a6234ef081d2f07de3428bbd58ff225d4",
+    "gomoku/__main__.py": "ff35373a8088184b4084579864faf415a7162a7402ffa2536d05a273ee556088",
+    "gomoku/arena.py": "b1b5ba1f562bddcedde4eea48fca8fa4a706c1744093dc6f48ea284405de0f11",
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/bots/__init__.py": "5d7ef3f5325b454b554ecd93d5efdd541821b9ed92b70180dfb4615016161a08",
+    "gomoku/bots/__main__.py": "a7f51ed1a67038c8b5539eaa3daacbcb98f024a29b17b2cdbd2047470ab17416",
+    "gomoku/bots/alphabeta.py": "750539c89c4504e7da95d27bf616c1f78dbf3a5761b8febf6219d7ad5bc8c7a6",
+    "gomoku/bots/client.py": "9ecbf4a68c1e9c4cad0f8b1cd008c310dbe9a37da82b6978829d1a65e4b99c06",
+    "gomoku/bots/common.py": "7bf6f0eafc259e77cfdb440010e2eeb42ba9a9f1b054e8fa2cdd4a71cbcb4281",
+    "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+    "gomoku/bots/greedy.py": "ecdbb8ae43e62963639db92ff1ec7726d4fcdb74e1dbf95b38c67196c3ed24c8",
+    "gomoku/bots/mcts.py": "3bf7f6ad8b0591c2a65c595de0b958bb976c2332d6accddec077c3486950d396",
+    "gomoku/bots/vcf.py": "7af10e1fe8fb89a1a3df70c5a4822a5f31c43d525061f9865eb76d0664e7192d",
+    "gomoku/protocol.py": "60afa89dd496a7ec9c780ef3a653de72f14468f535af5ab7e43a349e42fa15e7",
+    "gomoku/service.py": "9d533464e3e7c73e1d019cf99fe7f9e442b16b3b8ebd7f00360c0ace74c25018",
+    "gomoku/static/analysis.mjs": "3722366e924231b7b3a3526cf5ad76fd6b2b31f5d7cb7c0c2f9a7e8b4c70ebd6",
+    "gomoku/static/app.js": "2b4f5f60a31364ddfce8a98aaf3ce8967e98bfe88d4ca9700dae90d3e2d1e92b",
+    "gomoku/static/board.mjs": "d9f29e8720bc8f88bde00027496d7b6ce1952969d8cbf503bd8b35490d2d733c",
+    "gomoku/static/case23.json": "3568f844634c63035080f585a9419141e3cc6f7b6c53195092165cf6738ec1be",
+    "gomoku/static/decision.mjs": "a728fadfbfaa13ebd33da7d69206285a4329ea527e9f6e66a239f51ea8968ce4",
+    "gomoku/static/index.html": "ee1aa24cbcbfd1acda2bcd092052c8e4dccadffdfa5cff9f22162a2d4a32116a",
+    "gomoku/static/lab.css": "12a8e586ab5542de0f4fe41f096de160002c9805fd4b56aa697a096020f0ae71",
+    "gomoku/static/lab.html": "040a8c7d5199b8a33a1066cf859c812f1acc767df13d1c9c6a69b7b9fcae9a34",
+    "gomoku/static/lab.mjs": "20072e811558e17965a97a2ed44da42c8463ec3ae304bef4cfad4b45b3004238",
+    "gomoku/static/replay.mjs": "2fbe1f3e2f1753f14585d257ec4c9b862dd935f36eabfea70c2bd0313d96b93c",
+    "gomoku/static/spectator.mjs": "b720da86a31ad63ae619ac6149758b9a5110808db4217687198298824aed20c0",
+    "gomoku/static/styles.css": "e7658f45817e3595e0e72ac535d95653bb2b0f5a8a045c66e72d69e32ebd015b",
+    "gomoku/web.py": "5d834fadb548e5237dba2731ce9bf0b6b6f6477d7737bd9c86d67f7f0c487fa1",
+    "requirements.txt": "1ccbaab56296e44180c24abab3c87decf4069493d52b3d4f89107f14451029aa",
+    "scripts/ablation.py": "1808b5658f64e30d97620c1cb5baa5e57c6f17bce1e3d7ab858eb5301e7c795b",
+    "scripts/benchmark_cpp.py": "a462c31b66f329876e470827d22765360d441d2b425cb98d26cd7d4f6bb2693f",
+    "scripts/build_cpp.py": "ce024708d338c95dea4dd04fb76d37faf20bb5c36495d23c2ec3157d5822926f",
+    "scripts/elo.py": "d03121829003034c3a0bdfa29be338a7375a6e6d5d54c8ff954d8395c62464d6",
+    "scripts/match_runner.py": "e430b5cf5d5e89f176a6a4cb5c1036e08ad1bceb264dbf82ac81e7bfd4a0f94b",
+    "start-gomoku.cmd": "4e23b194e076560242761a9f48955d6892e29d8f9f8e46379d606903f95d877d",
+    "tests/test_arena.py": "d2dae06ff34eb953cfc140314c4c89ceb7327a6ae0774162687f1c8fb462cda6",
+    "tests/test_bots.py": "4915e7a3b7daac9e580e48f712a9bb6e052a0ed40beb357aa0ce9e3e1882bc2e",
+    "tests/test_core.py": "0dbc77df7eb264cc29b0c3c9ba01c8019cc9d532f626aa910139146b2abbdb3b",
+    "tests/test_cpp_engine.py": "451fed8261a9013ace4c615ace537be51fbb1529dad593084c9badf555904500",
+    "tests/test_integration.py": "df962c09a9c20d11e2df9fcb13de2784d5061b57836519158433fcaa5de822dd",
+    "tests/test_observation.py": "0910c8f6c41b4661e2a34bab8ab21f74caa5a38fd2deafcc72c6c20c5f6eab2b",
+    "tests/test_replay.mjs": "cc605f0b34f170a0195127cbce53d0887fa1c657a9ef48baa627675e66993e25",
+    "tests/test_scripts.py": "51dd7a8e0af7a37286417b00909b8ee8add43bcefb73a67ab5da3b3e7d5b2f9a",
+    "tests/test_service.py": "b23f837273148051a2cade154c64f89e19c029e4e15eebf5638415ce9aa74dc4",
+    "tests/test_vcf.py": "e542da45bc462910496156fee867770e2d6ac8333cd59da6d27bc92d58322b7e"
+  }
+}

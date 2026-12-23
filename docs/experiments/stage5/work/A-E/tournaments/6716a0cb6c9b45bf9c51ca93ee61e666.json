@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "tournament_id": "6716a0cb6c9b45bf9c51ca93ee61e666",
+  "created_at": "2026-12-16T11:56:07.682466+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 501241,
+  "players": [
+    {
+      "player_id": "d70af5fa923147bbb88f73bdf04bb49d",
+      "name": "A",
+      "algo_tag": "alphabeta",
+      "version": "1.2",
+      "config": {
+        "profile": "baseline",
+        "depth": 3,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full"
+      }
+    },
+    {
+      "player_id": "689afbe81d3a4935a8901669f88f0599",
+      "name": "E",
+      "algo_tag": "enhanced",
+      "version": "1.2",
+      "config": {
+        "profile": "baseline",
+        "depth": 5,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full"
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "work5",
+      "name": "work5",
+      "move_count": 6,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 9
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 5,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "2e2d97bde28843e388e02db5c7ad72cd",
+      "tournament_id": "6716a0cb6c9b45bf9c51ca93ee61e666",
+      "sequence": 1,
+      "opening_id": "work5",
+      "black_id": "d70af5fa923147bbb88f73bdf04bb49d",
+      "white_id": "689afbe81d3a4935a8901669f88f0599",
+      "seeds": {
+        "d70af5fa923147bbb88f73bdf04bb49d": 501241,
+        "689afbe81d3a4935a8901669f88f0599": 501242
+      }
+    },
+    {
+      "game_id": "4b1009a3a93c439eaa49c55b0368c786",
+      "tournament_id": "6716a0cb6c9b45bf9c51ca93ee61e666",
+      "sequence": 2,
+      "opening_id": "work5",
+      "black_id": "689afbe81d3a4935a8901669f88f0599",
+      "white_id": "d70af5fa923147bbb88f73bdf04bb49d",
+      "seeds": {
+        "d70af5fa923147bbb88f73bdf04bb49d": 501241,
+        "689afbe81d3a4935a8901669f88f0599": 501242
+      }
+    }
+  ],
+  "name": "双循环赛 · 61e666"
+}

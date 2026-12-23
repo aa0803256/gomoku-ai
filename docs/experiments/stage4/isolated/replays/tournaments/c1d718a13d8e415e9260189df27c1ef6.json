@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "tournament_id": "c1d718a13d8e415e9260189df27c1ef6",
+  "kind": "human",
+  "name": "正确性时限验证",
+  "created_at": "2026-12-16T11:22:51.943118+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 50,
+  "base_seed": 113,
+  "players": [
+    {
+      "name": "M8-full",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "player_id": "1b27dcffd8c44c1aa86abba6fd3b8cf3",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false
+      }
+    },
+    {
+      "player_id": "3351b72a9bf14abbaebda9e2f89e87c8",
+      "name": "验证方（收到一手后认输）",
+      "algo_tag": "human",
+      "version": "1"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "game23-28",
+      "name": "game23-28",
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 9
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 8
+        },
+        {
+          "x": 11,
+          "y": 8
+        },
+        {
+          "x": 6,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 3
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 11,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 10
+        },
+        {
+          "x": 10,
+          "y": 10
+        },
+        {
+          "x": 11,
+          "y": 11
+        },
+        {
+          "x": 10,
+          "y": 9
+        },
+        {
+          "x": 9,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 3
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "tournament_id": "c1d718a13d8e415e9260189df27c1ef6",
+      "game_id": "71e0c4f0d3df407da07148f002c85408",
+      "sequence": 1,
+      "opening_id": "game23-28",
+      "human_id": "3351b72a9bf14abbaebda9e2f89e87c8",
+      "black_id": "3351b72a9bf14abbaebda9e2f89e87c8",
+      "white_id": "1b27dcffd8c44c1aa86abba6fd3b8cf3",
+      "seeds": {
+        "1b27dcffd8c44c1aa86abba6fd3b8cf3": 113
+      },
+      "black": {
+        "player_id": "3351b72a9bf14abbaebda9e2f89e87c8",
+        "name": "验证方（收到一手后认输）",
+        "algo_tag": "human",
+        "version": "1"
+      },
+      "white": {
+        "name": "M8-full",
+        "algo_tag": "mcts",
+        "version": "1.2",
+        "player_id": "1b27dcffd8c44c1aa86abba6fd3b8cf3",
+        "config": {
+          "profile": "correctness",
+          "depth": null,
+          "simulations": null,
+          "ordering": "jump",
+          "rollout": "heuristic",
+          "vcf": true,
+          "pvs": false,
+          "candidate_policy": "protected",
+          "candidate_radius": 2,
+          "candidate_limit": 12,
+          "reserve_limit": 8,
+          "composite_scoring": false,
+          "reply_check": false,
+          "telemetry": "full",
+          "candidate_scope": "root",
+          "expansion": "random",
+          "rollout_plies": 12,
+          "rollout_sample": 6,
+          "rollout_cutoff": "static",
+          "vcf_attacks": 5,
+          "vcf_ms": 100,
+          "root_proof": false
+        }
+      }
+    }
+  ]
+}

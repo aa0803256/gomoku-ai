@@ -1,0 +1,53 @@
+[
+  {
+    "moves": [
+      "H8",
+      "G7",
+      "H7",
+      "I8",
+      "G9",
+      "F8",
+      "I9",
+      "H9"
+    ],
+    "lastFour": [
+      "G9",
+      "F8",
+      "I9",
+      "H9"
+    ],
+    "winningLine": [],
+    "state": "black_to_move"
+  },
+  {
+    "moves": [
+      "H8",
+      "G7",
+      "H7",
+      "F8",
+      "G9",
+      "I8",
+      "I9",
+      "G8",
+      "H9",
+      "J9",
+      "H6",
+      "H5",
+      "H10"
+    ],
+    "lastFour": [
+      "J9",
+      "H6",
+      "H5",
+      "H10"
+    ],
+    "winningLine": [
+      "H6",
+      "H7",
+      "H8",
+      "H9",
+      "H10"
+    ],
+    "state": "black_win"
+  }
+]

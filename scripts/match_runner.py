@@ -18,7 +18,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from gomoku.board import Board  # noqa: E402
-from gomoku.bots import ALGORITHMS  # noqa: E402
+from gomoku.bots import ALGORITHMS, CANDIDATE_POLICIES, PROFILES  # noqa: E402
 from scripts.elo import summarize_games  # noqa: E402
 
 
@@ -28,12 +28,16 @@ TRACKED_FILES = (
     "gomoku/service.py",
     "gomoku/protocol.py",
     "gomoku/bots/__init__.py",
+    "gomoku/bots/__main__.py",
     "gomoku/bots/client.py",
+    "gomoku/bots/candidates.py",
     "gomoku/bots/common.py",
     "gomoku/bots/greedy.py",
     "gomoku/bots/mcts.py",
     "gomoku/bots/alphabeta.py",
     "gomoku/bots/cpp_engine.py",
+    "gomoku/bots/tactics.py",
+    "gomoku/bots/guard.py",
     "gomoku/bots/vcf.py",
     "cpp/gomoku_engine.cpp",
 )
@@ -80,7 +84,52 @@ def parse_bot_spec(spec):
             cli_args.append("--pvs")
         elif flag not in ("0", "false", "no", "off"):
             raise ValueError(f"无效的 pvs 开关：{options['pvs']}")
-    unknown = set(options) - {"depth", "simulations", "vcf", "ordering", "rollout", "pvs"}
+    if "profile" in options:
+        profile = options["profile"]
+        if profile not in PROFILES or profile != "baseline" and algo == "cpp_enhanced":
+            raise ValueError(f"选手 {algo} 不支持配置 {profile}")
+        cli_args.extend(["--profile", profile])
+    if "candidate_policy" in options:
+        policy = options["candidate_policy"]
+        if policy not in CANDIDATE_POLICIES:
+            raise ValueError(f"无效的候选策略：{policy}")
+        cli_args.extend(["--candidate-policy", policy])
+    if "telemetry" in options:
+        if options["telemetry"] not in ("off", "basic", "full"):
+            raise ValueError(f"无效的遥测配置：{options['telemetry']}")
+        cli_args.extend(["--telemetry", options["telemetry"]])
+    for key in ("candidate_radius", "candidate_limit", "reserve_limit", "rollout_plies",
+                "rollout_sample", "vcf_attacks", "vcf_ms"):
+        if key in options:
+            cli_args.extend(["--" + key.replace("_", "-"), str(int(options[key]))])
+    for key in ("composite_scoring", "reply_check"):
+        if key in options:
+            switch = "--" + key.replace("_", "-")
+            if options[key].lower() in ("1", "true", "yes", "on"):
+                cli_args.append(switch)
+            elif options[key].lower() in ("0", "false", "no", "off"):
+                cli_args.append("--no-" + switch[2:])
+            else:
+                raise ValueError(f"无效的 {key} 开关：{options[key]}")
+    for key in ("candidate_scope", "expansion", "rollout_cutoff", "guard"):
+        if key in options:
+            cli_args.extend(["--" + key.replace("_", "-"), options[key]])
+    if "root_proof" in options:
+        if options["root_proof"].lower() in ("1", "true", "yes", "on"):
+            cli_args.append("--root-proof")
+        elif options["root_proof"].lower() not in ("0", "false", "no", "off"):
+            raise ValueError(f"无效 root_proof：{options['root_proof']}")
+    for key in ("fast_order", "adaptive", "opponent_vcf"):
+        if key in options:
+            if options[key] in ("1","true"):
+                cli_args.append("--"+key.replace("_","-"))
+            elif options[key] not in ("0","false"):
+                raise ValueError(key)
+    unknown = set(options) - {"guard","fast_order","adaptive","opponent_vcf","depth", "simulations", "vcf", "ordering", "rollout", "pvs", "profile",
+                              "candidate_policy", "candidate_radius", "candidate_limit", "reserve_limit",
+                              "composite_scoring", "reply_check", "telemetry", "candidate_scope",
+                              "expansion", "rollout_plies", "rollout_sample", "rollout_cutoff",
+                              "vcf_attacks", "vcf_ms", "root_proof"}
     if unknown:
         raise ValueError(f"不支持的选手参数：{', '.join(sorted(unknown))}")
     return {"name": name, "algo": algo, "options": options, "cli_args": cli_args}
@@ -177,6 +226,7 @@ async def run_match(args):
     if len(set(bot_names)) != len(bot_names):
         raise SystemExit("选手名称必须唯一")
 
+    custom_openings = json.loads(args.opening_file.read_text("utf8")) if args.opening_file else {}
     opening_ids = [item.strip() for item in args.openings.split(",") if item.strip()]
     pairings = build_pairings(bot_names, args.mode, args.target)
     commit, dirty = _git_state(PROJECT_ROOT, args.allow_dirty)
@@ -194,6 +244,7 @@ async def run_match(args):
         "time_limit_ms": args.timeout_ms,
         "base_seed": args.seed,
         "openings": opening_ids,
+        "custom_openings": custom_openings,
         "pairings": pairings,
         "bots": {b["name"]: b["cli_args"] for b in bots_cfg},
     }
@@ -205,6 +256,14 @@ async def run_match(args):
     listener = await arena.listen("127.0.0.1", 0)
     port = listener.sockets[0].getsockname()[1]
     service = TournamentService(arena, output)
+    for opening_id, moves in custom_openings.items():
+        if opening_id in service._openings:
+            raise ValueError(f"开局 ID 与内置配置冲突：{opening_id}")
+        Board.from_opening(moves)
+        service._openings[opening_id] = {
+            "opening_id": opening_id, "name": opening_id,
+            "move_count": len(moves), "initial_moves": moves,
+        }
     openings_by_id = {o["opening_id"]: o for o in service.openings()}
     for oid in opening_ids:
         if oid not in openings_by_id:
@@ -360,6 +419,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="五子棋多进程真实 TCP 自动化对局与统计脚本")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--openings", default="empty,balanced,diagonal")
+    parser.add_argument("--opening-file", type=Path, help="自定义开局 JSON，键为 ID，值为走子数组")
     parser.add_argument("--timeout-ms", type=int, default=2000)
     parser.add_argument("--seed", type=int, default=41)
     parser.add_argument("--mode", choices=("round-robin", "gauntlet"), default="round-robin")

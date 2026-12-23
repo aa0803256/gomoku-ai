@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "tournament_id": "00fbec652f00415f95db99927259a2b0",
+  "kind": "human",
+  "name": "第五阶段验收 · ab-depth",
+  "created_at": "2026-12-16T11:54:43.332878+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 600,
+  "base_seed": 72431,
+  "players": [
+    {
+      "name": "E",
+      "algo_tag": "enhanced",
+      "version": "1.2",
+      "player_id": "9a19b4c0d0d642d38c0f1de7f2b4f0ea",
+      "config": {
+        "profile": "baseline",
+        "depth": 5,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full"
+      }
+    },
+    {
+      "player_id": "4162491d023049778f4457a61c0bc577",
+      "name": "验证方（收到一手后认输）",
+      "algo_tag": "human",
+      "version": "1"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "midgame",
+      "name": "midgame",
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 3,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "tournament_id": "00fbec652f00415f95db99927259a2b0",
+      "game_id": "3cc33ff90d58494281e41b7da90d1575",
+      "sequence": 1,
+      "opening_id": "midgame",
+      "human_id": "4162491d023049778f4457a61c0bc577",
+      "black_id": "9a19b4c0d0d642d38c0f1de7f2b4f0ea",
+      "white_id": "4162491d023049778f4457a61c0bc577",
+      "seeds": {
+        "9a19b4c0d0d642d38c0f1de7f2b4f0ea": 72431
+      },
+      "black": {
+        "name": "E",
+        "algo_tag": "enhanced",
+        "version": "1.2",
+        "player_id": "9a19b4c0d0d642d38c0f1de7f2b4f0ea",
+        "config": {
+          "profile": "baseline",
+          "depth": 5,
+          "simulations": null,
+          "ordering": "contiguous",
+          "rollout": null,
+          "vcf": false,
+          "pvs": false,
+          "candidate_policy": "ranked",
+          "candidate_radius": 2,
+          "candidate_limit": 12,
+          "reserve_limit": 0,
+          "composite_scoring": false,
+          "reply_check": false,
+          "telemetry": "full"
+        }
+      },
+      "white": {
+        "player_id": "4162491d023049778f4457a61c0bc577",
+        "name": "验证方（收到一手后认输）",
+        "algo_tag": "human",
+        "version": "1"
+      }
+    }
+  ]
+}

@@ -19,13 +19,18 @@ def move_order(move):
 
 POINTS = tuple((x, y) for y in range(SIZE) for x in range(SIZE))
 CENTER_FIRST = tuple(sorted(POINTS, key=move_order))
-NEIGHBORS = {
-    (x, y): tuple((nx, ny)
-                  for ny in range(max(0, y - 2), min(SIZE, y + 3))
-                  for nx in range(max(0, x - 2), min(SIZE, x + 3))
-                  if (nx, ny) != (x, y))
-    for x, y in POINTS
-}
+def _neighbors(radius):
+    return {
+        (x, y): tuple((nx, ny)
+                      for ny in range(max(0, y - radius), min(SIZE, y + radius + 1))
+                      for nx in range(max(0, x - radius), min(SIZE, x + radius + 1))
+                      if (nx, ny) != (x, y))
+        for x, y in POINTS
+    }
+
+
+NEIGHBORS_BY_RADIUS = {radius: _neighbors(radius) for radius in (1, 2, 3)}
+NEIGHBORS = NEIGHBORS_BY_RADIUS[2]
 
 
 class SearchExpired(Exception):
@@ -42,6 +47,14 @@ class MoveDecision:
     score: int | None = None
     tt_hits: int | None = None
     vcf: int | None = None
+    analysis: dict | None = None
+    tactic: str | None = None
+    reason: str | None = None
+    rollout_stats: dict | None = None
+    candidates: dict | None = None
+    mcts_trace: dict | None = None
+    guard: dict | None = None
+    vcf_probe: dict | None = None
 
     def telemetry(self):
         metrics = {
@@ -50,6 +63,13 @@ class MoveDecision:
             "simulations": self.simulations,
             "tt_hits": self.tt_hits,
             "vcf": self.vcf,
+            "analysis": self.analysis,
+            "tactical": {"state": self.tactic, "reason": self.reason} if self.tactic else None,
+            "rollout_stats": self.rollout_stats,
+            "candidates": self.candidates,
+            "mcts_trace": self.mcts_trace,
+            "guard": self.guard,
+            "vcf_probe": self.vcf_probe,
         }
         return {name: value for name, value in metrics.items() if value is not None}
 
@@ -64,18 +84,19 @@ def fallback_move(board):
     return next(((x, y) for x, y in CENTER_FIRST if cells[y][x] == 0), None)
 
 
-def nearby_moves(board, deadline):
+def nearby_moves(board, deadline, *, radius=2):
     if board.empty_count == 0:
         return set()
     if board.empty_count == SIZE * SIZE:
         return {(CENTER, CENTER)}
     cells = board.cells
+    neighbors = NEIGHBORS_BY_RADIUS[radius]
     points = set()
     for y, row in enumerate(cells):
         check_deadline(deadline)
         for x, stone in enumerate(row):
             if stone:
-                points.update((nx, ny) for nx, ny in NEIGHBORS[x, y] if cells[ny][nx] == 0)
+                points.update((nx, ny) for nx, ny in neighbors[x, y] if cells[ny][nx] == 0)
     return points
 
 
@@ -134,17 +155,21 @@ def patterns_at(cells, x, y, color, *, jump=False):
     return score
 
 
-def ranked_moves(board, color, deadline, limit=CANDIDATE_LIMIT, *, jump=False):
+def ranked_moves(board, color, deadline, limit=CANDIDATE_LIMIT, *, jump=False, scores=None, radius=2):
     wins, blocks, ordinary = [], [], []
     opponent = 3 - color
-    for x, y in nearby_moves(board, deadline):
+    for x, y in nearby_moves(board, deadline, radius=radius):
         check_deadline(deadline)
         move = x, y
         attack = patterns_at(board.cells, x, y, color, jump=jump)
         if attack == WIN_SCORE:
+            if scores is not None:
+                scores[move] = (attack, -1)
             wins.append(move)
             continue
         defense = patterns_at(board.cells, x, y, opponent, jump=jump)
+        if scores is not None:
+            scores[move] = (attack, defense)
         if defense == WIN_SCORE:
             blocks.append(move)
         else:

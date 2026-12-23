@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>五子棋赛事控制台</title>
-  <link rel="stylesheet" href="/static/styles.css">
-  <script type="module" src="/static/app.js"></script>
+  <link rel="stylesheet" href="/static/styles.css?v=20261216-1">
+  <script type="module" src="/static/app.js?v=20261216-4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -16,7 +16,8 @@
         <span class="brand-mark" aria-hidden="true"></span><span>五子棋赛事</span>
       </a>
       <nav class="main-nav" aria-label="页面导航">
-        <a href="#arena">对局</a>
+        <a href="#arena">竞技场</a>
+        <a href="/static/lab.html">复盘实验室</a>
         <a href="#schedule">赛程</a>
         <a href="#standings">成绩</a>
       </nav>
@@ -45,7 +46,7 @@
           </div>
           <span id="board-mode" class="mode">实况</span>
           <button id="toggle-numbers" class="button button-secondary button-compact" type="button" aria-pressed="false">显示手数</button>
-          <button id="back-live" class="button button-secondary" type="button" hidden>返回实况</button>
+          <a id="current-lab" class="button button-secondary" target="_blank" rel="noopener" hidden>复盘本局 ↗</a>
         </div>
         <div class="arena-body">
           <div class="versus" aria-label="当前对局选手">
@@ -61,6 +62,19 @@
             </div>
           </div>
 
+          <div id="spectator" class="replay-buttons" role="group" aria-label="观战控制">
+            <strong>观战</strong>
+            <select id="pace" class="history-select" aria-label="观战模式">
+              <option value="0">实时</option><option value="750" selected>普通观战</option><option value="2500">慢速分析</option>
+            </select>
+            <select id="rate" class="history-select" aria-label="观战速度">
+              <option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option>
+            </select>
+            <button id="pause-live" class="button button-secondary">暂停</button>
+            <button id="step-live" class="button button-secondary">单步</button>
+            <span class="hint" id="backlog"></span>
+          </div>
+          <div id="search-progress" class="hint" aria-live="off" hidden></div>
           <div class="board-frame">
             <canvas id="board" width="600" height="600" role="img" aria-label="15 × 15 空棋盘"></canvas>
           </div>
@@ -72,28 +86,6 @@
           </div>
           <div id="move-telemetry" class="telemetry-strip" aria-label="本手搜索遥测" hidden></div>
           <p id="move-message" class="feedback" role="status" hidden></p>
-          <div id="replay-controls" class="replay-controls" hidden>
-            <label class="timeline" for="replay-slider">
-              <span>回放进度</span>
-              <input id="replay-slider" type="range" min="0" max="0" value="0" step="1">
-              <output id="replay-progress" for="replay-slider">0 / 0</output>
-            </label>
-            <div class="replay-buttons" role="group" aria-label="回放导航">
-              <button id="replay-play" class="button button-secondary" type="button">播放</button>
-              <label>速度
-                <select id="replay-speed" class="history-select">
-                  <option value="0.5">0.5×</option>
-                  <option value="1" selected>1×</option>
-                  <option value="2">2×</option>
-                  <option value="4">4×</option>
-                </select>
-              </label>
-              <button id="replay-first" class="button button-secondary" type="button">开局</button>
-              <button id="replay-prev" class="button button-secondary" type="button">上一步</button>
-              <button id="replay-next" class="button button-secondary" type="button">下一步</button>
-              <button id="replay-last" class="button button-secondary" type="button">终局</button>
-            </div>
-          </div>
           <div class="save-notice" id="save-notice" hidden>
             <p id="save-error" class="feedback" role="status"></p>
             <button id="retry-save" class="button button-secondary" type="button">重试保存</button>
@@ -101,7 +93,7 @@
         </div>
       </section>
 
-      <section class="panel settings" aria-labelledby="settings-title">
+      <section id="settings" class="panel settings" aria-labelledby="settings-title">
         <div class="panel-header">
           <div><h2 id="settings-title">赛事设置</h2><p id="tournament-status">尚未发起赛事</p></div>
         </div>
@@ -158,6 +150,10 @@
               <option value="">当前赛事</option>
             </select>
           </div>
+        </div>
+        <div class="replay-buttons">
+          <button class="button button-secondary" id="remove-one">移除此赛事</button>
+          <button class="button button-secondary" id="remove-all">重置本地历史</button>
         </div>
         <p id="history-message" class="feedback history-feedback" role="status" hidden></p>
         <div class="table-wrapper" id="fixture-table" hidden>

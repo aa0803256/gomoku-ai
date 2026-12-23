@@ -1,0 +1,138 @@
+[
+  {
+    "case": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "group": "M4",
+    "cap": null,
+    "budget_ms": 250,
+    "experimental": false,
+    "ms": 246.3249,
+    "proof": null,
+    "move": [
+      5,
+      11
+    ],
+    "completed": 23515,
+    "tree_nodes_in_returned_paths": 94052,
+    "distinct_expanded_nodes": 10,
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 23505,
+    "rollout_calls": 6,
+    "finished_rollout_plies": 0,
+    "outcomes": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 23509
+    },
+    "committed": {
+      "terminal_win": 23509,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "case": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "group": "M4",
+    "cap": null,
+    "budget_ms": 250,
+    "experimental": true,
+    "ms": 250.6968,
+    "proof": null,
+    "move": [
+      5,
+      11
+    ],
+    "completed": 24065,
+    "tree_nodes_in_returned_paths": 96252,
+    "distinct_expanded_nodes": 10,
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 24055,
+    "rollout_calls": 6,
+    "finished_rollout_plies": 0,
+    "outcomes": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 24059
+    },
+    "committed": {
+      "terminal_win": 24059,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "case": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "group": "M4",
+    "cap": null,
+    "budget_ms": 250,
+    "experimental": false,
+    "ms": 249.7891,
+    "proof": null,
+    "move": [
+      5,
+      9
+    ],
+    "completed": 23732,
+    "tree_nodes_in_returned_paths": 94920,
+    "distinct_expanded_nodes": 10,
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 23722,
+    "rollout_calls": 6,
+    "finished_rollout_plies": 0,
+    "outcomes": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 23726
+    },
+    "committed": {
+      "terminal_win": 23726,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "case": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "group": "M4",
+    "cap": null,
+    "budget_ms": 250,
+    "experimental": true,
+    "ms": 249.8567,
+    "proof": null,
+    "move": [
+      5,
+      9
+    ],
+    "completed": 22290,
+    "tree_nodes_in_returned_paths": 89152,
+    "distinct_expanded_nodes": 10,
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 22280,
+    "rollout_calls": 6,
+    "finished_rollout_plies": 0,
+    "outcomes": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 22284
+    },
+    "committed": {
+      "terminal_win": 22284,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  }
+]

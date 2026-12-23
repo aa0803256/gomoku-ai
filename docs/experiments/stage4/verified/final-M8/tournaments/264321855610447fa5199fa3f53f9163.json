@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "tournament_id": "264321855610447fa5199fa3f53f9163",
+  "created_at": "2026-12-16T11:18:12.496321+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 8271,
+  "players": [
+    {
+      "player_id": "6909fe822ff8471d98752604a29bed1f",
+      "name": "refM8",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false
+      }
+    },
+    {
+      "player_id": "7b057d3a0c8c491eb21dd8f679100f89",
+      "name": "C",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false,
+        "guard": "dynamic",
+        "fast_order": true,
+        "adaptive": true
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "knight",
+      "name": "跳马开局",
+      "move_count": 2,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 9,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "6bbaff3071cd479b8656dd4e968eafdf",
+      "tournament_id": "264321855610447fa5199fa3f53f9163",
+      "sequence": 1,
+      "opening_id": "knight",
+      "black_id": "6909fe822ff8471d98752604a29bed1f",
+      "white_id": "7b057d3a0c8c491eb21dd8f679100f89",
+      "seeds": {
+        "6909fe822ff8471d98752604a29bed1f": 8271,
+        "7b057d3a0c8c491eb21dd8f679100f89": 8272
+      }
+    },
+    {
+      "game_id": "a4a8a0f5d826456a9c2d52186eadfe81",
+      "tournament_id": "264321855610447fa5199fa3f53f9163",
+      "sequence": 2,
+      "opening_id": "knight",
+      "black_id": "7b057d3a0c8c491eb21dd8f679100f89",
+      "white_id": "6909fe822ff8471d98752604a29bed1f",
+      "seeds": {
+        "6909fe822ff8471d98752604a29bed1f": 8271,
+        "7b057d3a0c8c491eb21dd8f679100f89": 8272
+      }
+    }
+  ],
+  "name": "双循环赛 · 3f9163"
+}

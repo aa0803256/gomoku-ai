@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 210">
+  <defs>
+    <linearGradient id="leaf"><stop stop-color="#172d22"/><stop offset=".62" stop-color="#59745a"/><stop offset="1" stop-color="#233a2b"/></linearGradient>
+    <path id="blade" fill="url(#leaf)" d="M0 0Q-17 15-6 57Q8 21 0 0Z"/>
+  </defs>
+  <g opacity=".28">
+    <path d="M266 0Q232 61 199 103T142 182M244 39Q179 49 129 79M219 76Q243 105 255 159M210 89Q168 109 148 141" stroke="#6b846a" stroke-width="2" fill="none"/>
+    <use href="#blade" transform="translate(244 40) rotate(64) scale(1.08)"/>
+    <use href="#blade" transform="translate(225 43) rotate(71)"/>
+    <use href="#blade" transform="translate(195 54) rotate(70)"/>
+    <use href="#blade" transform="translate(177 62) rotate(74) scale(1.2)"/>
+    <use href="#blade" transform="translate(226 46) rotate(18) scale(1.14)"/>
+    <use href="#blade" transform="translate(206 52) rotate(28) scale(1.1)"/>
+    <use href="#blade" transform="translate(216 81) rotate(-28)"/>
+    <use href="#blade" transform="translate(222 91) rotate(-45) scale(1.2)"/>
+    <use href="#blade" transform="translate(237 113) rotate(-12)"/>
+    <use href="#blade" transform="translate(186 103) rotate(58)"/>
+    <use href="#blade" transform="translate(172 119) rotate(26) scale(1.01)"/>
+    <use href="#blade" transform="translate(157 153) rotate(22) scale(.88)"/>
+    <use href="#blade" transform="translate(200 104) rotate(-5) scale(.92)"/>
+  </g>
+</svg>
+

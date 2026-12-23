@@ -1,0 +1,335 @@
+{
+  "started_at": "2026-12-16T19:49:48.235459+08:00",
+  "finished_at": "2026-12-16T19:49:49.668240+08:00",
+  "duration_s": 1.434,
+  "tournament_ids": [
+    "c3efcc4eb1624f548a097afa6d9bba56"
+  ],
+  "settings": {
+    "commit": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+    "dirty": true,
+    "mode": "round-robin",
+    "target": null,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "time_limit_ms": 250,
+    "base_seed": 508091,
+    "openings": [
+      "screen5"
+    ],
+    "custom_openings": {
+      "screen5": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 9
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 9,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 9
+        },
+        {
+          "x": 5,
+          "y": 8
+        }
+      ],
+      "select5": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 5,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 9
+        }
+      ],
+      "league5": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 7
+        }
+      ],
+      "work5": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 9
+        },
+        {
+          "x": 9,
+          "y": 6
+        },
+        {
+          "x": 5,
+          "y": 8
+        }
+      ]
+    },
+    "pairings": [
+      [
+        "M1",
+        "M7"
+      ]
+    ],
+    "bots": {
+      "M1": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M1",
+        "--profile",
+        "correctness",
+        "--telemetry",
+        "full"
+      ],
+      "M7": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "M7",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root"
+      ]
+    }
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+    "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+    "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+    "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+    "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+    "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+    "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+    "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+    "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+    "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+    "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+    "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+    "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+    "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+    "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+  },
+  "total_games": 2,
+  "total_formal_moves": 11,
+  "all_records_replayed": true,
+  "all_clients_online_after_games": true,
+  "standings": {
+    "M1": {
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "no_contests": 0
+    },
+    "M7": {
+      "wins": 2,
+      "draws": 0,
+      "losses": 0,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "M1": {
+      "black": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "M7": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "head_to_head": {
+    "M1": {
+      "M7": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 2,
+        "no_contests": 0
+      }
+    },
+    "M7": {
+      "M1": {
+        "wins": 2,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "reasons": {
+    "FIVE": 2
+  },
+  "telemetry": {
+    "M1": {
+      "moves": 5,
+      "median_elapsed_ms": 233,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 5,
+        "min": 0,
+        "median": 48,
+        "max": 62
+      }
+    },
+    "M7": {
+      "moves": 6,
+      "median_elapsed_ms": 0.0,
+      "max_elapsed_ms": 235,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 6,
+        "min": 0,
+        "median": 0.0,
+        "max": 53
+      }
+    }
+  },
+  "elo": {
+    "ratings": {
+      "M1": {
+        "elo": 1276.5,
+        "games": 2,
+        "points": 0.0,
+        "win_rate": 0.0,
+        "extremal": true
+      },
+      "M7": {
+        "elo": 1723.5,
+        "games": 2,
+        "points": 2.0,
+        "win_rate": 1.0,
+        "extremal": true
+      }
+    },
+    "extremal": [
+      "M1",
+      "M7"
+    ],
+    "prior_draws": 0.5,
+    "note": "Bradley-Terry MLE centered at 1500 (scale=400, prior_draws=0.5 against virtual anchor). Extremal (100%/0%) regularized players: M1, M7."
+  },
+  "games": [
+    {
+      "game_id": "64af5d9a2f5d41cd9d2d05b29225eb9c",
+      "tournament_id": "c3efcc4eb1624f548a097afa6d9bba56",
+      "sequence": 1,
+      "opening_id": "screen5",
+      "black": "M1",
+      "white": "M7",
+      "winner": "M7",
+      "outcome": "WHITE_WIN",
+      "reason": "FIVE",
+      "formal_moves": 6,
+      "initial_moves": 6
+    },
+    {
+      "game_id": "8f9b218d53a5441e8d7f2ba997a2b4b3",
+      "tournament_id": "c3efcc4eb1624f548a097afa6d9bba56",
+      "sequence": 2,
+      "opening_id": "screen5",
+      "black": "M7",
+      "white": "M1",
+      "winner": "M7",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 5,
+      "initial_moves": 6
+    }
+  ]
+}

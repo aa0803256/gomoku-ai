@@ -1,0 +1,685 @@
+{
+  "historical_unchanged": 192,
+  "series": {
+    "primary": {
+      "games": 112,
+      "scores": {
+        "alpha/baseline": {
+          "draw": 6,
+          "timeouts": 0,
+          "win": 2
+        },
+        "alpha/reply": {
+          "draw": 6,
+          "timeouts": 0,
+          "win": 2
+        },
+        "alpha/combined": {
+          "loss": 2,
+          "timeouts": 0,
+          "draw": 4,
+          "win": 2
+        },
+        "alpha/composite": {
+          "win": 6,
+          "timeouts": 0,
+          "loss": 2
+        },
+        "alpha/correctness": {
+          "draw": 6,
+          "timeouts": 0,
+          "win": 2
+        },
+        "alpha/jump": {
+          "draw": 2,
+          "timeouts": 0,
+          "win": 6
+        },
+        "alpha/retention": {
+          "draw": 6,
+          "timeouts": 0,
+          "win": 2
+        },
+        "mcts/correctness": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/jump": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/combined": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/composite": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/baseline": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/retention": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/reply": {
+          "win": 8,
+          "timeouts": 0
+        }
+      },
+      "by_group": {
+        "baseline": {
+          "moves": 804,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 0.0
+        },
+        "reply": {
+          "moves": 804,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 0.0
+        },
+        "combined": {
+          "moves": 581,
+          "tcp_p50_ms": 0,
+          "tcp_p95_ms": 16,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": -1.0
+        },
+        "composite": {
+          "moves": 254,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 1.0
+        },
+        "correctness": {
+          "moves": 804,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 0.0
+        },
+        "jump": {
+          "moves": 529,
+          "tcp_p50_ms": 0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 2.0
+        },
+        "retention": {
+          "moves": 770,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 16,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 0.0
+        }
+      },
+      "actual_seeds_black_white": {
+        "alpha-41": {
+          "diagonal/black": [
+            44,
+            43
+          ],
+          "diagonal/white": [
+            43,
+            44
+          ],
+          "balanced/white": [
+            41,
+            42
+          ],
+          "balanced/black": [
+            42,
+            41
+          ]
+        },
+        "alpha-141": {
+          "balanced/black": [
+            142,
+            141
+          ],
+          "diagonal/white": [
+            143,
+            144
+          ],
+          "diagonal/black": [
+            144,
+            143
+          ],
+          "balanced/white": [
+            141,
+            142
+          ]
+        },
+        "mcts-41": {
+          "diagonal/black": [
+            44,
+            43
+          ],
+          "diagonal/white": [
+            43,
+            44
+          ],
+          "balanced/white": [
+            41,
+            42
+          ],
+          "balanced/black": [
+            42,
+            41
+          ]
+        },
+        "mcts-141": {
+          "diagonal/white": [
+            143,
+            144
+          ],
+          "diagonal/black": [
+            144,
+            143
+          ],
+          "balanced/black": [
+            142,
+            141
+          ],
+          "balanced/white": [
+            141,
+            142
+          ]
+        }
+      }
+    },
+    "confirmation": {
+      "games": 32,
+      "scores": {
+        "alpha/jump-retention": {
+          "draw": 2,
+          "timeouts": 0,
+          "win": 6
+        },
+        "alpha/correctness": {
+          "draw": 6,
+          "timeouts": 0,
+          "win": 2
+        },
+        "mcts/jump-retention": {
+          "win": 8,
+          "timeouts": 0
+        },
+        "mcts/correctness": {
+          "win": 8,
+          "timeouts": 0
+        }
+      },
+      "by_group": {
+        "jump-retention": {
+          "moves": 517,
+          "tcp_p50_ms": 0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 2.0
+        },
+        "correctness": {
+          "moves": 804,
+          "tcp_p50_ms": 0.0,
+          "tcp_p95_ms": 15,
+          "tcp_p99_ms": 16,
+          "paired_score_delta": 0.0
+        }
+      },
+      "actual_seeds_black_white": {
+        "confirmed-alpha-41": {
+          "diagonal/black": [
+            44,
+            43
+          ],
+          "balanced/black": [
+            42,
+            41
+          ],
+          "diagonal/white": [
+            43,
+            44
+          ],
+          "balanced/white": [
+            41,
+            42
+          ]
+        },
+        "confirmed-alpha-141": {
+          "diagonal/white": [
+            143,
+            144
+          ],
+          "diagonal/black": [
+            144,
+            143
+          ],
+          "balanced/black": [
+            142,
+            141
+          ],
+          "balanced/white": [
+            141,
+            142
+          ]
+        },
+        "confirmed-mcts-41": {
+          "balanced/black": [
+            42,
+            41
+          ],
+          "balanced/white": [
+            41,
+            42
+          ],
+          "diagonal/white": [
+            43,
+            44
+          ],
+          "diagonal/black": [
+            44,
+            43
+          ]
+        },
+        "confirmed-mcts-141": {
+          "balanced/black": [
+            142,
+            141
+          ],
+          "balanced/white": [
+            141,
+            142
+          ],
+          "diagonal/black": [
+            144,
+            143
+          ],
+          "diagonal/white": [
+            143,
+            144
+          ]
+        }
+      }
+    }
+  },
+  "browser_game_ids": [
+    "89752f0fece94fc7a8eb7d7a79cbda36",
+    "e423b42049724cb08b51b99a0de523da"
+  ],
+  "browser_max_move_frame_bytes": 1416,
+  "offline": {
+    "offline": {
+      "baseline": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": null,
+        "candidate_counts": {
+          "median": 6.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.8327,
+        "p95_ms": 1.0069,
+        "p99_ms": 1.0912,
+        "timeouts": 0,
+        "full_p50_ms": 0.86495,
+        "full_max_bytes": 308,
+        "paired_moves_equal": true
+      },
+      "correctness": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 6.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.4091,
+        "p95_ms": 1.1132,
+        "p99_ms": 1.2126,
+        "timeouts": 0,
+        "full_p50_ms": 0.41745,
+        "full_max_bytes": 355,
+        "paired_moves_equal": true
+      },
+      "jump": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 6.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.5580499999999999,
+        "p95_ms": 1.6169,
+        "p99_ms": 1.8832,
+        "timeouts": 0,
+        "full_p50_ms": 0.55595,
+        "full_max_bytes": 364,
+        "paired_moves_equal": true
+      },
+      "retention": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 1.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 24
+        },
+        "p50_ms": 1.75675,
+        "p95_ms": 5.49,
+        "p99_ms": 12.221,
+        "timeouts": 0,
+        "full_p50_ms": 1.77875,
+        "full_max_bytes": 585,
+        "paired_moves_equal": true
+      },
+      "composite": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 6.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 0
+        },
+        "p50_ms": 2.1469,
+        "p95_ms": 7.2183,
+        "p99_ms": 7.8247,
+        "timeouts": 0,
+        "full_p50_ms": 2.1377,
+        "full_max_bytes": 675,
+        "paired_moves_equal": true
+      },
+      "reply": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 6.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.6599999999999999,
+        "p95_ms": 1.9177,
+        "p99_ms": 1.9937,
+        "timeouts": 0,
+        "full_p50_ms": 0.66505,
+        "full_max_bytes": 632,
+        "paired_moves_equal": true
+      },
+      "combined": {
+        "positions": 48,
+        "correct_moves": 48,
+        "missed_wins": 0,
+        "missed_defenses": 0,
+        "annotated_root_correct": 48,
+        "candidate_counts": {
+          "median": 1.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 48,
+          "ranked_hits": 48,
+          "retained_hits": 48,
+          "protected_hits": 24
+        },
+        "p50_ms": 2.81205,
+        "p95_ms": 8.0591,
+        "p99_ms": 8.6371,
+        "timeouts": 0,
+        "full_p50_ms": 2.81435,
+        "full_max_bytes": 618,
+        "paired_moves_equal": true
+      }
+    },
+    "archived-offline": {
+      "baseline": {
+        "positions": 32,
+        "correct_moves": 21,
+        "missed_wins": 9,
+        "missed_defenses": 2,
+        "annotated_root_correct": null,
+        "candidate_counts": {
+          "median": 12.0,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 32,
+          "retained_hits": 32,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.4612,
+        "p95_ms": 0.6848,
+        "p99_ms": 0.785,
+        "timeouts": 0,
+        "full_p50_ms": 0.4788,
+        "full_max_bytes": 330,
+        "paired_moves_equal": true
+      },
+      "correctness": {
+        "positions": 32,
+        "correct_moves": 21,
+        "missed_wins": 9,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 12.0,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 32,
+          "retained_hits": 32,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.5662,
+        "p95_ms": 0.819,
+        "p99_ms": 1.0055,
+        "timeouts": 0,
+        "full_p50_ms": 0.60585,
+        "full_max_bytes": 377,
+        "paired_moves_equal": true
+      },
+      "jump": {
+        "positions": 32,
+        "correct_moves": 21,
+        "missed_wins": 9,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 12.0,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 31,
+          "retained_hits": 31,
+          "protected_hits": 0
+        },
+        "p50_ms": 0.80735,
+        "p95_ms": 1.1373,
+        "p99_ms": 1.5158,
+        "timeouts": 0,
+        "full_p50_ms": 0.8389500000000001,
+        "full_max_bytes": 390,
+        "paired_moves_equal": true
+      },
+      "retention": {
+        "positions": 32,
+        "correct_moves": 30,
+        "missed_wins": 0,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 7.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 32,
+          "retained_hits": 32,
+          "protected_hits": 32
+        },
+        "p50_ms": 2.7526,
+        "p95_ms": 3.702,
+        "p99_ms": 4.074,
+        "timeouts": 0,
+        "full_p50_ms": 2.79595,
+        "full_max_bytes": 657,
+        "paired_moves_equal": true
+      },
+      "composite": {
+        "positions": 32,
+        "correct_moves": 21,
+        "missed_wins": 9,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 12.0,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 31,
+          "retained_hits": 31,
+          "protected_hits": 0
+        },
+        "p50_ms": 3.5105,
+        "p95_ms": 4.937,
+        "p99_ms": 6.0831,
+        "timeouts": 0,
+        "full_p50_ms": 3.47615,
+        "full_max_bytes": 688,
+        "paired_moves_equal": true
+      },
+      "reply": {
+        "positions": 32,
+        "correct_moves": 21,
+        "missed_wins": 9,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 12.0,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 32,
+          "retained_hits": 32,
+          "protected_hits": 0
+        },
+        "p50_ms": 1.1388500000000001,
+        "p95_ms": 1.9054,
+        "p99_ms": 2.4934,
+        "timeouts": 0,
+        "full_p50_ms": 1.1446,
+        "full_max_bytes": 655,
+        "paired_moves_equal": true
+      },
+      "combined": {
+        "positions": 32,
+        "correct_moves": 30,
+        "missed_wins": 0,
+        "missed_defenses": 2,
+        "annotated_root_correct": 32,
+        "candidate_counts": {
+          "median": 7.5,
+          "max": 12
+        },
+        "recall": {
+          "neighborhood_hits": 32,
+          "ranked_hits": 31,
+          "retained_hits": 32,
+          "protected_hits": 32
+        },
+        "p50_ms": 4.2866,
+        "p95_ms": 6.1344,
+        "p99_ms": 8.7057,
+        "timeouts": 0,
+        "full_p50_ms": 4.2211,
+        "full_max_bytes": 682,
+        "paired_moves_equal": true
+      }
+    }
+  },
+  "confirmation_offline": {
+    "positions": 32,
+    "correct_moves": 30,
+    "missed_wins": 0,
+    "missed_defenses": 2,
+    "annotated_root_correct": 32,
+    "candidate_counts": {
+      "median": 7.5,
+      "max": 12
+    },
+    "recall": {
+      "neighborhood_hits": 32,
+      "ranked_hits": 31,
+      "retained_hits": 32,
+      "protected_hits": 32
+    },
+    "p50_ms": 2.89535,
+    "p95_ms": 4.1187,
+    "p99_ms": 5.4325,
+    "timeouts": 0,
+    "full_p50_ms": 2.8964999999999996,
+    "full_max_bytes": 683,
+    "paired_moves_equal": true
+  },
+  "proof_positions": 32,
+  "proof_points": 26
+}

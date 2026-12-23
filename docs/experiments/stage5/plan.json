@@ -1,0 +1,177 @@
+{
+  "screen_pairs": [
+    [
+      "GP",
+      "GD"
+    ],
+    [
+      "GP",
+      "GT"
+    ],
+    [
+      "G0",
+      "G1"
+    ],
+    [
+      "M1",
+      "M7"
+    ],
+    [
+      "M8",
+      "D"
+    ],
+    [
+      "M8",
+      "C"
+    ],
+    [
+      "M8",
+      "CO"
+    ]
+  ],
+  "primary_selection_pairs": [
+    [
+      "GP",
+      "GD"
+    ],
+    [
+      "GP",
+      "GT"
+    ],
+    [
+      "M8",
+      "D"
+    ],
+    [
+      "M8",
+      "C"
+    ],
+    [
+      "M8",
+      "CO"
+    ]
+  ],
+  "holdout_openings": {
+    "screen5": [
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "select5": [
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "league5": [
+      [
+        7,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "work5": [
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        5,
+        8
+      ]
+    ]
+  },
+  "seed_by_phase": {
+    "screen": 508091,
+    "choose": 519193,
+    "final": 593531,
+    "work": 501241
+  },
+  "limits": {
+    "screen_games": 14,
+    "selection_games": 10,
+    "league_games": 30,
+    "work_games": 6
+  },
+  "concurrent_referees": 3,
+  "selection_rule": {
+    "mcts": "retain M8 unless an experimental candidate wins the primary swap without timeout; tie keeps both as options, M8 as league representative",
+    "greedy": "prefer dynamic over unguarded on independently correct defenses if the primary swap is win or tie; prefer fewer options when tied in accuracy and primary score"
+  }
+}

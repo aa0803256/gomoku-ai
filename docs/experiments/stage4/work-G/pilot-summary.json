@@ -1,0 +1,232 @@
+{
+  "started_at": "2026-12-16T19:14:05.020552+08:00",
+  "finished_at": "2026-12-16T19:14:15.974803+08:00",
+  "duration_s": 10.954,
+  "tournament_ids": [
+    "f01a23e1aa09471d83fc717d3acfe243"
+  ],
+  "settings": {
+    "commit": "7de7bbf940f929c2f64965789a947ca37fcf2ffe",
+    "dirty": true,
+    "mode": "gauntlet",
+    "target": "refG",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.12",
+    "cpu_identifier": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "time_limit_ms": 2000,
+    "base_seed": 6653,
+    "openings": [
+      "balanced"
+    ],
+    "pairings": [
+      [
+        "refG",
+        "C"
+      ]
+    ],
+    "bots": {
+      "refG": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "greedy",
+        "--name",
+        "refG",
+        "--ordering",
+        "jump",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected"
+      ],
+      "C": [
+        "-B",
+        "-m",
+        "gomoku.bots",
+        "--algo",
+        "mcts",
+        "--name",
+        "C",
+        "--simulations",
+        "48",
+        "--vcf",
+        "--ordering",
+        "jump",
+        "--rollout",
+        "heuristic",
+        "--profile",
+        "correctness",
+        "--candidate-policy",
+        "protected",
+        "--telemetry",
+        "full",
+        "--candidate-scope",
+        "root",
+        "--guard",
+        "dynamic",
+        "--fast-order",
+        "--adaptive"
+      ]
+    }
+  },
+  "source_sha256": {
+    "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+    "gomoku/arena.py": "5731fd1ad7e4a514fe97b78d1339e0d967e0b5a8f0a510c4bc104ee1ac2cf152",
+    "gomoku/service.py": "9d533464e3e7c73e1d019cf99fe7f9e442b16b3b8ebd7f00360c0ace74c25018",
+    "gomoku/protocol.py": "b22e69a838ebdd304bc81128782cedb83fa42c2956ccf159baa72ae582df6b2b",
+    "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+    "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+    "gomoku/bots/client.py": "6ddd7a924a955c70b6709c2bb264ff4a887ad7449f85dd9e671d9a8b60fa5e21",
+    "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+    "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+    "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+    "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+    "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+    "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+    "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+    "gomoku/bots/guard.py": "bb91b939f31df6508a1071f240e9f40e771a402a7af6b82756c7496fdaa57d3b",
+    "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+    "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+  },
+  "total_games": 2,
+  "total_formal_moves": 238,
+  "all_records_replayed": true,
+  "all_clients_online_after_games": true,
+  "standings": {
+    "refG": {
+      "wins": 0,
+      "draws": 1,
+      "losses": 1,
+      "no_contests": 0
+    },
+    "C": {
+      "wins": 1,
+      "draws": 1,
+      "losses": 0,
+      "no_contests": 0
+    }
+  },
+  "by_color": {
+    "refG": {
+      "black": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "C": {
+      "black": {
+        "wins": 1,
+        "draws": 0,
+        "losses": 0,
+        "no_contests": 0
+      },
+      "white": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "head_to_head": {
+    "refG": {
+      "C": {
+        "wins": 0,
+        "draws": 1,
+        "losses": 1,
+        "no_contests": 0
+      }
+    },
+    "C": {
+      "refG": {
+        "wins": 1,
+        "draws": 1,
+        "losses": 0,
+        "no_contests": 0
+      }
+    }
+  },
+  "reasons": {
+    "BOARD_FULL": 1,
+    "FIVE": 1
+  },
+  "telemetry": {
+    "refG": {
+      "moves": 119,
+      "median_elapsed_ms": 0,
+      "max_elapsed_ms": 16,
+      "depth_distribution": null,
+      "simulations": null
+    },
+    "C": {
+      "moves": 119,
+      "median_elapsed_ms": 94,
+      "max_elapsed_ms": 125,
+      "depth_distribution": null,
+      "simulations": {
+        "count": 119,
+        "min": 0,
+        "median": 48,
+        "max": 48
+      }
+    }
+  },
+  "elo": {
+    "ratings": {
+      "refG": {
+        "elo": 1417.6,
+        "games": 2,
+        "points": 0.5,
+        "win_rate": 0.25,
+        "extremal": false
+      },
+      "C": {
+        "elo": 1582.4,
+        "games": 2,
+        "points": 1.5,
+        "win_rate": 0.75,
+        "extremal": false
+      }
+    },
+    "extremal": [],
+    "prior_draws": 0.5,
+    "note": "Bradley-Terry MLE centered at 1500 (scale=400, prior_draws=0.5 against virtual anchor)."
+  },
+  "games": [
+    {
+      "game_id": "da237b4f6fdb4179836b2db8ee40317d",
+      "tournament_id": "f01a23e1aa09471d83fc717d3acfe243",
+      "sequence": 1,
+      "opening_id": "balanced",
+      "black": "refG",
+      "white": "C",
+      "winner": null,
+      "outcome": "DRAW",
+      "reason": "BOARD_FULL",
+      "formal_moves": 221,
+      "initial_moves": 4
+    },
+    {
+      "game_id": "903f6198e7694ff58f9708a7c1f24faf",
+      "tournament_id": "f01a23e1aa09471d83fc717d3acfe243",
+      "sequence": 2,
+      "opening_id": "balanced",
+      "black": "C",
+      "white": "refG",
+      "winner": "C",
+      "outcome": "BLACK_WIN",
+      "reason": "FIVE",
+      "formal_moves": 17,
+      "initial_moves": 4
+    }
+  ]
+}

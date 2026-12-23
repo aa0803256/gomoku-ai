@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "tournament_id": "930fb1c563f04b238779d77c1281f5d2",
+  "kind": "human",
+  "name": "正确性时限验证",
+  "created_at": "2026-12-16T11:35:38.955620+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 113,
+  "players": [
+    {
+      "name": "C-basic",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "player_id": "71f03d94e1ad4981aebd2dca2c7f7ff3",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "basic",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false,
+        "guard": "dynamic",
+        "fast_order": true,
+        "adaptive": true
+      }
+    },
+    {
+      "player_id": "178af983516e48d3bc6b85f03674600f",
+      "name": "验证方（收到一手后认输）",
+      "algo_tag": "human",
+      "version": "1"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "midgame",
+      "name": "midgame",
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 5
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 3,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "tournament_id": "930fb1c563f04b238779d77c1281f5d2",
+      "game_id": "1ca47aa013bc413bbbac8eb49efa58de",
+      "sequence": 1,
+      "opening_id": "midgame",
+      "human_id": "178af983516e48d3bc6b85f03674600f",
+      "black_id": "71f03d94e1ad4981aebd2dca2c7f7ff3",
+      "white_id": "178af983516e48d3bc6b85f03674600f",
+      "seeds": {
+        "71f03d94e1ad4981aebd2dca2c7f7ff3": 113
+      },
+      "black": {
+        "name": "C-basic",
+        "algo_tag": "mcts",
+        "version": "1.2",
+        "player_id": "71f03d94e1ad4981aebd2dca2c7f7ff3",
+        "config": {
+          "profile": "correctness",
+          "depth": null,
+          "simulations": null,
+          "ordering": "jump",
+          "rollout": "heuristic",
+          "vcf": true,
+          "pvs": false,
+          "candidate_policy": "protected",
+          "candidate_radius": 2,
+          "candidate_limit": 12,
+          "reserve_limit": 8,
+          "composite_scoring": false,
+          "reply_check": false,
+          "telemetry": "basic",
+          "candidate_scope": "root",
+          "expansion": "random",
+          "rollout_plies": 12,
+          "rollout_sample": 6,
+          "rollout_cutoff": "static",
+          "vcf_attacks": 5,
+          "vcf_ms": 100,
+          "root_proof": false,
+          "guard": "dynamic",
+          "fast_order": true,
+          "adaptive": true
+        }
+      },
+      "white": {
+        "player_id": "178af983516e48d3bc6b85f03674600f",
+        "name": "验证方（收到一手后认输）",
+        "algo_tag": "human",
+        "version": "1"
+      }
+    }
+  ]
+}

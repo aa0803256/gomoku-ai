@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>复盘实验室 · 五子棋赛事</title>
+  <link rel="stylesheet" href="./styles.css?v=40261216-1">
+  <link rel="stylesheet" href="./lab.css?v=4">
+  <script type="module" src="./lab.mjs?v=4"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="page shell-header">
+    <a class="brand" href="/"><span class="brand-mark"></span>五子棋赛事</a>
+    <nav class="main-nav"><a href="/#arena">竞技场</a><a aria-current="page" href="./lab.html">复盘实验室</a></nav>
+    <a href="/#schedule">返回赛程 ↗</a>
+  </div>
+</header>
+<main class="page">
+  <div class="toolbar">
+    <div><small>REPLAY LAB</small><h1>复盘实验室</h1></div>
+    <label>赛事<select id="event"></select></label>
+    <label>棋局<select id="game"></select></label>
+    <div class="study"><small>跨局快捷入口 · 第 23 局战术复测</small>
+      <div><button id="case28">第 28 手</button> <button id="case36">第 36 手</button></div>
+    </div>
+  </div>
+  <p id="notice" role="status">正在读取棋谱…</p>
+  <div id="desk" hidden>
+    <div class="pair">
+      <section class="panel position">
+        <div class="row"><strong id="players"></strong><label><input id="numbers" type="checkbox" checked> 手数</label></div>
+        <div id="layers">
+          <label hidden><input type="checkbox" id="ranks" checked> 候选排名 <span class="first-rank">① 首选</span> <span class="other-rank">② 其他</span></label>
+          <label hidden><input type="checkbox" id="heat"> <span id="heat-name">搜索热力图</span></label>
+          <label hidden><input type="checkbox" id="threats" checked> <span class="threat">⬚ 战术威胁</span></label>
+        </div>
+        <div class="board-frame"><canvas id="board" width="600" height="600" role="img"></canvas></div>
+        <div class="row"><span id="position"></span><span id="result"></span></div>
+      </section>
+      <section class="panel analysis">
+        <div class="row"><small id="source"></small><button hidden id="clear-preview">退出预览</button></div>
+        <h2 id="engine"></h2>
+        <div id="facts"></div>
+        <div id="modes"></div>
+        <div id="detail"></div>
+      </section>
+    </div>
+    <div class="pair tracks">
+      <section class="panel">
+        <div class="row"><h2>棋局回放</h2><label>第 <input type="number" id="jump" min="0"> 手 / <span id="total"></span></label></div>
+        <input id="steps" type="range" aria-label="棋局时间轴" min="0">
+        <div class="controls">
+          <button id="first">空盘</button><button id="prev">上一手</button><button class="play" id="play">播放棋局</button>
+          <button id="next">下一手</button><button id="last">末手</button><select id="speed" aria-label="棋局速度"></select>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="row"><h2>单步决策</h2><span id="stage" aria-live="polite"></span></div>
+        <div id="stages" aria-label="决策阶段"></div>
+        <input id="frames" type="range" aria-label="决策时间轴" min="0">
+        <div class="controls">
+          <button id="before">上一阶段</button><button class="play" id="run">播放决策</button>
+          <button id="after">下一阶段</button><select id="rate" aria-label="决策速度"></select>
+        </div>
+      </section>
+    </div>
+    <p class="hint" id="play-rule">播放决策时固定当前手。播放棋局时退出推演，两个播放器自动互斥。</p>
+    <section class="panel notation">
+      <div class="row"><h2>逐手棋谱</h2><button id="bookmark">添加书签</button></div>
+      <div id="marks"></div><div id="moves"></div>
+      <p id="meta"></p>
+    </section>
+  </div>
+</main>
+</body></html>

@@ -8,7 +8,7 @@ FIVE_WINDOWS = tuple(sum(POINT_BITS[point] for point in line[start:start + 5])
                      for line in LINES for start in range(len(line) - 4))
 
 
-def _prove(attackers, defenders, attacks_left, deadline):
+def _prove(attackers, defenders, attacks_left, deadline, line=None):
     check_deadline(deadline)
     wins = counters = 0
     threats = {}
@@ -33,6 +33,8 @@ def _prove(attackers, defenders, attacks_left, deadline):
             counters |= window ^ enemy
 
     if wins:
+        if line is not None:
+            line.append(wins & -wins)
         return wins & -wins
     for move in sorted(threats, key=lambda point: (threats[point].bit_count() == 1, point)):
         check_deadline(deadline)
@@ -41,15 +43,21 @@ def _prove(attackers, defenders, attacks_left, deadline):
             continue
         replies = threats[move]
         if replies.bit_count() > 1:
+            if line is not None:
+                line.append(move)
             return move
         # 守方不下唯一挡点就会在下一手输；只需继续验证这个挡法。
-        if _prove(attackers | move, defenders | replies, attacks_left - 1, deadline):
+        if _prove(attackers | move, defenders | replies, attacks_left - 1, deadline, line):
+            if line is not None:
+                line[:0] = [move, replies]
             return move
     return 0
 
 
-def find_vcf(board, color, deadline, *, max_attacks=5):
+def find_vcf(board, color, deadline, *, max_attacks=5, path=None, status=None):
     """返回已证明的首着；没有证明或到达时间、攻击步数上限时返回 None。"""
+    if status is not None:
+        status["status"] = "unknown"
     if max_attacks < 1 or not board.empty_count:
         return None
     try:
@@ -60,10 +68,19 @@ def find_vcf(board, color, deadline, *, max_attacks=5):
         if stones[color].bit_count() < 3:
             return None
         for limit in range(1, max_attacks + 1):
-            move = _prove(stones[color], stones[3 - color], limit, deadline)
+            if status is not None and status.get("track"):
+                status["limit"] = limit
+            line = [] if path is not None else None
+            move = _prove(stones[color], stones[3 - color], limit, deadline, line)
             check_deadline(deadline)
             if move:
+                if status is not None:
+                    status["status"] = "proven"
+                if path is not None:
+                    path.extend(list(CENTER_FIRST[bit.bit_length() - 1]) for bit in line)
                 return CENTER_FIRST[move.bit_length() - 1]
     except SearchExpired:
+        if status is not None:
+            status["status"] = "timeout"
         return None
     return None

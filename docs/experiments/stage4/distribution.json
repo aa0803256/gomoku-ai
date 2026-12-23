@@ -1,0 +1,866 @@
+[
+  {
+    "group": "M4",
+    "id": "game23-28",
+    "attempted_nonterminal": 51,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 3,
+      "proven_loss": 9,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 38,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "game23-36",
+    "attempted_nonterminal": 64,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 7,
+      "proven_loss": 23,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 33,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "attempted_nonterminal": 94,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 19,
+      "proven_loss": 38,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 36,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-fb15320a83804a49993993cde43f9739-18",
+    "attempted_nonterminal": 64,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 5,
+      "proven_loss": 18,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 40,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "attempted_nonterminal": 6,
+    "terminal_visits": 23785,
+    "unique": 4,
+    "top": 5947,
+    "stats": {
+      "terminal_win": 23784,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "attempted_nonterminal": 6,
+    "terminal_visits": 25523,
+    "unique": 4,
+    "top": 6381,
+    "stats": {
+      "terminal_win": 25522,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "attempted_nonterminal": 52,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 3,
+      "proven_loss": 7,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 41,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "attempted_nonterminal": 68,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 4,
+      "proven_loss": 15,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 48,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "attempted_nonterminal": 54,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 2,
+      "proven_loss": 11,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 40,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M4",
+    "id": "win-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M4",
+    "id": "block-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "game23-28",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "game23-36",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "attempted_nonterminal": 343,
+    "terminal_visits": 53,
+    "unique": 15,
+    "top": 8,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 53,
+      "proven_win": 69,
+      "proven_loss": 219,
+      "draw": 0,
+      "estimated": 55,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-fb15320a83804a49993993cde43f9739-18",
+    "attempted_nonterminal": 282,
+    "terminal_visits": 16,
+    "unique": 13,
+    "top": 2,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 16,
+      "proven_win": 28,
+      "proven_loss": 170,
+      "draw": 0,
+      "estimated": 83,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "attempted_nonterminal": 233,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 41,
+      "proven_loss": 69,
+      "draw": 0,
+      "estimated": 122,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "attempted_nonterminal": 256,
+    "terminal_visits": 2,
+    "unique": 2,
+    "top": 1,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 2,
+      "proven_win": 24,
+      "proven_loss": 99,
+      "draw": 0,
+      "estimated": 133,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M8",
+    "id": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "attempted_nonterminal": 220,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 26,
+      "proven_loss": 59,
+      "draw": 0,
+      "estimated": 135,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "M8",
+    "id": "win-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "M8",
+    "id": "block-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "game23-28",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "game23-36",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "attempted_nonterminal": 395,
+    "terminal_visits": 25,
+    "unique": 16,
+    "top": 2,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 25,
+      "proven_win": 80,
+      "proven_loss": 263,
+      "draw": 0,
+      "estimated": 51,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-fb15320a83804a49993993cde43f9739-18",
+    "attempted_nonterminal": 344,
+    "terminal_visits": 2,
+    "unique": 2,
+    "top": 1,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 2,
+      "proven_win": 40,
+      "proven_loss": 221,
+      "draw": 0,
+      "estimated": 82,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "attempted_nonterminal": 226,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 48,
+      "proven_loss": 37,
+      "draw": 0,
+      "estimated": 140,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "attempted_nonterminal": 246,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 27,
+      "proven_loss": 60,
+      "draw": 0,
+      "estimated": 159,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "C",
+    "id": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "attempted_nonterminal": 215,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 24,
+      "proven_loss": 10,
+      "draw": 0,
+      "estimated": 180,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "C",
+    "id": "win-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "C",
+    "id": "block-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "game23-28",
+    "attempted_nonterminal": 189,
+    "terminal_visits": 4,
+    "unique": 4,
+    "top": 1,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 4,
+      "proven_win": 22,
+      "proven_loss": 64,
+      "draw": 0,
+      "estimated": 103,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "game23-36",
+    "attempted_nonterminal": 282,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 50,
+      "proven_loss": 152,
+      "draw": 0,
+      "estimated": 79,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "attempted_nonterminal": 380,
+    "terminal_visits": 22,
+    "unique": 16,
+    "top": 2,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 22,
+      "proven_win": 77,
+      "proven_loss": 253,
+      "draw": 0,
+      "estimated": 49,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-fb15320a83804a49993993cde43f9739-18",
+    "attempted_nonterminal": 331,
+    "terminal_visits": 2,
+    "unique": 2,
+    "top": 1,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 2,
+      "proven_win": 34,
+      "proven_loss": 217,
+      "draw": 0,
+      "estimated": 79,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "attempted_nonterminal": 6,
+    "terminal_visits": 23906,
+    "unique": 4,
+    "top": 5977,
+    "stats": {
+      "terminal_win": 23906,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "attempted_nonterminal": 6,
+    "terminal_visits": 25512,
+    "unique": 4,
+    "top": 6378,
+    "stats": {
+      "terminal_win": 25512,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "attempted_nonterminal": 214,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 47,
+      "proven_loss": 37,
+      "draw": 0,
+      "estimated": 129,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "attempted_nonterminal": 216,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 25,
+      "proven_loss": 51,
+      "draw": 0,
+      "estimated": 139,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "attempted_nonterminal": 185,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 23,
+      "proven_loss": 14,
+      "draw": 0,
+      "estimated": 147,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "win-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "group": "noOwn",
+    "id": "block-02",
+    "attempted_nonterminal": 0,
+    "terminal_visits": 0,
+    "unique": 0,
+    "top": 0,
+    "stats": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  }
+]

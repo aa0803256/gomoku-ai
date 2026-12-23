@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "tournament_id": "a725066147a143be8eb3fd9681029328",
+  "created_at": "2026-12-16T11:19:16.332641+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 9143,
+  "players": [
+    {
+      "player_id": "8a7cab47cda24b41bfceedf51027ebeb",
+      "name": "refM8",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false
+      }
+    },
+    {
+      "player_id": "9ec7884295c94c4cb4b6b041f61c71ca",
+      "name": "CO",
+      "algo_tag": "mcts",
+      "version": "1.2",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": "heuristic",
+        "vcf": true,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "candidate_scope": "root",
+        "expansion": "random",
+        "rollout_plies": 12,
+        "rollout_sample": 6,
+        "rollout_cutoff": "static",
+        "vcf_attacks": 5,
+        "vcf_ms": 100,
+        "root_proof": false,
+        "guard": "dynamic",
+        "opponent_vcf": true,
+        "fast_order": true,
+        "adaptive": true
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "huayue",
+      "name": "花月型",
+      "move_count": 4,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "35590d22f74f452fa4d6e8ebf0dff6bd",
+      "tournament_id": "a725066147a143be8eb3fd9681029328",
+      "sequence": 1,
+      "opening_id": "huayue",
+      "black_id": "8a7cab47cda24b41bfceedf51027ebeb",
+      "white_id": "9ec7884295c94c4cb4b6b041f61c71ca",
+      "seeds": {
+        "8a7cab47cda24b41bfceedf51027ebeb": 9143,
+        "9ec7884295c94c4cb4b6b041f61c71ca": 9144
+      }
+    },
+    {
+      "game_id": "f522371b2b554dff8278f6d691be1eed",
+      "tournament_id": "a725066147a143be8eb3fd9681029328",
+      "sequence": 2,
+      "opening_id": "huayue",
+      "black_id": "9ec7884295c94c4cb4b6b041f61c71ca",
+      "white_id": "8a7cab47cda24b41bfceedf51027ebeb",
+      "seeds": {
+        "8a7cab47cda24b41bfceedf51027ebeb": 9143,
+        "9ec7884295c94c4cb4b6b041f61c71ca": 9144
+      }
+    }
+  ],
+  "name": "双循环赛 · 029328"
+}

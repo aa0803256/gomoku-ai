@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "tournament_id": "47a4e1ec252741fc82f67cc8ffd49e5e",
+  "kind": "human",
+  "name": "第五阶段验收 · defense-one",
+  "created_at": "2026-12-16T11:54:41.812383+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 250,
+  "base_seed": 72431,
+  "players": [
+    {
+      "name": "GD",
+      "algo_tag": "greedy",
+      "version": "1.2",
+      "player_id": "5145f8c91911487482558cd5cb44e335",
+      "config": {
+        "profile": "correctness",
+        "depth": null,
+        "simulations": null,
+        "ordering": "jump",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "protected",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 8,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full",
+        "guard": "dynamic"
+      }
+    },
+    {
+      "player_id": "d96f67e409f845e9b5668bd17b80bc7b",
+      "name": "验证方（收到一手后认输）",
+      "algo_tag": "human",
+      "version": "1"
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+      "name": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 8,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 8
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 5,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 9
+        },
+        {
+          "x": 9,
+          "y": 10
+        },
+        {
+          "x": 6,
+          "y": 9
+        },
+        {
+          "x": 6,
+          "y": 6
+        },
+        {
+          "x": 8,
+          "y": 7
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "tournament_id": "47a4e1ec252741fc82f67cc8ffd49e5e",
+      "game_id": "7c92ad4eba194237af92c5d4002a07d0",
+      "sequence": 1,
+      "opening_id": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+      "human_id": "d96f67e409f845e9b5668bd17b80bc7b",
+      "black_id": "5145f8c91911487482558cd5cb44e335",
+      "white_id": "d96f67e409f845e9b5668bd17b80bc7b",
+      "seeds": {
+        "5145f8c91911487482558cd5cb44e335": 72431
+      },
+      "black": {
+        "name": "GD",
+        "algo_tag": "greedy",
+        "version": "1.2",
+        "player_id": "5145f8c91911487482558cd5cb44e335",
+        "config": {
+          "profile": "correctness",
+          "depth": null,
+          "simulations": null,
+          "ordering": "jump",
+          "rollout": null,
+          "vcf": false,
+          "pvs": false,
+          "candidate_policy": "protected",
+          "candidate_radius": 2,
+          "candidate_limit": 12,
+          "reserve_limit": 8,
+          "composite_scoring": false,
+          "reply_check": false,
+          "telemetry": "full",
+          "guard": "dynamic"
+        }
+      },
+      "white": {
+        "player_id": "d96f67e409f845e9b5668bd17b80bc7b",
+        "name": "验证方（收到一手后认输）",
+        "algo_tag": "human",
+        "version": "1"
+      }
+    }
+  ]
+}

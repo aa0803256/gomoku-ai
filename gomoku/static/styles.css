@@ -415,3 +415,16 @@ tbody th { color: var(--text); font-size: .83rem; font-weight: 600; white-space:
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+
+#spectator, #search-progress { width:min(100%,532px); margin:10px auto }
+#schedule > .replay-buttons { padding:10px 16px; justify-content:flex-end }
+a.button { text-decoration:none }
+.arrival { position:absolute; pointer-events:none; width:6%; aspect-ratio:1; border:2px solid #fff2b2;
+  border-radius:50%; animation:arrive .34s ease-out forwards }
+@keyframes arrive { from {transform:translate(-50%,-50%) scale(.7)} to {transform:translate(-50%,-50%) scale(1.6);opacity:0} }
+
+@media(max-width:640px) {
+  .shell-header { flex-wrap:wrap; padding-block:8px; gap:8px }
+  .main-nav { order:1; width:100% }
+}

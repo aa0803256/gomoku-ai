@@ -1,0 +1,2 @@
+# The tactical results reference the SHA-256 of the original file bytes.
+docs/experiments/stage5/tactical-fixtures.json -text

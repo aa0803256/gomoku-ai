@@ -3,9 +3,12 @@
 import asyncio
 from contextlib import suppress
 from pathlib import Path
+from zipfile import BadZipFile
 
 from aiohttp import web
 
+from .replay_analysis import ReplayAnalysis
+from .experiments import catalogue
 from .service import ServiceError
 
 
@@ -31,9 +34,17 @@ async def _api_errors(request, handler):
 def create_app(service):
     app = web.Application(middlewares=[_api_errors])
     sockets = set()
+    replay_analysis = ReplayAnalysis()
 
     async def players(request):
         return web.json_response(service.arena.players())
+
+    async def experiments(request):
+        try:
+            runs = await asyncio.to_thread(catalogue)
+        except (OSError, ValueError, KeyError, IndexError, TypeError, BadZipFile):
+            return _error(503, "ARCHIVE_INVALID", "实验档案缺失或校验失败，请核对研究数据。")
+        return web.json_response({"runs": runs, "available": list(service.archives)})
 
     async def openings(request):
         return web.json_response(service.openings())
@@ -67,12 +78,23 @@ def create_app(service):
             raise ServiceError(404, "TOURNAMENT_NOT_FOUND", "未找到该赛事。")
         return web.json_response(item)
 
+    async def remove_history(request):
+        await service.remove_history(request.match_info["tournament_id"])
+        return web.json_response(service.history())
+
     async def game(request):
         game_id = request.match_info["game_id"]
-        item = await asyncio.to_thread(service.records.load_game, game_id)
+        item = await asyncio.to_thread(service.read_game, game_id)
         if item is None:
             raise ServiceError(404, "GAME_NOT_FOUND", "未找到已保存的棋谱。")
         return web.json_response(item)
+
+    async def analyze_replay(request):
+        if request.content_length is not None and request.content_length > 12_000:
+            raise ServiceError(413, "REPLAY_POSITION_TOO_LARGE", "棋步请求过大。")
+        body = await json_body(request)
+        moves = body.get("moves") if isinstance(body, dict) else None
+        return web.json_response(await replay_analysis.run(moves))
 
     async def retry_save(request):
         return web.json_response(await service.retry_save(request.match_info["game_id"]))
@@ -84,10 +106,17 @@ def create_app(service):
         changed = service.subscribe()
 
         async def publish():
+            last_id, offset = None, 0
             while True:
-                await changed.wait()
-                changed.clear()
-                await socket.send_json(service.snapshot())
+                frame = await service.next_snapshot(changed)
+                game = frame["game"]
+                if game and "moves" in game:
+                    if last_id != game["game_id"]:
+                        last_id, offset = game["game_id"], 0
+                    moves = game["moves"]
+                    game["offset"], game["moves"] = offset, moves[offset:]
+                    offset = len(moves)
+                await socket.send_json(frame)
 
         sender = asyncio.create_task(publish())
         try:
@@ -109,7 +138,9 @@ def create_app(service):
         path = (root / name).resolve()
         if path.parent != root or not path.is_file():
             raise web.HTTPNotFound()
-        headers = {"Content-Type": "text/javascript; charset=utf-8"} if path.suffix == ".mjs" else None
+        headers = {"Cache-Control": "no-cache"}
+        if path.suffix == ".mjs":
+            headers["Content-Type"] = "text/javascript; charset=utf-8"
         return web.FileResponse(path, headers=headers)
 
     async def index(request):
@@ -127,10 +158,13 @@ def create_app(service):
         web.get("/api/tournaments", tournaments),
         web.post("/api/tournaments", create_tournament),
         web.get("/api/tournaments/{tournament_id}", tournament),
+        web.delete("/api/tournaments/{tournament_id}", remove_history),
         web.post("/api/tournaments/{tournament_id}/stop", stop_tournament),
         web.post("/api/human-games", create_human_game),
         web.post("/api/human-games/{game_id}/move", human_action),
         web.get("/api/games/{game_id}", game),
+        web.get("/api/experiments", experiments),
+        web.post("/api/replay-analysis", analyze_replay),
         web.post("/api/games/{game_id}/retry-save", retry_save),
         web.get("/ws/live", live),
     ])

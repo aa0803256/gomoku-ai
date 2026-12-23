@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="225"
+viewBox="0 0 900 225" role="img" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>历史回归 · Greedy</title>
+<desc>correctness、候选保护、tactical + 动态核验</desc>
+<rect x="0" y="0" width="900" height="225" rx="0" fill="#ffffff"/>
+<text x="37" y="45" font-size="25" fill="#14263d" text-anchor="start">历史回归 · Greedy</text>
+<text x="37" y="75" font-size="14" fill="#475569" text-anchor="start">correctness、候选保护、tactical + 动态核验</text>
+<text x="37" y="123" font-size="15" fill="#14263d" text-anchor="start">正确性修复</text>
+<rect x="197" y="105" width="583" height="24" rx="4" fill="#edf2f5"/>
+<rect x="197" y="105" width="382.59375" height="24" rx="4" fill="#b95a18"/>
+<text x="795" y="123" font-size="16" fill="#14263d" text-anchor="start">21/32</text>
+<text x="37" y="158" font-size="15" fill="#14263d" text-anchor="start">候选保护</text>
+<rect x="197" y="140" width="583" height="24" rx="4" fill="#edf2f5"/>
+<rect x="197" y="140" width="546.5625" height="24" rx="4" fill="#b95a18"/>
+<text x="795" y="158" font-size="16" fill="#14263d" text-anchor="start">30/32</text>
+<text x="37" y="193" font-size="15" fill="#14263d" text-anchor="start">动态根核验</text>
+<rect x="197" y="175" width="583" height="24" rx="4" fill="#edf2f5"/>
+<rect x="197" y="175" width="583.0" height="24" rx="4" fill="#b95a18"/>
+<text x="795" y="193" font-size="16" fill="#14263d" text-anchor="start">32/32</text>
+</svg>

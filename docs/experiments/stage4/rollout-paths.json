@@ -1,0 +1,1058 @@
+[
+  {
+    "position": "game23-28",
+    "group": "M4",
+    "completed": 50,
+    "categories": {
+      "playout_tactical": 12,
+      "playout_unresolved": 38,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "5": 2,
+      "24": 38,
+      "22": 1,
+      "21": 1,
+      "3": 1,
+      "8": 1,
+      "14": 1,
+      "23": 1,
+      "6": 1,
+      "20": 1,
+      "0": 2
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 3,
+      "proven_loss": 9,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 38,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "game23-28",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "game23-28",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "game23-36",
+    "group": "M4",
+    "completed": 65,
+    "categories": {
+      "playout_unresolved": 35,
+      "playout_tactical": 30,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "24": 36,
+      "15": 1,
+      "12": 2,
+      "6": 3,
+      "1": 2,
+      "5": 4,
+      "2": 2,
+      "0": 7,
+      "3": 2,
+      "21": 2,
+      "9": 1,
+      "4": 1,
+      "16": 2
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 7,
+      "proven_loss": 23,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 35,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "game23-36",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "game23-36",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "group": "M4",
+    "completed": 93,
+    "categories": {
+      "playout_unresolved": 36,
+      "playout_tactical": 57,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "24": 37,
+      "12": 3,
+      "16": 1,
+      "23": 1,
+      "8": 1,
+      "2": 3,
+      "13": 1,
+      "0": 21,
+      "3": 4,
+      "4": 1,
+      "22": 1,
+      "6": 2,
+      "20": 4,
+      "7": 5,
+      "18": 1,
+      "1": 2,
+      "11": 2,
+      "5": 2,
+      "19": 1
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 19,
+      "proven_loss": 38,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 36,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "group": "M8",
+    "completed": 436,
+    "categories": {
+      "playout_tactical": 316,
+      "playout_estimated": 57,
+      "terminal_win_or_loss": 63,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 16,
+    "repeated_terminal_visits": 47,
+    "max_node_hits": 9,
+    "rollout_plies": {
+      "1": 44,
+      "4": 24,
+      "5": 18,
+      "3": 30,
+      "12": 63,
+      "2": 36,
+      "11": 2,
+      "6": 13,
+      "0": 102,
+      "9": 7,
+      "8": 16,
+      "7": 13,
+      "10": 5
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 63,
+      "proven_win": 70,
+      "proven_loss": 246,
+      "draw": 0,
+      "estimated": 57,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-2a501d1732cf4ea886d45b962b845ad4-15",
+    "group": "C",
+    "completed": 427,
+    "categories": {
+      "playout_tactical": 348,
+      "playout_estimated": 53,
+      "terminal_win_or_loss": 26
+    },
+    "distinct_terminal_nodes": 16,
+    "repeated_terminal_visits": 10,
+    "max_node_hits": 2,
+    "rollout_plies": {
+      "6": 27,
+      "5": 21,
+      "3": 30,
+      "1": 29,
+      "7": 11,
+      "4": 29,
+      "11": 5,
+      "8": 12,
+      "2": 45,
+      "12": 58,
+      "9": 9,
+      "0": 118,
+      "10": 7
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 26,
+      "proven_win": 81,
+      "proven_loss": 267,
+      "draw": 0,
+      "estimated": 53,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-fb15320a83804a49993993cde43f9739-18",
+    "group": "M4",
+    "completed": 65,
+    "categories": {
+      "playout_tactical": 24,
+      "playout_unresolved": 41,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "9": 1,
+      "24": 41,
+      "11": 1,
+      "18": 3,
+      "7": 2,
+      "23": 1,
+      "5": 2,
+      "16": 2,
+      "0": 4,
+      "8": 3,
+      "14": 1,
+      "6": 1,
+      "4": 1,
+      "22": 1,
+      "19": 1
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 5,
+      "proven_loss": 19,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 41,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-fb15320a83804a49993993cde43f9739-18",
+    "group": "M8",
+    "completed": 311,
+    "categories": {
+      "playout_estimated": 84,
+      "playout_tactical": 204,
+      "terminal_win_or_loss": 23,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 17,
+    "repeated_terminal_visits": 6,
+    "max_node_hits": 2,
+    "rollout_plies": {
+      "12": 95,
+      "6": 10,
+      "8": 6,
+      "7": 11,
+      "11": 6,
+      "3": 8,
+      "4": 19,
+      "2": 20,
+      "9": 9,
+      "10": 6,
+      "0": 70,
+      "1": 20,
+      "5": 8
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 23,
+      "proven_win": 28,
+      "proven_loss": 176,
+      "draw": 0,
+      "estimated": 84,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-fb15320a83804a49993993cde43f9739-18",
+    "group": "C",
+    "completed": 367,
+    "categories": {
+      "playout_estimated": 84,
+      "playout_tactical": 272,
+      "terminal_win_or_loss": 11
+    },
+    "distinct_terminal_nodes": 7,
+    "repeated_terminal_visits": 4,
+    "max_node_hits": 2,
+    "rollout_plies": {
+      "12": 94,
+      "3": 15,
+      "9": 10,
+      "7": 9,
+      "1": 15,
+      "11": 7,
+      "2": 39,
+      "4": 24,
+      "0": 107,
+      "5": 12,
+      "8": 6,
+      "6": 12,
+      "10": 6
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 11,
+      "proven_win": 41,
+      "proven_loss": 231,
+      "draw": 0,
+      "estimated": 84,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "group": "M4",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-62917134aa084d39a8fb9118c0ff1b1d-23",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "group": "M4",
+    "completed": 25094,
+    "categories": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 25088
+    },
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 25084,
+    "max_node_hits": 6272,
+    "rollout_plies": {
+      "0": 6
+    },
+    "committed": {
+      "terminal_win": 25088,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-e9c7e53d361446c1a8c2101625ab07dc-23",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "group": "M4",
+    "completed": 25978,
+    "categories": {
+      "playout_tactical": 6,
+      "terminal_win_or_loss": 25972
+    },
+    "distinct_terminal_nodes": 4,
+    "repeated_terminal_visits": 25968,
+    "max_node_hits": 6493,
+    "rollout_plies": {
+      "0": 6
+    },
+    "committed": {
+      "terminal_win": 25972,
+      "terminal_loss": 0,
+      "proven_win": 6,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-a86074f56ddb473ea793eec1e5351eec-17",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "group": "M4",
+    "completed": 54,
+    "categories": {
+      "playout_unresolved": 43,
+      "playout_tactical": 11,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "24": 44,
+      "2": 1,
+      "1": 1,
+      "0": 4,
+      "3": 1,
+      "19": 1,
+      "17": 1,
+      "10": 1
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 3,
+      "proven_loss": 8,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 43,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "group": "M8",
+    "completed": 240,
+    "categories": {
+      "playout_estimated": 126,
+      "playout_tactical": 114,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "12": 129,
+      "2": 18,
+      "9": 6,
+      "10": 2,
+      "5": 3,
+      "4": 10,
+      "0": 26,
+      "1": 12,
+      "6": 5,
+      "7": 7,
+      "3": 6,
+      "8": 10,
+      "11": 6
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 43,
+      "proven_loss": 71,
+      "draw": 0,
+      "estimated": 126,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-3e21daf257ac4e07be283066e668df1d-31",
+    "group": "C",
+    "completed": 241,
+    "categories": {
+      "playout_tactical": 89,
+      "playout_estimated": 152,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "3": 15,
+      "12": 157,
+      "11": 5,
+      "7": 7,
+      "2": 10,
+      "6": 9,
+      "10": 7,
+      "5": 2,
+      "0": 3,
+      "4": 8,
+      "1": 9,
+      "9": 6,
+      "8": 3
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 50,
+      "proven_loss": 39,
+      "draw": 0,
+      "estimated": 152,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "group": "M4",
+    "completed": 69,
+    "categories": {
+      "playout_unresolved": 50,
+      "playout_tactical": 19,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "24": 50,
+      "8": 1,
+      "5": 1,
+      "11": 1,
+      "20": 1,
+      "13": 2,
+      "0": 7,
+      "18": 1,
+      "2": 2,
+      "6": 1,
+      "12": 1,
+      "16": 1
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 4,
+      "proven_loss": 15,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 50,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "group": "M8",
+    "completed": 278,
+    "categories": {
+      "playout_tactical": 131,
+      "playout_estimated": 145,
+      "terminal_win_or_loss": 2,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 2,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 1,
+    "rollout_plies": {
+      "1": 14,
+      "12": 151,
+      "3": 12,
+      "5": 8,
+      "0": 33,
+      "2": 13,
+      "7": 7,
+      "4": 13,
+      "6": 9,
+      "11": 6,
+      "8": 8,
+      "10": 2
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 2,
+      "proven_win": 26,
+      "proven_loss": 105,
+      "draw": 0,
+      "estimated": 145,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-7d12c88ca0134601be96684bdedda4f4-10",
+    "group": "C",
+    "completed": 257,
+    "categories": {
+      "playout_tactical": 90,
+      "playout_estimated": 167,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "11": 7,
+      "12": 173,
+      "10": 13,
+      "4": 9,
+      "9": 10,
+      "3": 12,
+      "8": 4,
+      "7": 2,
+      "1": 11,
+      "5": 8,
+      "2": 4,
+      "6": 1,
+      "0": 3
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 28,
+      "proven_loss": 62,
+      "draw": 0,
+      "estimated": 167,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "group": "M4",
+    "completed": 59,
+    "categories": {
+      "playout_tactical": 14,
+      "playout_unresolved": 45,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "5": 3,
+      "24": 46,
+      "12": 1,
+      "2": 1,
+      "13": 1,
+      "0": 3,
+      "16": 2,
+      "4": 2
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 2,
+      "proven_loss": 12,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 45,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "group": "M8",
+    "completed": 229,
+    "categories": {
+      "playout_tactical": 89,
+      "playout_estimated": 140,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "1": 3,
+      "12": 142,
+      "11": 12,
+      "3": 1,
+      "5": 4,
+      "6": 7,
+      "0": 26,
+      "9": 4,
+      "4": 12,
+      "10": 5,
+      "7": 6,
+      "2": 6,
+      "8": 1
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 27,
+      "proven_loss": 62,
+      "draw": 0,
+      "estimated": 140,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "archive-8fb4df90b9b941d7a40714af044d72ca-22",
+    "group": "C",
+    "completed": 222,
+    "categories": {
+      "playout_estimated": 186,
+      "playout_tactical": 36,
+      "playout_interrupted": 1
+    },
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {
+      "12": 190,
+      "9": 3,
+      "2": 3,
+      "8": 3,
+      "11": 8,
+      "4": 3,
+      "10": 6,
+      "6": 2,
+      "5": 1,
+      "7": 3
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 25,
+      "proven_loss": 11,
+      "draw": 0,
+      "estimated": 186,
+      "unresolved": 0,
+      "timeout": 1
+    }
+  },
+  {
+    "position": "win-02",
+    "group": "M4",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "win-02",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "win-02",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "block-02",
+    "group": "M4",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "block-02",
+    "group": "M8",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "block-02",
+    "group": "C",
+    "completed": 0,
+    "categories": {},
+    "distinct_terminal_nodes": 0,
+    "repeated_terminal_visits": 0,
+    "max_node_hits": 0,
+    "rollout_plies": {},
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 0,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  },
+  {
+    "position": "0ecaba3d8d5e47bb9a1e1168f699ab7b before-last-3",
+    "group": "C",
+    "completed": 25672,
+    "categories": {
+      "playout_draw": 9,
+      "terminal_draw": 25663
+    },
+    "distinct_terminal_nodes": 6,
+    "repeated_terminal_visits": 25657,
+    "max_node_hits": 4278,
+    "rollout_plies": {
+      "2": 3,
+      "1": 6
+    },
+    "committed": {
+      "terminal_win": 0,
+      "terminal_loss": 0,
+      "proven_win": 0,
+      "proven_loss": 0,
+      "draw": 25672,
+      "estimated": 0,
+      "unresolved": 0,
+      "timeout": 0
+    }
+  }
+]

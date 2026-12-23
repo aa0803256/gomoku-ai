@@ -1,0 +1,23 @@
+[
+  "-B",
+  "-X",
+  "utf8",
+  "scripts/match_runner.py",
+  "--output",
+  "E:\\Doubao_space\\AI_course\\projects\\gomoku-ai-git\\docs\\experiments\\stage4\\screen-A",
+  "--allow-dirty",
+  "--mode",
+  "gauntlet",
+  "--target",
+  "refA",
+  "--openings",
+  "balanced",
+  "--timeout-ms",
+  "250",
+  "--seed",
+  "6653",
+  "--bot",
+  "refA:alphabeta:depth=3",
+  "--bot",
+  "C:mcts:profile=correctness,ordering=jump,candidate_policy=protected,candidate_scope=root,rollout=heuristic,vcf=1,guard=dynamic,fast_order=1,adaptive=1,telemetry=full"
+]

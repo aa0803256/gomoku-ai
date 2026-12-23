@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "tournament_id": "784102b0d89c4fa6882e4005e475eb75",
+  "created_at": "2026-12-16T11:55:27.678714+00:00",
+  "rule": "freestyle",
+  "timeout_ms": 2000,
+  "base_seed": 593531,
+  "players": [
+    {
+      "player_id": "55f1a6ded2c2402f84cf3ec04848a570",
+      "name": "A",
+      "algo_tag": "alphabeta",
+      "version": "1.2",
+      "config": {
+        "profile": "baseline",
+        "depth": 3,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full"
+      }
+    },
+    {
+      "player_id": "592f2fd089ee407196a8fd4872cef73b",
+      "name": "E",
+      "algo_tag": "enhanced",
+      "version": "1.2",
+      "config": {
+        "profile": "baseline",
+        "depth": 5,
+        "simulations": null,
+        "ordering": "contiguous",
+        "rollout": null,
+        "vcf": false,
+        "pvs": false,
+        "candidate_policy": "ranked",
+        "candidate_radius": 2,
+        "candidate_limit": 12,
+        "reserve_limit": 0,
+        "composite_scoring": false,
+        "reply_check": false,
+        "telemetry": "full"
+      }
+    }
+  ],
+  "openings": [
+    {
+      "opening_id": "league5",
+      "name": "league5",
+      "move_count": 6,
+      "initial_moves": [
+        {
+          "x": 7,
+          "y": 7
+        },
+        {
+          "x": 6,
+          "y": 8
+        },
+        {
+          "x": 9,
+          "y": 8
+        },
+        {
+          "x": 8,
+          "y": 9
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 7
+        }
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "game_id": "4560c5e3b2324ae3af61b8777c2f0647",
+      "tournament_id": "784102b0d89c4fa6882e4005e475eb75",
+      "sequence": 1,
+      "opening_id": "league5",
+      "black_id": "55f1a6ded2c2402f84cf3ec04848a570",
+      "white_id": "592f2fd089ee407196a8fd4872cef73b",
+      "seeds": {
+        "55f1a6ded2c2402f84cf3ec04848a570": 593531,
+        "592f2fd089ee407196a8fd4872cef73b": 593532
+      }
+    },
+    {
+      "game_id": "d1a0b6db09624882bb90bfa0d1aa1fc7",
+      "tournament_id": "784102b0d89c4fa6882e4005e475eb75",
+      "sequence": 2,
+      "opening_id": "league5",
+      "black_id": "592f2fd089ee407196a8fd4872cef73b",
+      "white_id": "55f1a6ded2c2402f84cf3ec04848a570",
+      "seeds": {
+        "55f1a6ded2c2402f84cf3ec04848a570": 593531,
+        "592f2fd089ee407196a8fd4872cef73b": 593532
+      }
+    }
+  ],
+  "name": "双循环赛 · 75eb75"
+}

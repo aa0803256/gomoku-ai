@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550"
+viewBox="0 0 900 550" role="img" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>2,000 ms 综合换先得分矩阵</title>
+<desc>6 个引擎 · 15 对换先 · 30 局 · 1 套独立开局</desc>
+<rect x="0" y="0" width="900" height="550" rx="0" fill="#ffffff"/>
+<text x="37" y="45" font-size="25" fill="#14263d" text-anchor="start">2,000 ms 综合换先得分矩阵</text>
+<text x="37" y="75" font-size="14" fill="#475569" text-anchor="start">6 个引擎 · 15 对换先 · 30 局 · 1 套独立开局</text>
+<text x="43" y="118" font-size="15" fill="#475569" text-anchor="start">行方对列方得分（每格两局）</text>
+<text x="806" y="152" font-size="15" fill="#475569" text-anchor="middle">总分/10</text>
+<text x="245" y="152" font-size="16" fill="#14263d" text-anchor="middle">G0</text>
+<text x="345" y="152" font-size="16" fill="#14263d" text-anchor="middle">GP</text>
+<text x="445" y="152" font-size="16" fill="#14263d" text-anchor="middle">M1</text>
+<text x="545" y="152" font-size="16" fill="#14263d" text-anchor="middle">M8</text>
+<text x="645" y="152" font-size="16" fill="#14263d" text-anchor="middle">A</text>
+<text x="745" y="152" font-size="16" fill="#14263d" text-anchor="middle">E</text>
+<text x="169" y="199" font-size="18" fill="#14263d" text-anchor="end">G0</text>
+<rect x="200" y="164" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="245" y="198" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<rect x="300" y="164" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="345" y="198" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="400" y="164" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="445" y="198" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="500" y="164" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="545" y="198" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<rect x="600" y="164" width="90" height="53" rx="4" fill="#f2e8e0"/>
+<text x="645" y="198" font-size="19" fill="#14263d" text-anchor="middle">0.5</text>
+<rect x="700" y="164" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="745" y="198" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<text x="806" y="199" font-size="18" fill="#14263d" text-anchor="middle">3.5</text>
+<text x="169" y="259" font-size="18" fill="#14263d" text-anchor="end">GP</text>
+<rect x="200" y="224" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="245" y="258" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="300" y="224" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="345" y="258" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<rect x="400" y="224" width="90" height="53" rx="4" fill="#f2e8e0"/>
+<text x="445" y="258" font-size="19" fill="#14263d" text-anchor="middle">0.5</text>
+<rect x="500" y="224" width="90" height="53" rx="4" fill="#f2e8e0"/>
+<text x="545" y="258" font-size="19" fill="#14263d" text-anchor="middle">0.5</text>
+<rect x="600" y="224" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="645" y="258" font-size="19" fill="white" text-anchor="middle">2</text>
+<rect x="700" y="224" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="745" y="258" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<text x="806" y="259" font-size="18" fill="#14263d" text-anchor="middle">5</text>
+<text x="169" y="319" font-size="18" fill="#14263d" text-anchor="end">M1</text>
+<rect x="200" y="284" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="245" y="318" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="300" y="284" width="90" height="53" rx="4" fill="#c8e1ea"/>
+<text x="345" y="318" font-size="19" fill="#14263d" text-anchor="middle">1.5</text>
+<rect x="400" y="284" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="445" y="318" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<rect x="500" y="284" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="545" y="318" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<rect x="600" y="284" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="645" y="318" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="700" y="284" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="745" y="318" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<text x="806" y="319" font-size="18" fill="#14263d" text-anchor="middle">3.5</text>
+<text x="169" y="379" font-size="18" fill="#14263d" text-anchor="end">M8</text>
+<rect x="200" y="344" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="245" y="378" font-size="19" fill="white" text-anchor="middle">2</text>
+<rect x="300" y="344" width="90" height="53" rx="4" fill="#c8e1ea"/>
+<text x="345" y="378" font-size="19" fill="#14263d" text-anchor="middle">1.5</text>
+<rect x="400" y="344" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="445" y="378" font-size="19" fill="white" text-anchor="middle">2</text>
+<rect x="500" y="344" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="545" y="378" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<rect x="600" y="344" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="645" y="378" font-size="19" fill="white" text-anchor="middle">2</text>
+<rect x="700" y="344" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="745" y="378" font-size="19" fill="white" text-anchor="middle">2</text>
+<text x="806" y="379" font-size="18" fill="#14263d" text-anchor="middle">9.5</text>
+<text x="169" y="439" font-size="18" fill="#14263d" text-anchor="end">A</text>
+<rect x="200" y="404" width="90" height="53" rx="4" fill="#c8e1ea"/>
+<text x="245" y="438" font-size="19" fill="#14263d" text-anchor="middle">1.5</text>
+<rect x="300" y="404" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="345" y="438" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<rect x="400" y="404" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="445" y="438" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="500" y="404" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="545" y="438" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<rect x="600" y="404" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="645" y="438" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<rect x="700" y="404" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="745" y="438" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<text x="806" y="439" font-size="18" fill="#14263d" text-anchor="middle">3.5</text>
+<text x="169" y="499" font-size="18" fill="#14263d" text-anchor="end">E</text>
+<rect x="200" y="464" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="245" y="498" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="300" y="464" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="345" y="498" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="400" y="464" width="90" height="53" rx="4" fill="#226f87"/>
+<text x="445" y="498" font-size="19" fill="white" text-anchor="middle">2</text>
+<rect x="500" y="464" width="90" height="53" rx="4" fill="#f5e2dc"/>
+<text x="545" y="498" font-size="19" fill="#14263d" text-anchor="middle">0</text>
+<rect x="600" y="464" width="90" height="53" rx="4" fill="#edf3f6"/>
+<text x="645" y="498" font-size="19" fill="#14263d" text-anchor="middle">1</text>
+<rect x="700" y="464" width="90" height="53" rx="4" fill="#eef0f2"/>
+<text x="745" y="498" font-size="19" fill="#14263d" text-anchor="middle">—</text>
+<text x="806" y="499" font-size="18" fill="#14263d" text-anchor="middle">5</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "league_roster": ["G0", "GP", "M1", "M8", "A", "E"],
+  "greedy": {"representative": "GP", "defense_option": "GD", "tactical_profile_option": "GT"},
+  "mcts": {"representative": "M8", "research_options": ["D", "C", "CO"]},
+  "alpha_beta": {"fixed_depth": "A", "python_enhanced": "E", "cpp_separate": "X"},
+  "basis": {
+    "GP": "GP, GD and GT each scored 19/20 on the independent fixture set and tied both primary swap games against GP. GP uses fewer options.",
+    "M8": "M8, D, C and CO each scored 20/20. Each challenger split the primary 2000 ms pair against M8, so M8 represents the enhanced configuration.",
+    "X": "Separate compiler and fixture validation. Excluded from the balanced Python six-engine league."
+  }
+}

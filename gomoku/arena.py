@@ -1,6 +1,7 @@
 """TCP player connections and the single-writer referee for one active game."""
 
 import asyncio
+from time import perf_counter_ns
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from uuid import uuid4
@@ -15,6 +16,7 @@ class Peer:
     writer: asyncio.StreamWriter
     online: bool = True
     drain_task: asyncio.Task | None = None
+    progress: bool = False
 
     @property
     def id(self):
@@ -30,7 +32,8 @@ class Event:
 
 
 class Arena:
-    def __init__(self, ready_timeout=5.0, registration_timeout=5.0):
+    def __init__(self, ready_timeout=5.0, registration_timeout=5.0, *, timing=None):
+        self._timing = timing
         self.ready_timeout = ready_timeout
         self.registration_timeout = registration_timeout
         self._peers = {}
@@ -55,7 +58,17 @@ class Arena:
                 return
             while peer.online:
                 try:
-                    packet, at = await read_received(reader)
+                    frame_ns = None
+
+                    def stamp():
+                        nonlocal frame_ns
+                        frame_ns = perf_counter_ns()
+
+                    packet, at = await read_received(reader, on_frame=stamp if self._timing is not None else None)
+                    if frame_ns is not None and packet.get("type") == "MOVE":
+                        game_id, turn = packet.get("game_id"), packet.get("turn")
+                        if valid_id(game_id) and type(turn) is int and (game_id, turn) in self._timing:
+                            self._timing[game_id, turn].setdefault("frame_ns", frame_ns)
                     packet = validate_client(packet)
                 except FrameTooLong:
                     break
@@ -106,10 +119,20 @@ class Arena:
             return None
         metadata = {key: packet[key].strip() for key in ("name", "algo_tag", "version")}
         metadata["player_id"] = uuid4().hex
-        peer = Peer(metadata, writer)
+        if isinstance(packet.get("config"), dict):
+            metadata["config"] = {
+                k: v for k, v in packet["config"].items()
+                if k in ("depth", "simulations", "ordering", "rollout", "vcf", "pvs", "profile",
+                         "candidate_policy", "candidate_radius", "candidate_limit", "reserve_limit",
+                         "composite_scoring", "reply_check", "telemetry", "candidate_scope",
+                         "expansion", "rollout_plies", "rollout_sample", "rollout_cutoff",
+                         "vcf_attacks", "vcf_ms", "root_proof", "guard", "opponent_vcf", "adaptive", "fast_order")
+                and (v is None or type(v) in (int, bool, str) and len(str(v)) <= 32)
+            }
+        peer = Peer(metadata, writer, progress=packet.get("progress") is True and "config" in metadata)
         self._peers[peer.id] = peer
         self.send(peer, {"type": "REGISTERED", "protocol_version": VERSION,
-                         "player_id": peer.id})
+                         "player_id": peer.id, **({"progress": True} if peer.progress else {})})
         self.on_players_changed()
         return peer
 
@@ -120,6 +143,17 @@ class Arena:
               or packet["game_id"] != self.active.id
               or self.active.result is not None):
             self._error(peer, "OUT_OF_STATE", "消息与当前棋局不匹配", packet)
+        elif packet["type"] == "THINK":
+            game = self.active
+            if (peer.progress and game.phase == "WAIT_MOVE" and peer.id == game.current
+                    and game.deadline is not None and packet["turn"] == game.board.turn
+                    and game.next_progress <= at < game.deadline):
+                game.next_progress = at + 0.20
+                if len(game.frames) < 32:
+                    game.frames.append({"turn": packet["turn"],
+                                        "elapsed_ms": int((at - game.turn_start) * 1000),
+                                        "analysis": packet["analysis"]})
+                game.publish(packet["analysis"])
         else:
             self.active.events.put_nowait(Event(packet["type"], at, peer.id, packet))
 
@@ -204,6 +238,8 @@ class _Match:
     def __init__(self, arena, fixture, opening, timeout_ms, on_snapshot):
         self.arena = arena
         self.fixture = fixture
+        self.next_progress = 0
+        self.started_at = datetime.now(timezone.utc).isoformat()
         self.id = fixture["game_id"]
         self.opening = opening
         self.board = Board.from_opening(opening["initial_moves"])
@@ -334,9 +370,13 @@ class _Match:
         current = self.current
         other = self.sides[2 - self.board.color]
         started_at = self.loop.time()
+        self.turn_start = self.next_progress = started_at
+        self.frames = []
         self.turn_pending = False
         human_turn = current == self.human_id
         self.deadline = None if human_turn else started_at + self.timeout_ms / 1000
+        if not human_turn and self.arena._timing is not None:
+            self.arena._timing[self.id, turn] = {"request_ns": perf_counter_ns()}
         if human_turn or self._send(current, "YOUR_TURN", turn=turn,
                                     board_state=self.board.snapshot(), remain_ms=self.timeout_ms):
             self.publish()
@@ -368,6 +408,8 @@ class _Match:
                         elapsed_ms=max(0, int((event.at - started_at) * 1000)))
             if "telemetry" in event.packet:
                 move["telemetry"] = event.packet["telemetry"]
+            if self.frames:
+                move["snapshots"] = self.frames
             self.moves.append(move)
             line = self.board.winning_line(x, y)
             if line:
@@ -387,12 +429,14 @@ class _Match:
             self._send(player_id, "GAME_OVER", final_board=self.board.snapshot(), **self.result)
         self.publish()
 
-    def publish(self):
+    def publish(self, progress=None):
         self.on_snapshot({
+            **({"progress": progress} if progress else {}),
             "game_id": self.id, "phase": self.phase, "black_id": self.sides[0],
             "white_id": self.sides[1], "turn": None if self.result else self.board.turn,
             "current_player_id": None if self.result else self.current,
             "board_state": self.board.snapshot(),
+            "initial_moves": self.opening["initial_moves"], "moves": self.moves.copy(),
             "move_history": [dict(move) for move in self.board.move_stack],
             "last_move": ((self.moves or self.board.move_stack)[-1]
                           if self.board.move_stack else None),
@@ -404,7 +448,12 @@ class _Match:
     def record(self):
         black, white = self.sides
         return {
-            "schema_version": 1, "game_id": self.id,
+            "schema_version": 1, "game_id": self.id, "started_at": self.started_at,
+            "final_board": self.board.snapshot(),
+            "elapsed_by_color_ms": {
+                side: sum(m["elapsed_ms"] for m in self.moves if m["color"] == color)
+                for color, side in enumerate(("black", "white"), 1)
+            },
             "tournament_id": self.fixture["tournament_id"], "sequence": self.fixture["sequence"],
             "black": self._metadata("black", black), "white": self._metadata("white", white),
             "opening_id": self.opening["opening_id"], "rule": "freestyle",

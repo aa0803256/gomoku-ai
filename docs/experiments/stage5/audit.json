@@ -1,0 +1,4916 @@
+{
+  "tactical": {
+    "G0": {
+      "correct": 18,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.804,
+        1.0649,
+        1.0859
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        0,
+        0
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          1,
+          5
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "compound-1",
+        "continued_four-1"
+      ]
+    },
+    "G1": {
+      "correct": 18,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.5413,
+        0.989,
+        1.1574
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        0,
+        0
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          1,
+          5
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "compound-1",
+        "continued_four-1"
+      ]
+    },
+    "GP": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        2.9414,
+        4.9868,
+        7.1526
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        10,
+        10
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "continued_four-2"
+      ]
+    },
+    "GD": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        3.3349,
+        7.5645,
+        10.1734
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        10,
+        10
+      ],
+      "vcf": {},
+      "opponent_vcf": {
+        "skip": 83
+      },
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "continued_four-2"
+      ]
+    },
+    "GT": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        4.6464,
+        8.8259,
+        10.7829
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        10,
+        10
+      ],
+      "vcf": {},
+      "opponent_vcf": {
+        "skip": 83
+      },
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "continued_four-2"
+      ]
+    },
+    "M1": {
+      "correct": 17,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        234.5361,
+        248.8063,
+        249.8094
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        10,
+        10
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          1,
+          1
+        ],
+        "vcf": [
+          2,
+          0
+        ]
+      },
+      "errors": [
+        "block_two_wins-1",
+        "continued_four-1",
+        "continued_four-2"
+      ]
+    },
+    "M7": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.3062,
+        246.0008,
+        246.7763
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        2,
+        2
+      ],
+      "vcf": {
+        "proven": 8,
+        "unknown": 4
+      },
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          1,
+          1
+        ],
+        "vcf": [
+          0,
+          2
+        ]
+      },
+      "errors": [
+        "block_two_wins-2"
+      ]
+    },
+    "M8": {
+      "correct": 20,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.2871,
+        246.9276,
+        247.1978
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        2,
+        2
+      ],
+      "vcf": {
+        "proven": 8,
+        "unknown": 4
+      },
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          0,
+          2
+        ]
+      },
+      "errors": []
+    },
+    "D": {
+      "correct": 20,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.2837,
+        246.8748,
+        247.2724
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        2,
+        2
+      ],
+      "vcf": {
+        "proven": 8,
+        "unknown": 4
+      },
+      "opponent_vcf": {
+        "skip": 48
+      },
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          0,
+          2
+        ]
+      },
+      "errors": []
+    },
+    "C": {
+      "correct": 20,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.2803,
+        246.0358,
+        247.0385
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        2,
+        2
+      ],
+      "vcf": {
+        "proven": 8,
+        "unknown": 4
+      },
+      "opponent_vcf": {
+        "skip": 48
+      },
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          0,
+          2
+        ]
+      },
+      "errors": []
+    },
+    "CO": {
+      "correct": 20,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.2836,
+        246.5323,
+        246.6278
+      ],
+      "oracle_plan": [
+        20,
+        20
+      ],
+      "recorded_candidates": [
+        2,
+        2
+      ],
+      "vcf": {
+        "proven": 8,
+        "unknown": 4
+      },
+      "opponent_vcf": {
+        "limit": 28,
+        "skip": 20
+      },
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          0,
+          2
+        ]
+      },
+      "errors": []
+    },
+    "A": {
+      "correct": 18,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        27.0839,
+        50.2672,
+        51.2196
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        0,
+        0
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          2,
+          0
+        ]
+      },
+      "errors": [
+        "continued_four-1",
+        "continued_four-2"
+      ]
+    },
+    "E": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        32.5604,
+        246.708,
+        249.2646
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        0,
+        0
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "continued_four-2"
+      ]
+    },
+    "X": {
+      "correct": 19,
+      "total": 20,
+      "legal_quiet": 2,
+      "milliseconds": [
+        0.7363,
+        250.4725,
+        251.5851
+      ],
+      "oracle_plan": [
+        0,
+        0
+      ],
+      "recorded_candidates": [
+        0,
+        0
+      ],
+      "vcf": {},
+      "opponent_vcf": {},
+      "by_kind": {
+        "win": [
+          0,
+          6
+        ],
+        "block": [
+          0,
+          4
+        ],
+        "fork": [
+          0,
+          6
+        ],
+        "deny": [
+          0,
+          2
+        ],
+        "vcf": [
+          1,
+          1
+        ]
+      },
+      "errors": [
+        "continued_four-2"
+      ]
+    }
+  },
+  "matches": {
+    "screen": {
+      "all": {
+        "games": 14,
+        "reason": {
+          "BOARD_FULL": 5,
+          "FIVE": 9
+        },
+        "standings": {
+          "G0": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 518,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "G1": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 501,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GD": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1374,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              0,
+              3,
+              1
+            ],
+            "black": [
+              0,
+              2,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.375,
+            "moves": 339,
+            "elapsed_total_ms": 1667,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GT": {
+            "wdl": [
+              1,
+              1,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.75,
+            "moves": 120,
+            "elapsed_total_ms": 1014,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 23,
+              "proven_loss": 15,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 124,
+              "timeout": 3
+            },
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 5,
+            "elapsed_total_ms": 702,
+            "sim_total": 162,
+            "ms_p50_p95_p99": [
+              233,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              48,
+              62,
+              62
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              2,
+              2
+            ]
+          },
+          "M7": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 15,
+              "proven_loss": 7,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 81,
+              "timeout": 2
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 6,
+            "elapsed_total_ms": 469,
+            "sim_total": 103,
+            "ms_p50_p95_p99": [
+              0,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              0,
+              53,
+              53
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              2,
+              2
+            ]
+          },
+          "C": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 461,
+              "proven_loss": 211,
+              "draw": 0,
+              "estimated": 777,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 13,
+            "elapsed_total_ms": 1639,
+            "sim_total": 1449,
+            "ms_p50_p95_p99": [
+              233,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              178,
+              244,
+              244
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "M8": {
+            "wdl": [
+              2,
+              0,
+              4
+            ],
+            "black": [
+              0,
+              0,
+              3
+            ],
+            "white": [
+              2,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 36,
+              "proven_win": 1255,
+              "proven_loss": 1998,
+              "draw": 0,
+              "estimated": 3468,
+              "unresolved": 0,
+              "timeout": 34
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 0.3333333333333333,
+            "moves": 54,
+            "elapsed_total_ms": 7992,
+            "sim_total": 6757,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              180,
+              224,
+              253
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "CO": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 721,
+              "proven_loss": 519,
+              "draw": 0,
+              "estimated": 1582,
+              "unresolved": 0,
+              "timeout": 14
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 23,
+            "elapsed_total_ms": 3280,
+            "sim_total": 2822,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              184,
+              219,
+              223
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "D": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 517,
+              "proven_loss": 491,
+              "draw": 0,
+              "estimated": 1401,
+              "unresolved": 0,
+              "timeout": 13
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 19,
+            "elapsed_total_ms": 3045,
+            "sim_total": 2409,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              171,
+              220,
+              220
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              6,
+              6
+            ]
+          }
+        },
+        "matrix": {
+          "G0": {
+            "G1": 1.0
+          },
+          "G1": {
+            "G0": 1.0
+          },
+          "GD": {
+            "GP": 1.0
+          },
+          "GP": {
+            "GD": 1.0,
+            "GT": 0.5
+          },
+          "GT": {
+            "GP": 1.5
+          },
+          "M1": {
+            "M7": 0.0
+          },
+          "M7": {
+            "M1": 2.0
+          },
+          "C": {
+            "M8": 2.0
+          },
+          "M8": {
+            "C": 0.0,
+            "CO": 1.0,
+            "D": 1.0
+          },
+          "CO": {
+            "M8": 1.0
+          },
+          "D": {
+            "M8": 1.0
+          }
+        }
+      },
+      "no_timeout_pairs": {
+        "games": 14,
+        "reason": {
+          "BOARD_FULL": 5,
+          "FIVE": 9
+        },
+        "standings": {
+          "G0": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 518,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "G1": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 501,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GD": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1374,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              0,
+              3,
+              1
+            ],
+            "black": [
+              0,
+              2,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.375,
+            "moves": 339,
+            "elapsed_total_ms": 1667,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GT": {
+            "wdl": [
+              1,
+              1,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.75,
+            "moves": 120,
+            "elapsed_total_ms": 1014,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 23,
+              "proven_loss": 15,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 124,
+              "timeout": 3
+            },
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 5,
+            "elapsed_total_ms": 702,
+            "sim_total": 162,
+            "ms_p50_p95_p99": [
+              233,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              48,
+              62,
+              62
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              2,
+              2
+            ]
+          },
+          "M7": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 15,
+              "proven_loss": 7,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 81,
+              "timeout": 2
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 6,
+            "elapsed_total_ms": 469,
+            "sim_total": 103,
+            "ms_p50_p95_p99": [
+              0,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              0,
+              53,
+              53
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              2,
+              2
+            ]
+          },
+          "C": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 461,
+              "proven_loss": 211,
+              "draw": 0,
+              "estimated": 777,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 13,
+            "elapsed_total_ms": 1639,
+            "sim_total": 1449,
+            "ms_p50_p95_p99": [
+              233,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              178,
+              244,
+              244
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "M8": {
+            "wdl": [
+              2,
+              0,
+              4
+            ],
+            "black": [
+              0,
+              0,
+              3
+            ],
+            "white": [
+              2,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 36,
+              "proven_win": 1255,
+              "proven_loss": 1998,
+              "draw": 0,
+              "estimated": 3468,
+              "unresolved": 0,
+              "timeout": 34
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 0.3333333333333333,
+            "moves": 54,
+            "elapsed_total_ms": 7992,
+            "sim_total": 6757,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              180,
+              224,
+              253
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "CO": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 721,
+              "proven_loss": 519,
+              "draw": 0,
+              "estimated": 1582,
+              "unresolved": 0,
+              "timeout": 14
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 23,
+            "elapsed_total_ms": 3280,
+            "sim_total": 2822,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              184,
+              219,
+              223
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              5
+            ]
+          },
+          "D": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 517,
+              "proven_loss": 491,
+              "draw": 0,
+              "estimated": 1401,
+              "unresolved": 0,
+              "timeout": 13
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 19,
+            "elapsed_total_ms": 3045,
+            "sim_total": 2409,
+            "ms_p50_p95_p99": [
+              234,
+              235,
+              235
+            ],
+            "sims_p50_p95_p99": [
+              171,
+              220,
+              220
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              6,
+              6
+            ]
+          }
+        },
+        "matrix": {
+          "G0": {
+            "G1": 1.0
+          },
+          "G1": {
+            "G0": 1.0
+          },
+          "GD": {
+            "GP": 1.0
+          },
+          "GP": {
+            "GD": 1.0,
+            "GT": 0.5
+          },
+          "GT": {
+            "GP": 1.5
+          },
+          "M1": {
+            "M7": 0.0
+          },
+          "M7": {
+            "M1": 2.0
+          },
+          "C": {
+            "M8": 2.0
+          },
+          "M8": {
+            "C": 0.0,
+            "CO": 1.0,
+            "D": 1.0
+          },
+          "CO": {
+            "M8": 1.0
+          },
+          "D": {
+            "M8": 1.0
+          }
+        }
+      },
+      "pairs": {
+        "G0-G1": {
+          "points": {
+            "G0": {
+              "G1": 1.0
+            },
+            "G1": {
+              "G0": 1.0
+            }
+          },
+          "ids": [
+            "245f1e3223cf4ef394dad20a7a5b3aa5",
+            "489ba1798fdf4058abc686171f9e1b99"
+          ],
+          "seed": {
+            "8a7d0eb7ae764e30af56d76cd1c7078b": 508091,
+            "9cb452934fc549d8beb9fd08f3215218": 508092
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "245f1e3223cf4ef394dad20a7a5b3aa5": [
+              "G0",
+              "G1"
+            ],
+            "489ba1798fdf4058abc686171f9e1b99": [
+              "G1",
+              "G0"
+            ]
+          }
+        },
+        "GP-GD": {
+          "points": {
+            "GD": {
+              "GP": 1.0
+            },
+            "GP": {
+              "GD": 1.0
+            }
+          },
+          "ids": [
+            "63fba36ab06d465a89f440ee5c61e4fe",
+            "89ac5d4806014dbe9aab9120a82e2f8e"
+          ],
+          "seed": {
+            "e1e59c810f5249ee8072153a1d6bad50": 508091,
+            "a9f91baae875492a9ad316131bc68ad4": 508092
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "63fba36ab06d465a89f440ee5c61e4fe": [
+              "GD",
+              "GP"
+            ],
+            "89ac5d4806014dbe9aab9120a82e2f8e": [
+              "GP",
+              "GD"
+            ]
+          }
+        },
+        "GP-GT": {
+          "points": {
+            "GP": {
+              "GT": 0.5
+            },
+            "GT": {
+              "GP": 1.5
+            }
+          },
+          "ids": [
+            "22ae85731dc84b76b4e33399b8aa87cc",
+            "7e226c24748144afb93c2100eb8f5ddf"
+          ],
+          "seed": {
+            "ef85e6fbc11941ec86923c72481f0fd0": 508091,
+            "583a0493fa2f420d91e64ed79468edf5": 508092
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "FIVE"
+          ],
+          "colors": {
+            "22ae85731dc84b76b4e33399b8aa87cc": [
+              "GP",
+              "GT"
+            ],
+            "7e226c24748144afb93c2100eb8f5ddf": [
+              "GT",
+              "GP"
+            ]
+          }
+        },
+        "M1-M7": {
+          "points": {
+            "M1": {
+              "M7": 0.0
+            },
+            "M7": {
+              "M1": 2.0
+            }
+          },
+          "ids": [
+            "64af5d9a2f5d41cd9d2d05b29225eb9c",
+            "8f9b218d53a5441e8d7f2ba997a2b4b3"
+          ],
+          "seed": {
+            "f499bc35914e456fbc8f4b9991502868": 508091,
+            "aafb7f5fbecf4e03ad330edebd96735a": 508092
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "64af5d9a2f5d41cd9d2d05b29225eb9c": [
+              "M1",
+              "M7"
+            ],
+            "8f9b218d53a5441e8d7f2ba997a2b4b3": [
+              "M7",
+              "M1"
+            ]
+          }
+        },
+        "M8-C": {
+          "points": {
+            "C": {
+              "M8": 2.0
+            },
+            "M8": {
+              "C": 0.0
+            }
+          },
+          "ids": [
+            "5a8ca4ad5ddf4b869920e5fb3da73e1e",
+            "703aa49041e743cbaff04b7658d6a4a5"
+          ],
+          "seed": {
+            "3474b73206c048a7a40a89237284409a": 508091,
+            "dcf60a782d624ac88f5d3e2cf76bd94e": 508092
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "5a8ca4ad5ddf4b869920e5fb3da73e1e": [
+              "C",
+              "M8"
+            ],
+            "703aa49041e743cbaff04b7658d6a4a5": [
+              "M8",
+              "C"
+            ]
+          }
+        },
+        "M8-CO": {
+          "points": {
+            "M8": {
+              "CO": 1.0
+            },
+            "CO": {
+              "M8": 1.0
+            }
+          },
+          "ids": [
+            "085608601a894481ad1e10c7bfc9ba5b",
+            "ac87f735adeb4801906f94a015e63361"
+          ],
+          "seed": {
+            "9278cf4408ec48d893de569dbfee650f": 508091,
+            "bd6a8f5438e94ff3acf80d0ae663d323": 508092
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "085608601a894481ad1e10c7bfc9ba5b": [
+              "M8",
+              "CO"
+            ],
+            "ac87f735adeb4801906f94a015e63361": [
+              "CO",
+              "M8"
+            ]
+          }
+        },
+        "M8-D": {
+          "points": {
+            "D": {
+              "M8": 1.0
+            },
+            "M8": {
+              "D": 1.0
+            }
+          },
+          "ids": [
+            "221c251eacc5430a9fa12bbad81cea0f",
+            "f317aa8012ac4b528fdd7e9b0f751c7a"
+          ],
+          "seed": {
+            "d538eac7e60448c3aeea52322359e449": 508091,
+            "f81dc3e5c50d4e5d84600f14c34e71ed": 508092
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "221c251eacc5430a9fa12bbad81cea0f": [
+              "D",
+              "M8"
+            ],
+            "f317aa8012ac4b528fdd7e9b0f751c7a": [
+              "M8",
+              "D"
+            ]
+          }
+        }
+      }
+    },
+    "choose": {
+      "all": {
+        "games": 10,
+        "reason": {
+          "BOARD_FULL": 4,
+          "FIVE": 6
+        },
+        "standings": {
+          "GD": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1757,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              0,
+              4,
+              0
+            ],
+            "black": [
+              0,
+              2,
+              0
+            ],
+            "white": [
+              0,
+              2,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 0.5,
+            "moves": 438,
+            "elapsed_total_ms": 1911,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GT": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1802,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M8": {
+            "wdl": [
+              3,
+              0,
+              3
+            ],
+            "black": [
+              3,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              3
+            ],
+            "rollouts": {
+              "terminal_win": 10644,
+              "terminal_loss": 1712,
+              "proven_win": 12101,
+              "proven_loss": 10665,
+              "draw": 0,
+              "estimated": 21326,
+              "unresolved": 0,
+              "timeout": 26
+            },
+            "timeout_losses": 0,
+            "points": 3.0,
+            "score_rate": 0.5,
+            "moves": 43,
+            "elapsed_total_ms": 47127,
+            "sim_total": 56448,
+            "ms_p50_p95_p99": [
+              1811,
+              1813,
+              1813
+            ],
+            "sims_p50_p95_p99": [
+              1681,
+              2047,
+              7076
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              7,
+              7
+            ]
+          },
+          "C": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 94,
+              "terminal_loss": 121,
+              "proven_win": 2948,
+              "proven_loss": 3843,
+              "draw": 0,
+              "estimated": 6594,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 13,
+            "elapsed_total_ms": 13339,
+            "sim_total": 13600,
+            "ms_p50_p95_p99": [
+              1905,
+              1907,
+              1907
+            ],
+            "sims_p50_p95_p99": [
+              1775,
+              2149,
+              2149
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              8,
+              8
+            ]
+          },
+          "CO": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 303,
+              "terminal_loss": 8645,
+              "proven_win": 5941,
+              "proven_loss": 6095,
+              "draw": 0,
+              "estimated": 13204,
+              "unresolved": 0,
+              "timeout": 13
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 18,
+            "elapsed_total_ms": 24771,
+            "sim_total": 34188,
+            "ms_p50_p95_p99": [
+              1905,
+              1907,
+              1907
+            ],
+            "sims_p50_p95_p99": [
+              1826,
+              10698,
+              10698
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              7,
+              7
+            ]
+          },
+          "D": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 24,
+              "terminal_loss": 6318,
+              "proven_win": 2417,
+              "proven_loss": 4001,
+              "draw": 0,
+              "estimated": 5281,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 12,
+            "elapsed_total_ms": 12684,
+            "sim_total": 18041,
+            "ms_p50_p95_p99": [
+              1812,
+              1812,
+              1812
+            ],
+            "sims_p50_p95_p99": [
+              1446,
+              8291,
+              8291
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              6,
+              6
+            ]
+          }
+        },
+        "matrix": {
+          "GD": {
+            "GP": 1.0
+          },
+          "GP": {
+            "GD": 1.0,
+            "GT": 1.0
+          },
+          "GT": {
+            "GP": 1.0
+          },
+          "M8": {
+            "C": 1.0,
+            "CO": 1.0,
+            "D": 1.0
+          },
+          "C": {
+            "M8": 1.0
+          },
+          "CO": {
+            "M8": 1.0
+          },
+          "D": {
+            "M8": 1.0
+          }
+        }
+      },
+      "no_timeout_pairs": {
+        "games": 10,
+        "reason": {
+          "BOARD_FULL": 4,
+          "FIVE": 6
+        },
+        "standings": {
+          "GD": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1757,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              0,
+              4,
+              0
+            ],
+            "black": [
+              0,
+              2,
+              0
+            ],
+            "white": [
+              0,
+              2,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 0.5,
+            "moves": 438,
+            "elapsed_total_ms": 1911,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GT": {
+            "wdl": [
+              0,
+              2,
+              0
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 219,
+            "elapsed_total_ms": 1802,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              14,
+              16,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M8": {
+            "wdl": [
+              3,
+              0,
+              3
+            ],
+            "black": [
+              3,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              3
+            ],
+            "rollouts": {
+              "terminal_win": 10644,
+              "terminal_loss": 1712,
+              "proven_win": 12101,
+              "proven_loss": 10665,
+              "draw": 0,
+              "estimated": 21326,
+              "unresolved": 0,
+              "timeout": 26
+            },
+            "timeout_losses": 0,
+            "points": 3.0,
+            "score_rate": 0.5,
+            "moves": 43,
+            "elapsed_total_ms": 47127,
+            "sim_total": 56448,
+            "ms_p50_p95_p99": [
+              1811,
+              1813,
+              1813
+            ],
+            "sims_p50_p95_p99": [
+              1681,
+              2047,
+              7076
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              7,
+              7
+            ]
+          },
+          "C": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 94,
+              "terminal_loss": 121,
+              "proven_win": 2948,
+              "proven_loss": 3843,
+              "draw": 0,
+              "estimated": 6594,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 13,
+            "elapsed_total_ms": 13339,
+            "sim_total": 13600,
+            "ms_p50_p95_p99": [
+              1905,
+              1907,
+              1907
+            ],
+            "sims_p50_p95_p99": [
+              1775,
+              2149,
+              2149
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              8,
+              8
+            ]
+          },
+          "CO": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 303,
+              "terminal_loss": 8645,
+              "proven_win": 5941,
+              "proven_loss": 6095,
+              "draw": 0,
+              "estimated": 13204,
+              "unresolved": 0,
+              "timeout": 13
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 18,
+            "elapsed_total_ms": 24771,
+            "sim_total": 34188,
+            "ms_p50_p95_p99": [
+              1905,
+              1907,
+              1907
+            ],
+            "sims_p50_p95_p99": [
+              1826,
+              10698,
+              10698
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              7,
+              7
+            ]
+          },
+          "D": {
+            "wdl": [
+              1,
+              0,
+              1
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 24,
+              "terminal_loss": 6318,
+              "proven_win": 2417,
+              "proven_loss": 4001,
+              "draw": 0,
+              "estimated": 5281,
+              "unresolved": 0,
+              "timeout": 7
+            },
+            "timeout_losses": 0,
+            "points": 1.0,
+            "score_rate": 0.5,
+            "moves": 12,
+            "elapsed_total_ms": 12684,
+            "sim_total": 18041,
+            "ms_p50_p95_p99": [
+              1812,
+              1812,
+              1812
+            ],
+            "sims_p50_p95_p99": [
+              1446,
+              8291,
+              8291
+            ],
+            "depth_p50_p95_p99": [
+              6,
+              6,
+              6
+            ]
+          }
+        },
+        "matrix": {
+          "GD": {
+            "GP": 1.0
+          },
+          "GP": {
+            "GD": 1.0,
+            "GT": 1.0
+          },
+          "GT": {
+            "GP": 1.0
+          },
+          "M8": {
+            "C": 1.0,
+            "CO": 1.0,
+            "D": 1.0
+          },
+          "C": {
+            "M8": 1.0
+          },
+          "CO": {
+            "M8": 1.0
+          },
+          "D": {
+            "M8": 1.0
+          }
+        }
+      },
+      "pairs": {
+        "GP-GD": {
+          "points": {
+            "GD": {
+              "GP": 1.0
+            },
+            "GP": {
+              "GD": 1.0
+            }
+          },
+          "ids": [
+            "9591b5ea85b54edfac1a25c944ef3ef8",
+            "a2e8bef5a0ba47bc8616e18b08a314d1"
+          ],
+          "seed": {
+            "c86ad3a776bf440595ec65be5cc8a7d8": 519193,
+            "91b2c0706c564495a355e46d86995740": 519194
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "9591b5ea85b54edfac1a25c944ef3ef8": [
+              "GD",
+              "GP"
+            ],
+            "a2e8bef5a0ba47bc8616e18b08a314d1": [
+              "GP",
+              "GD"
+            ]
+          }
+        },
+        "GP-GT": {
+          "points": {
+            "GP": {
+              "GT": 1.0
+            },
+            "GT": {
+              "GP": 1.0
+            }
+          },
+          "ids": [
+            "4024b20c109f4ddebe6cc46905e12b43",
+            "9e117f4294a8462db73783e80fdc9902"
+          ],
+          "seed": {
+            "01699348322e482ebe2a7fcfa1db718b": 519193,
+            "9478b2a5462c4fca82bd905e4c55e969": 519194
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "4024b20c109f4ddebe6cc46905e12b43": [
+              "GP",
+              "GT"
+            ],
+            "9e117f4294a8462db73783e80fdc9902": [
+              "GT",
+              "GP"
+            ]
+          }
+        },
+        "M8-C": {
+          "points": {
+            "M8": {
+              "C": 1.0
+            },
+            "C": {
+              "M8": 1.0
+            }
+          },
+          "ids": [
+            "6c1f084f0372494d83ea78bcdf97eea3",
+            "d9a353b863ad4e2d9ac36c3e5ea2de49"
+          ],
+          "seed": {
+            "2120cb026f7b4ca8876e79cce8170153": 519193,
+            "647fb957a1d1436d94137cf5cd6b6778": 519194
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "6c1f084f0372494d83ea78bcdf97eea3": [
+              "M8",
+              "C"
+            ],
+            "d9a353b863ad4e2d9ac36c3e5ea2de49": [
+              "C",
+              "M8"
+            ]
+          }
+        },
+        "M8-CO": {
+          "points": {
+            "CO": {
+              "M8": 1.0
+            },
+            "M8": {
+              "CO": 1.0
+            }
+          },
+          "ids": [
+            "3c113f76a0e2466387acbac851ed483e",
+            "e86560f14a6c48769a67958d5d91ffbf"
+          ],
+          "seed": {
+            "32f5fed2a9144fcf93088428d5ffe370": 519193,
+            "a184a1460877418d839fdfe959b5f301": 519194
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "3c113f76a0e2466387acbac851ed483e": [
+              "CO",
+              "M8"
+            ],
+            "e86560f14a6c48769a67958d5d91ffbf": [
+              "M8",
+              "CO"
+            ]
+          }
+        },
+        "M8-D": {
+          "points": {
+            "D": {
+              "M8": 1.0
+            },
+            "M8": {
+              "D": 1.0
+            }
+          },
+          "ids": [
+            "290454420a524f568fc9a10642176b87",
+            "b6143f35c34b4d7bb232a9e464027185"
+          ],
+          "seed": {
+            "4f55e78aa8e2435cb458764599f7a4d7": 519193,
+            "757708b395174d2a8362c8f16060c3ed": 519194
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "290454420a524f568fc9a10642176b87": [
+              "D",
+              "M8"
+            ],
+            "b6143f35c34b4d7bb232a9e464027185": [
+              "M8",
+              "D"
+            ]
+          }
+        }
+      }
+    },
+    "final": {
+      "all": {
+        "games": 30,
+        "reason": {
+          "FIVE": 25,
+          "BOARD_FULL": 5
+        },
+        "standings": {
+          "A": {
+            "wdl": [
+              3,
+              1,
+              6
+            ],
+            "black": [
+              1,
+              0,
+              4
+            ],
+            "white": [
+              2,
+              1,
+              2
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 238,
+            "elapsed_total_ms": 12163,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              46,
+              125,
+              140
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              3,
+              3,
+              3
+            ]
+          },
+          "E": {
+            "wdl": [
+              5,
+              0,
+              5
+            ],
+            "black": [
+              3,
+              0,
+              2
+            ],
+            "white": [
+              2,
+              0,
+              3
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 5.0,
+            "score_rate": 0.5,
+            "moves": 203,
+            "elapsed_total_ms": 73966,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              312,
+              829,
+              1110
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              5,
+              5,
+              5
+            ]
+          },
+          "G0": {
+            "wdl": [
+              2,
+              3,
+              5
+            ],
+            "black": [
+              2,
+              2,
+              1
+            ],
+            "white": [
+              0,
+              1,
+              4
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 432,
+            "elapsed_total_ms": 913,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              3,
+              4,
+              3
+            ],
+            "black": [
+              2,
+              3,
+              0
+            ],
+            "white": [
+              1,
+              1,
+              3
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 5.0,
+            "score_rate": 0.5,
+            "moves": 594,
+            "elapsed_total_ms": 1773,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              3,
+              1,
+              6
+            ],
+            "black": [
+              2,
+              0,
+              3
+            ],
+            "white": [
+              1,
+              1,
+              3
+            ],
+            "rollouts": {
+              "terminal_win": 233879,
+              "terminal_loss": 2406,
+              "proven_win": 3402,
+              "proven_loss": 6380,
+              "draw": 465813,
+              "estimated": 0,
+              "unresolved": 33552,
+              "timeout": 149
+            },
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 196,
+            "elapsed_total_ms": 270077,
+            "sim_total": 745432,
+            "ms_p50_p95_p99": [
+              1812,
+              1813,
+              1827
+            ],
+            "sims_p50_p95_p99": [
+              273,
+              874,
+              133417
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              6
+            ]
+          },
+          "M8": {
+            "wdl": [
+              9,
+              1,
+              0
+            ],
+            "black": [
+              5,
+              0,
+              0
+            ],
+            "white": [
+              4,
+              1,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 4326,
+              "terminal_loss": 1843,
+              "proven_win": 30964,
+              "proven_loss": 27763,
+              "draw": 474874,
+              "estimated": 171671,
+              "unresolved": 0,
+              "timeout": 183
+            },
+            "timeout_losses": 0,
+            "points": 9.5,
+            "score_rate": 0.95,
+            "moves": 235,
+            "elapsed_total_ms": 331703,
+            "sim_total": 711441,
+            "ms_p50_p95_p99": [
+              1812,
+              1813,
+              1813
+            ],
+            "sims_p50_p95_p99": [
+              1197,
+              1917,
+              41551
+            ],
+            "depth_p50_p95_p99": [
+              5,
+              7,
+              8
+            ]
+          }
+        },
+        "matrix": {
+          "A": {
+            "E": 1.0,
+            "G0": 1.5,
+            "GP": 0.0,
+            "M1": 1.0,
+            "M8": 0.0
+          },
+          "E": {
+            "A": 1.0,
+            "G0": 1.0,
+            "GP": 1.0,
+            "M1": 2.0,
+            "M8": 0.0
+          },
+          "G0": {
+            "A": 0.5,
+            "E": 1.0,
+            "GP": 1.0,
+            "M1": 1.0,
+            "M8": 0.0
+          },
+          "GP": {
+            "G0": 1.0,
+            "A": 2.0,
+            "E": 1.0,
+            "M1": 0.5,
+            "M8": 0.5
+          },
+          "M1": {
+            "G0": 1.0,
+            "GP": 1.5,
+            "A": 1.0,
+            "E": 0.0,
+            "M8": 0.0
+          },
+          "M8": {
+            "G0": 2.0,
+            "GP": 1.5,
+            "M1": 2.0,
+            "A": 2.0,
+            "E": 2.0
+          }
+        }
+      },
+      "no_timeout_pairs": {
+        "games": 30,
+        "reason": {
+          "FIVE": 25,
+          "BOARD_FULL": 5
+        },
+        "standings": {
+          "A": {
+            "wdl": [
+              3,
+              1,
+              6
+            ],
+            "black": [
+              1,
+              0,
+              4
+            ],
+            "white": [
+              2,
+              1,
+              2
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 238,
+            "elapsed_total_ms": 12163,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              46,
+              125,
+              140
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              3,
+              3,
+              3
+            ]
+          },
+          "E": {
+            "wdl": [
+              5,
+              0,
+              5
+            ],
+            "black": [
+              3,
+              0,
+              2
+            ],
+            "white": [
+              2,
+              0,
+              3
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 5.0,
+            "score_rate": 0.5,
+            "moves": 203,
+            "elapsed_total_ms": 73966,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              312,
+              829,
+              1110
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              5,
+              5,
+              5
+            ]
+          },
+          "G0": {
+            "wdl": [
+              2,
+              3,
+              5
+            ],
+            "black": [
+              2,
+              2,
+              1
+            ],
+            "white": [
+              0,
+              1,
+              4
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 432,
+            "elapsed_total_ms": 913,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "GP": {
+            "wdl": [
+              3,
+              4,
+              3
+            ],
+            "black": [
+              2,
+              3,
+              0
+            ],
+            "white": [
+              1,
+              1,
+              3
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 5.0,
+            "score_rate": 0.5,
+            "moves": 594,
+            "elapsed_total_ms": 1773,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              3,
+              1,
+              6
+            ],
+            "black": [
+              2,
+              0,
+              3
+            ],
+            "white": [
+              1,
+              1,
+              3
+            ],
+            "rollouts": {
+              "terminal_win": 233879,
+              "terminal_loss": 2406,
+              "proven_win": 3402,
+              "proven_loss": 6380,
+              "draw": 465813,
+              "estimated": 0,
+              "unresolved": 33552,
+              "timeout": 149
+            },
+            "timeout_losses": 0,
+            "points": 3.5,
+            "score_rate": 0.35,
+            "moves": 196,
+            "elapsed_total_ms": 270077,
+            "sim_total": 745432,
+            "ms_p50_p95_p99": [
+              1812,
+              1813,
+              1827
+            ],
+            "sims_p50_p95_p99": [
+              273,
+              874,
+              133417
+            ],
+            "depth_p50_p95_p99": [
+              4,
+              5,
+              6
+            ]
+          },
+          "M8": {
+            "wdl": [
+              9,
+              1,
+              0
+            ],
+            "black": [
+              5,
+              0,
+              0
+            ],
+            "white": [
+              4,
+              1,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 4326,
+              "terminal_loss": 1843,
+              "proven_win": 30964,
+              "proven_loss": 27763,
+              "draw": 474874,
+              "estimated": 171671,
+              "unresolved": 0,
+              "timeout": 183
+            },
+            "timeout_losses": 0,
+            "points": 9.5,
+            "score_rate": 0.95,
+            "moves": 235,
+            "elapsed_total_ms": 331703,
+            "sim_total": 711441,
+            "ms_p50_p95_p99": [
+              1812,
+              1813,
+              1813
+            ],
+            "sims_p50_p95_p99": [
+              1197,
+              1917,
+              41551
+            ],
+            "depth_p50_p95_p99": [
+              5,
+              7,
+              8
+            ]
+          }
+        },
+        "matrix": {
+          "A": {
+            "E": 1.0,
+            "G0": 1.5,
+            "GP": 0.0,
+            "M1": 1.0,
+            "M8": 0.0
+          },
+          "E": {
+            "A": 1.0,
+            "G0": 1.0,
+            "GP": 1.0,
+            "M1": 2.0,
+            "M8": 0.0
+          },
+          "G0": {
+            "A": 0.5,
+            "E": 1.0,
+            "GP": 1.0,
+            "M1": 1.0,
+            "M8": 0.0
+          },
+          "GP": {
+            "G0": 1.0,
+            "A": 2.0,
+            "E": 1.0,
+            "M1": 0.5,
+            "M8": 0.5
+          },
+          "M1": {
+            "G0": 1.0,
+            "GP": 1.5,
+            "A": 1.0,
+            "E": 0.0,
+            "M8": 0.0
+          },
+          "M8": {
+            "G0": 2.0,
+            "GP": 1.5,
+            "M1": 2.0,
+            "A": 2.0,
+            "E": 2.0
+          }
+        }
+      },
+      "pairs": {
+        "A-E": {
+          "points": {
+            "A": {
+              "E": 1.0
+            },
+            "E": {
+              "A": 1.0
+            }
+          },
+          "ids": [
+            "4560c5e3b2324ae3af61b8777c2f0647",
+            "d1a0b6db09624882bb90bfa0d1aa1fc7"
+          ],
+          "seed": {
+            "55f1a6ded2c2402f84cf3ec04848a570": 593531,
+            "592f2fd089ee407196a8fd4872cef73b": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "4560c5e3b2324ae3af61b8777c2f0647": [
+              "A",
+              "E"
+            ],
+            "d1a0b6db09624882bb90bfa0d1aa1fc7": [
+              "E",
+              "A"
+            ]
+          }
+        },
+        "G0-A": {
+          "points": {
+            "G0": {
+              "A": 0.5
+            },
+            "A": {
+              "G0": 1.5
+            }
+          },
+          "ids": [
+            "a041a2bd4d154e1d8059232365bfe0ea",
+            "ded52b6407e44bf1b7a2c46b361e2bda"
+          ],
+          "seed": {
+            "9a2372b105f84160a59b18645062e772": 593531,
+            "569181850fcf4d5bbd6754e9947f33ba": 593532
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "FIVE"
+          ],
+          "colors": {
+            "a041a2bd4d154e1d8059232365bfe0ea": [
+              "G0",
+              "A"
+            ],
+            "ded52b6407e44bf1b7a2c46b361e2bda": [
+              "A",
+              "G0"
+            ]
+          }
+        },
+        "G0-E": {
+          "points": {
+            "E": {
+              "G0": 1.0
+            },
+            "G0": {
+              "E": 1.0
+            }
+          },
+          "ids": [
+            "654127f5b4f145ecb1a9ec31d742b1c3",
+            "c908ec8992714eecbfa2568a301cf03f"
+          ],
+          "seed": {
+            "91eb12a921bd4f7b9b73dc9296735a89": 593531,
+            "ce73e23af5044139bf9ca2bd8c7c01a6": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "654127f5b4f145ecb1a9ec31d742b1c3": [
+              "E",
+              "G0"
+            ],
+            "c908ec8992714eecbfa2568a301cf03f": [
+              "G0",
+              "E"
+            ]
+          }
+        },
+        "G0-GP": {
+          "points": {
+            "GP": {
+              "G0": 1.0
+            },
+            "G0": {
+              "GP": 1.0
+            }
+          },
+          "ids": [
+            "189a000dc3274431966572b2c8de836a",
+            "c0b4a60fc6294aae9deb0e4ed9758c29"
+          ],
+          "seed": {
+            "0d446aca99a741cf97078c873c93d7e6": 593531,
+            "c7c872d1c6c945f4bbf5c16ef194dea6": 593532
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "189a000dc3274431966572b2c8de836a": [
+              "GP",
+              "G0"
+            ],
+            "c0b4a60fc6294aae9deb0e4ed9758c29": [
+              "G0",
+              "GP"
+            ]
+          }
+        },
+        "G0-M1": {
+          "points": {
+            "G0": {
+              "M1": 1.0
+            },
+            "M1": {
+              "G0": 1.0
+            }
+          },
+          "ids": [
+            "32d5ec8f6e9b4088b94121946423ccbf",
+            "3ee01c4fd79d4e8980a004786eb38118"
+          ],
+          "seed": {
+            "bd3e32a174b94e97a35fc10fa626de6f": 593531,
+            "4376b8d1df2f4a9c97c8050510a4ee0b": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "32d5ec8f6e9b4088b94121946423ccbf": [
+              "G0",
+              "M1"
+            ],
+            "3ee01c4fd79d4e8980a004786eb38118": [
+              "M1",
+              "G0"
+            ]
+          }
+        },
+        "G0-M8": {
+          "points": {
+            "M8": {
+              "G0": 2.0
+            },
+            "G0": {
+              "M8": 0.0
+            }
+          },
+          "ids": [
+            "41985f297f6c4da99363a418642a2ee2",
+            "84396e139149425daf26ce9955b22d02"
+          ],
+          "seed": {
+            "1d9fc2ff18fa42de9317dd31fa95a6cf": 593531,
+            "65c9f356c1394a989d8903304003c089": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "41985f297f6c4da99363a418642a2ee2": [
+              "M8",
+              "G0"
+            ],
+            "84396e139149425daf26ce9955b22d02": [
+              "G0",
+              "M8"
+            ]
+          }
+        },
+        "GP-A": {
+          "points": {
+            "GP": {
+              "A": 2.0
+            },
+            "A": {
+              "GP": 0.0
+            }
+          },
+          "ids": [
+            "2e54278690e945f08703f5338eba9bd2",
+            "daf4ea41e25f44088779eae7a96d2e9c"
+          ],
+          "seed": {
+            "09663cb9e8c74dd7a7816c9a836019ae": 593531,
+            "0e789a59d614438d8b58020a31e134f6": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "2e54278690e945f08703f5338eba9bd2": [
+              "GP",
+              "A"
+            ],
+            "daf4ea41e25f44088779eae7a96d2e9c": [
+              "A",
+              "GP"
+            ]
+          }
+        },
+        "GP-E": {
+          "points": {
+            "E": {
+              "GP": 1.0
+            },
+            "GP": {
+              "E": 1.0
+            }
+          },
+          "ids": [
+            "956133a2b0f2413aa4a7e0eaa6b1eb6a",
+            "fe8f6267800246b292888caf24562d4d"
+          ],
+          "seed": {
+            "e6c33003e0a6462d94bb85bb163de728": 593531,
+            "91000eedc00c40969328d4007f2a9158": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "956133a2b0f2413aa4a7e0eaa6b1eb6a": [
+              "E",
+              "GP"
+            ],
+            "fe8f6267800246b292888caf24562d4d": [
+              "GP",
+              "E"
+            ]
+          }
+        },
+        "GP-M1": {
+          "points": {
+            "M1": {
+              "GP": 1.5
+            },
+            "GP": {
+              "M1": 0.5
+            }
+          },
+          "ids": [
+            "3d80f70544c547be808b220b4ca20e9d",
+            "9fbeb06c50f34fc1a797aa7282fa0595"
+          ],
+          "seed": {
+            "0cd283c3808c4bc99b1abf39681018e3": 593531,
+            "376738917ab04eefbcdb85204431be1d": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "3d80f70544c547be808b220b4ca20e9d": [
+              "M1",
+              "GP"
+            ],
+            "9fbeb06c50f34fc1a797aa7282fa0595": [
+              "GP",
+              "M1"
+            ]
+          }
+        },
+        "GP-M8": {
+          "points": {
+            "M8": {
+              "GP": 1.5
+            },
+            "GP": {
+              "M8": 0.5
+            }
+          },
+          "ids": [
+            "62d31490f5f94944ad00d71afded2d76",
+            "68773a2aeef64415a37851ef460743a5"
+          ],
+          "seed": {
+            "07a79ce2157c4444bedcc8876a865a15": 593531,
+            "19a50dd62a3a4d2d9be4efce9acf0929": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "BOARD_FULL"
+          ],
+          "colors": {
+            "62d31490f5f94944ad00d71afded2d76": [
+              "M8",
+              "GP"
+            ],
+            "68773a2aeef64415a37851ef460743a5": [
+              "GP",
+              "M8"
+            ]
+          }
+        },
+        "M1-A": {
+          "points": {
+            "M1": {
+              "A": 1.0
+            },
+            "A": {
+              "M1": 1.0
+            }
+          },
+          "ids": [
+            "19d2608f3b4845d39d750068eff804cd",
+            "441927bc1eeb466e9eee86e69638dea7"
+          ],
+          "seed": {
+            "1be834034d5842e4ad407b926ede8cf0": 593531,
+            "68b384d938474694a4bbaba0d6e7d7ac": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "19d2608f3b4845d39d750068eff804cd": [
+              "M1",
+              "A"
+            ],
+            "441927bc1eeb466e9eee86e69638dea7": [
+              "A",
+              "M1"
+            ]
+          }
+        },
+        "M1-E": {
+          "points": {
+            "M1": {
+              "E": 0.0
+            },
+            "E": {
+              "M1": 2.0
+            }
+          },
+          "ids": [
+            "59bf0cb3f3b64e91b90701c9e76185e1",
+            "caebe27463bb4eeab3696648e06f3741"
+          ],
+          "seed": {
+            "55c510e136264c4e96d721f02e06e3ff": 593531,
+            "f78837370c8749e3a42e73fd179275d0": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "59bf0cb3f3b64e91b90701c9e76185e1": [
+              "M1",
+              "E"
+            ],
+            "caebe27463bb4eeab3696648e06f3741": [
+              "E",
+              "M1"
+            ]
+          }
+        },
+        "M1-M8": {
+          "points": {
+            "M8": {
+              "M1": 2.0
+            },
+            "M1": {
+              "M8": 0.0
+            }
+          },
+          "ids": [
+            "de36a6a50f8e4bd7afc37bfa0f2b42d9",
+            "f7678ca2933c4083819936120949c865"
+          ],
+          "seed": {
+            "ed9fd0ae6cd841c19ff19696524a2b93": 593531,
+            "847ac5e16bc14b8da86eb7d23fb4dc62": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "de36a6a50f8e4bd7afc37bfa0f2b42d9": [
+              "M8",
+              "M1"
+            ],
+            "f7678ca2933c4083819936120949c865": [
+              "M1",
+              "M8"
+            ]
+          }
+        },
+        "M8-A": {
+          "points": {
+            "A": {
+              "M8": 0.0
+            },
+            "M8": {
+              "A": 2.0
+            }
+          },
+          "ids": [
+            "177b0a1142de4a27ab9d5178c58146d1",
+            "a723c8330ef64907ad71faba9b436762"
+          ],
+          "seed": {
+            "1f104f872e994e89a0967f705c095226": 593531,
+            "97dd3878b337488bbf1310fa0b6d475f": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "177b0a1142de4a27ab9d5178c58146d1": [
+              "A",
+              "M8"
+            ],
+            "a723c8330ef64907ad71faba9b436762": [
+              "M8",
+              "A"
+            ]
+          }
+        },
+        "M8-E": {
+          "points": {
+            "M8": {
+              "E": 2.0
+            },
+            "E": {
+              "M8": 0.0
+            }
+          },
+          "ids": [
+            "62266e3221f24a9b98718d516c81eff0",
+            "c818e7e122394289bcd06c11fb18727c"
+          ],
+          "seed": {
+            "659053d9244f43f889e0b5b2284e0c5f": 593531,
+            "b602ca94f5e84249acae733255c20be9": 593532
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "62266e3221f24a9b98718d516c81eff0": [
+              "M8",
+              "E"
+            ],
+            "c818e7e122394289bcd06c11fb18727c": [
+              "E",
+              "M8"
+            ]
+          }
+        }
+      }
+    },
+    "work": {
+      "all": {
+        "games": 6,
+        "reason": {
+          "FIVE": 5,
+          "BOARD_FULL": 1
+        },
+        "standings": {
+          "A": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 31,
+            "elapsed_total_ms": 1028,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              31,
+              61,
+              62
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              3,
+              3,
+              3
+            ]
+          },
+          "E": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 32,
+            "elapsed_total_ms": 5345,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              156,
+              358,
+              405
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              5,
+              5,
+              5
+            ]
+          },
+          "GP": {
+            "wdl": [
+              0,
+              1,
+              1
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 0.5,
+            "score_rate": 0.25,
+            "moves": 138,
+            "elapsed_total_ms": 707,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "G0": {
+            "wdl": [
+              1,
+              1,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.75,
+            "moves": 138,
+            "elapsed_total_ms": 239,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 41,
+              "proven_loss": 90,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 637,
+              "timeout": 0
+            },
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 10,
+            "elapsed_total_ms": 3484,
+            "sim_total": 768,
+            "ms_p50_p95_p99": [
+              391,
+              547,
+              547
+            ],
+            "sims_p50_p95_p99": [
+              96,
+              96,
+              96
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              3,
+              3
+            ]
+          },
+          "M8": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 122,
+              "proven_loss": 91,
+              "draw": 0,
+              "estimated": 363,
+              "unresolved": 0,
+              "timeout": 0
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 11,
+            "elapsed_total_ms": 668,
+            "sim_total": 576,
+            "ms_p50_p95_p99": [
+              108,
+              110,
+              110
+            ],
+            "sims_p50_p95_p99": [
+              96,
+              96,
+              96
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              3,
+              3
+            ]
+          }
+        },
+        "matrix": {
+          "A": {
+            "E": 0.0
+          },
+          "E": {
+            "A": 2.0
+          },
+          "GP": {
+            "G0": 0.5
+          },
+          "G0": {
+            "GP": 1.5
+          },
+          "M1": {
+            "M8": 0.0
+          },
+          "M8": {
+            "M1": 2.0
+          }
+        }
+      },
+      "no_timeout_pairs": {
+        "games": 6,
+        "reason": {
+          "FIVE": 5,
+          "BOARD_FULL": 1
+        },
+        "standings": {
+          "A": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 31,
+            "elapsed_total_ms": 1028,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              31,
+              61,
+              62
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              3,
+              3,
+              3
+            ]
+          },
+          "E": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 32,
+            "elapsed_total_ms": 5345,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              156,
+              358,
+              405
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": [
+              5,
+              5,
+              5
+            ]
+          },
+          "GP": {
+            "wdl": [
+              0,
+              1,
+              1
+            ],
+            "black": [
+              0,
+              1,
+              0
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 0.5,
+            "score_rate": 0.25,
+            "moves": 138,
+            "elapsed_total_ms": 707,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "G0": {
+            "wdl": [
+              1,
+              1,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              0,
+              1,
+              0
+            ],
+            "rollouts": {},
+            "timeout_losses": 0,
+            "points": 1.5,
+            "score_rate": 0.75,
+            "moves": 138,
+            "elapsed_total_ms": 239,
+            "sim_total": null,
+            "ms_p50_p95_p99": [
+              0,
+              15,
+              16
+            ],
+            "sims_p50_p95_p99": null,
+            "depth_p50_p95_p99": null
+          },
+          "M1": {
+            "wdl": [
+              0,
+              0,
+              2
+            ],
+            "black": [
+              0,
+              0,
+              1
+            ],
+            "white": [
+              0,
+              0,
+              1
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 41,
+              "proven_loss": 90,
+              "draw": 0,
+              "estimated": 0,
+              "unresolved": 637,
+              "timeout": 0
+            },
+            "timeout_losses": 0,
+            "points": 0.0,
+            "score_rate": 0.0,
+            "moves": 10,
+            "elapsed_total_ms": 3484,
+            "sim_total": 768,
+            "ms_p50_p95_p99": [
+              391,
+              547,
+              547
+            ],
+            "sims_p50_p95_p99": [
+              96,
+              96,
+              96
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              3,
+              3
+            ]
+          },
+          "M8": {
+            "wdl": [
+              2,
+              0,
+              0
+            ],
+            "black": [
+              1,
+              0,
+              0
+            ],
+            "white": [
+              1,
+              0,
+              0
+            ],
+            "rollouts": {
+              "terminal_win": 0,
+              "terminal_loss": 0,
+              "proven_win": 122,
+              "proven_loss": 91,
+              "draw": 0,
+              "estimated": 363,
+              "unresolved": 0,
+              "timeout": 0
+            },
+            "timeout_losses": 0,
+            "points": 2.0,
+            "score_rate": 1.0,
+            "moves": 11,
+            "elapsed_total_ms": 668,
+            "sim_total": 576,
+            "ms_p50_p95_p99": [
+              108,
+              110,
+              110
+            ],
+            "sims_p50_p95_p99": [
+              96,
+              96,
+              96
+            ],
+            "depth_p50_p95_p99": [
+              2,
+              3,
+              3
+            ]
+          }
+        },
+        "matrix": {
+          "A": {
+            "E": 0.0
+          },
+          "E": {
+            "A": 2.0
+          },
+          "GP": {
+            "G0": 0.5
+          },
+          "G0": {
+            "GP": 1.5
+          },
+          "M1": {
+            "M8": 0.0
+          },
+          "M8": {
+            "M1": 2.0
+          }
+        }
+      },
+      "pairs": {
+        "A-E": {
+          "points": {
+            "A": {
+              "E": 0.0
+            },
+            "E": {
+              "A": 2.0
+            }
+          },
+          "ids": [
+            "2e2d97bde28843e388e02db5c7ad72cd",
+            "4b1009a3a93c439eaa49c55b0368c786"
+          ],
+          "seed": {
+            "d70af5fa923147bbb88f73bdf04bb49d": 501241,
+            "689afbe81d3a4935a8901669f88f0599": 501242
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "2e2d97bde28843e388e02db5c7ad72cd": [
+              "A",
+              "E"
+            ],
+            "4b1009a3a93c439eaa49c55b0368c786": [
+              "E",
+              "A"
+            ]
+          }
+        },
+        "G0-GP": {
+          "points": {
+            "GP": {
+              "G0": 0.5
+            },
+            "G0": {
+              "GP": 1.5
+            }
+          },
+          "ids": [
+            "62c386bf305543008f055d06cc980626",
+            "e5c4008b954249f9b2a6a40706cb963b"
+          ],
+          "seed": {
+            "0facb2d412be4b7f813b617d03ba3a75": 501241,
+            "1de0d0e4c1424799aaff6e70943781d9": 501242
+          },
+          "reasons": [
+            "BOARD_FULL",
+            "FIVE"
+          ],
+          "colors": {
+            "62c386bf305543008f055d06cc980626": [
+              "GP",
+              "G0"
+            ],
+            "e5c4008b954249f9b2a6a40706cb963b": [
+              "G0",
+              "GP"
+            ]
+          }
+        },
+        "M1-M8": {
+          "points": {
+            "M1": {
+              "M8": 0.0
+            },
+            "M8": {
+              "M1": 2.0
+            }
+          },
+          "ids": [
+            "5defce8c14d24ef6b6f5221afd94b445",
+            "df2135c7baed49e69d6714c980e2af8a"
+          ],
+          "seed": {
+            "bd355c020d5248469de867710504c374": 501241,
+            "c9a44cbb643e4d5cb691de29ba7bd891": 501242
+          },
+          "reasons": [
+            "FIVE",
+            "FIVE"
+          ],
+          "colors": {
+            "5defce8c14d24ef6b6f5221afd94b445": [
+              "M1",
+              "M8"
+            ],
+            "df2135c7baed49e69d6714c980e2af8a": [
+              "M8",
+              "M1"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "source_hashes": {
+    "screen\\G0-G1": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\GP-GD": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\GP-GT": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\M1-M7": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\M8-C": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\M8-CO": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "screen\\M8-D": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "choose\\GP-GD": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "choose\\GP-GT": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "choose\\M8-C": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "choose\\M8-CO": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "choose\\M8-D": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\A-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\G0-A": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\G0-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\G0-GP": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\G0-M1": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\G0-M8": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\GP-A": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\GP-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\GP-M1": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\GP-M8": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\M1-A": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\M1-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\M1-M8": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\M8-A": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "final\\M8-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "work\\A-E": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "work\\G0-GP": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    },
+    "work\\M1-M8": {
+      "gomoku/board.py": "f292f2ae4b306974536142646778f1eb98ec1e275280f7d8b0ee9494b8f331d7",
+      "gomoku/arena.py": "fff25be2464d7a69941451835fcdecbca8b4dac04d3c8a2622a762adde42892c",
+      "gomoku/service.py": "657389f1a4c4d61513934459ac4740cc6f747c97d6dcf0271408a2f4d75df3f3",
+      "gomoku/protocol.py": "5d232cdf8fb16c8c7fa60c9beed04a96e979b50189e005f406311ddc74a699fe",
+      "gomoku/bots/__init__.py": "696ecc0ba62ab79f03a9eab9121e04fc5ad32efeca92c7ccd113cd94e9334af4",
+      "gomoku/bots/__main__.py": "59946b4a47f717c038f814a2d0a61baaf8ac0e0dc7159b5f82045b34b6730a8a",
+      "gomoku/bots/client.py": "8b3bcbc2c6482091b243acb931e3974f3425f1566603d5b973922afb52ab87b1",
+      "gomoku/bots/candidates.py": "e6a8addbbb3147ae31e277894af895e34347f9c0cb0ff778bef51c23d27bed73",
+      "gomoku/bots/common.py": "a3751dfdeb8eafbd92fb6ccf8c5f5426b2873d08003992e7f271b3861a8030ff",
+      "gomoku/bots/greedy.py": "4fcb45dbc72153e6e5748d5aa3ad1447e5dd4e88f57a9db2059747dd0dd476f2",
+      "gomoku/bots/mcts.py": "259ad707cf5ff9ecb55bd22f069eac14aeff3cb2f08f046b1f97f2d10c90e6db",
+      "gomoku/bots/alphabeta.py": "241663928e916e301971b273012dd4fb576ad77c857acc587177099ef0b6ef8f",
+      "gomoku/bots/cpp_engine.py": "c382ff3fa9f93603a941ce39bffbc2ca7088845aa759f9889816dc8e00419256",
+      "gomoku/bots/tactics.py": "bfc0c907cda68318b8cf60e0ac258dcfa6a910716691b9052a63cc64dd5b8a8c",
+      "gomoku/bots/guard.py": "0668ec141008e533fda18f67d0d3ea14f8b50711e9edd531d215eec1552c7270",
+      "gomoku/bots/vcf.py": "e72aceabf290abd68b92b415140a7faac90395c79ac15fca7afbeef7f22319d0",
+      "cpp/gomoku_engine.cpp": "5d63b0aca71d96cf59bdf2175df6a67f365593147e06374fe52a4cb637a7cc67"
+    }
+  },
+  "history": {
+    "2026-12-16-stage2-tactical": {
+      "crc_verified_entries": 265,
+      "sha256": "582ce2ea43da8d71cdd204ecf2a16137ae51f90b008c68ac2f7c707b2d4ee1a3"
+    },
+    "2026-12-16-stage3-mcts": {
+      "crc_verified_entries": 495,
+      "sha256": "a3d843b2b530c02833e5c490307b2b03df98bafca014a080219f7c0054e44450"
+    },
+    "stage4": {
+      "source_sha256_verified": true
+    }
+  }
+}

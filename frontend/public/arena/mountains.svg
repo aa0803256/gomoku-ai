@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 164">
+  <defs>
+    <linearGradient id="far" x2="0" y2="1">
+      <stop stop-color="#688174" stop-opacity=".54"/><stop offset="1" stop-color="#365047" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="near" x2="0" y2="1">
+      <stop stop-color="#17291f"/><stop offset="1" stop-color="#0f1914"/>
+    </linearGradient>
+    <filter id="bleed" x="-4%" y="-30%" width="108%" height="150%">
+      <feTurbulence baseFrequency=".028 .11" numOctaves="3" seed="11" result="density"/>
+      <feDisplacementMap in="SourceGraphic" in2="density" scale="15" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation=".75"/>
+    </filter>
+    <filter id="paper">
+      <feTurbulence baseFrequency=".23 .37" numOctaves="3" seed="29" result="fibres"/>
+      <feColorMatrix in="fibres" values="0 0 0 0 .47 0 0 0 0 .53 0 0 0 0 .46 .46 0 0 0 -.13"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="mist" x="-10%" y="-80%" width="120%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+    <path id="left" d="M0 117 25 108 48 82 65 76 78 79 94 93 111 98 142 116 175 119 196 105 215 108 232 122 255 124 281 137 320 142 356 154 391 158 430 164H0Z"/>
+    <path id="right" d="M1440 92 1405 98 1375 122 1350 126 1327 116 1309 118 1283 136 1253 139 1217 151 1188 144 1148 147 1110 160 1081 159 1051 164H1440Z"/>
+  </defs>
+  <g filter="url(#bleed)" opacity=".65">
+    <path fill="url(#far)" d="M0 81 23 65 51 65 73 50 93 55 127 78 150 80 175 95 206 90 237 109 274 116 303 108 337 127 364 126 409 141 458 153 539 164H0Z"/>
+    <path fill="url(#far)" d="M1440 55 1409 58 1385 41 1360 47 1328 66 1299 57 1275 76 1249 81 1227 103 1198 101 1169 118 1133 124 1094 118 1065 139 1030 139 970 152 918 164H1440Z"/>
+  </g>
+  <g filter="url(#mist)" fill="#648374" opacity=".19">
+    <path d="M0 102C112 81 169 143 304 145S562 158 608 164C399 161 203 172 0 120Z"/>
+    <path d="M1440 79c-94-4-180 57-310 57s-172 24-238 28h548Z"/>
+  </g>
+  <g fill="url(#near)" filter="url(#bleed)"><use href="#left"/><use href="#right"/></g>
+  <g filter="url(#paper)" opacity=".32"><use href="#left"/><use href="#right"/></g>
+</svg>

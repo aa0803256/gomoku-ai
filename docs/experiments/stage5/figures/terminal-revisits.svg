@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365"
+viewBox="0 0 900 365" role="img" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>满盘前的终局重复访问</title>
+<desc>同一真实和棋切片，250 ms；三个步骤共享同一盘棋。</desc>
+<rect x="0" y="0" width="900" height="365" rx="0" fill="#ffffff"/>
+<text x="37" y="45" font-size="25" fill="#14263d" text-anchor="start">满盘前的终局重复访问</text>
+<text x="37" y="75" font-size="14" fill="#475569" text-anchor="start">同一真实和棋切片，250 ms；三个步骤共享同一盘棋。</text>
+<text x="37" y="141" font-size="15" fill="#14263d" text-anchor="start">剩余 4 格</text>
+<rect x="162" y="123" width="660" height="25" rx="4" fill="#edf2f5"/>
+<rect x="162" y="123" width="300.664199192463" height="25" rx="4" fill="#20738c"/>
+<text x="162" y="170" font-size="15" fill="#14263d" text-anchor="start">M8 重复终局 13,539 次 · 实际 Rollout 40 次 · 精确证明方案结果为和棋</text>
+<text x="37" y="219" font-size="15" fill="#14263d" text-anchor="start">剩余 3 格</text>
+<rect x="162" y="201" width="660" height="25" rx="4" fill="#edf2f5"/>
+<rect x="162" y="201" width="436.4172274562584" height="25" rx="4" fill="#20738c"/>
+<text x="162" y="248" font-size="15" fill="#14263d" text-anchor="start">M8 重复终局 19,652 次 · 实际 Rollout 9 次 · 精确证明方案结果为和棋</text>
+<text x="37" y="297" font-size="15" fill="#14263d" text-anchor="start">剩余 2 格</text>
+<rect x="162" y="279" width="660" height="25" rx="4" fill="#edf2f5"/>
+<rect x="162" y="279" width="659.9333781965007" height="25" rx="4" fill="#20738c"/>
+<text x="162" y="326" font-size="15" fill="#14263d" text-anchor="start">M8 重复终局 29,717 次 · 实际 Rollout 2 次 · 精确证明方案结果为和棋</text>
+</svg>
